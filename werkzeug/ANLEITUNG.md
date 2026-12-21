@@ -12,3 +12,10 @@ Die 50 verschiedenen Sprechtexte liegen in `werkzeug/storys.json` (falls die pri
 
 ## Gelernt
 - Untertitel nicht über Schilder oder Text in der Kulisse legen (bei der Parkbank überlappt es mit dem Rathaus-Schild).
+
+## Technik-Clips (Vorlage: bitcoin)
+- Themen: `werkzeug/technik.txt` (100 Stück). In `status.csv` als `T001` bis `T100` eintragen.
+- Stil: Erzählerstimme (vits-piper-de_DE-thorsten-high aus demselben Release), gezeichnete Erklärbilder, Untertitel. 30 bis 45 Sekunden. Aufbau: Frage oder Behauptung in den ersten 2 Sekunden, 1 Kern-Aha, konkreter Tipp, Frage zum Schluss.
+- Vor jedem Clip Fakten und aktuelle Menüpfade per Websuche an offiziellen Quellen (Apple, Google, Microsoft, BSI, Hersteller) prüfen. Was sich nicht belegen lässt, weglassen. Menüs nachzeichnen, keine echten Logos oder Screenshots.
+- Die Überschriften der Liste sind teils übertrieben. Richtigstellen statt nachsprechen, z. B.: 54 (KI-Inhalte lassen sich nicht zuverlässig erkennen), 75 (VPN im öffentlichen WLAN hilft, ist wegen HTTPS aber selten unverzichtbar), 87 (Juice Jacking ist möglich, belegte Fälle sind aber selten), 82, 86, 95, 98.
+- 42 bis 60: keine Werbung für einzelne Anbieter, Preise und Gratis-Umfang nur nennen, wenn frisch geprüft.
