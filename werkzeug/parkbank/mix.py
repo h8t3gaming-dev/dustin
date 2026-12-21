@@ -1,7 +1,7 @@
 import numpy as np,soundfile as sf,json,subprocess
 from scipy.signal import butter,sosfilt
-subprocess.run('ffmpeg -y -loglevel error -i voice.wav -af "rubberband=pitch=1.1" -ar 44100 -ac 1 v2.wav || ffmpeg -y -loglevel error -i voice.wav -ar 44100 -ac 1 v2.wav',shell=True)
-v,sr=sf.read('v2.wav');N=int(30.35*sr);v=np.pad(v,(0,max(0,N-len(v))))[:N];D=json.load(open('t.json'));Q=[x['a'] for x in D];E=[x['b'] for x in D];r=np.random.default_rng(1);o=np.zeros(N)
+subprocess.run('ffmpeg -y -loglevel error -i voice.wav -ar 44100 -ac 1 v2.wav',shell=True)
+v,sr=sf.read('v2.wav');N=len(v);v=np.pad(v,(0,max(0,N-len(v))))[:N];D=json.load(open('t.json'));Q=[x['a'] for x in D];E=[x['b'] for x in D];r=np.random.default_rng(1);o=np.zeros(N)
 flt=lambda x,a,b:sosfilt(butter(2,[a,b],'band',fs=sr,output='sos'),x);T=lambda d:np.arange(int(d*sr))/sr
 def add(t,x,g):
     i=int(t*sr)
@@ -12,10 +12,10 @@ wind=lambda d:flt(r.standard_normal(int(d*sr)),250,1100)*np.sin(np.pi*np.arange(
 ding=lambda f=1318:(lambda t:(np.sin(2*np.pi*f*t)+.5*np.sin(4*np.pi*f*t))*np.exp(-t*6))(T(.8));click=lambda:flt(r.standard_normal(int(.05*sr)),2000,8000)*np.exp(-np.arange(int(.05*sr))/400)
 room=flt(r.standard_normal(N),120,500);o+=room*.012
 for t in[Q[0]+.05,Q[2]+.12,Q[2]+.9,Q[7]+.1,Q[8]+.25,Q[8]+1.35]:add(t,thud(),.6)
-cuts=[Q[1]+1.45,Q[2]-.1,Q[2]+1.55,Q[3]-.15,Q[4]-.05,Q[5]-.25,Q[6]-.12]
+cuts=[Q[1]+.32*(E[1]-Q[1]),Q[2]-.1,Q[2]+.45*(E[2]-Q[2]),Q[3]-.15,Q[4]-.05,Q[5]-.25,Q[6]-.12]
 for t in cuts:add(t-.12,wh(),.3)
-add(Q[1]+2.2,ding(1568),.12);add(Q[1]+2.3,ding(2093),.12);add(Q[2]+1.6,wind(2.4),.7)
-for a in(.75,2,3.75):add(Q[3]+a,pop(),.4);add(Q[3]+a+.05,thud(),.25)
+add(Q[1]+.5*(E[1]-Q[1]),ding(1568),.12);add(Q[1]+.5*(E[1]-Q[1])+.1,ding(2093),.12);add(Q[2]+.46*(E[2]-Q[2]),wind(2.4),.7)
+for a in(.75,2,3.75):add(Q[3]+a*(E[3]-Q[3])/5.24,pop(),.4);add(Q[3]+a*(E[3]-Q[3])/5.24+.05,thud(),.25)
 add(Q[4]+.3,(lambda t:np.sin(2*np.pi*(300*t+350*t*t)))(T(.9)),.07);add(Q[4]+1.2,ding(),.12)
 s=Q[5]-.25;add(s+.5,pop(),.5);t=T(1.1);add(s+1.0,np.sin(2*np.pi*(1100*t-380*t*t))*np.minimum(1,t/.05)*np.exp(-t*.6),.13);add(s+2.15,thud(),.7)
 for i in range(16):add(r.uniform(0,Q[1]+1.2) if i<6 else E[8]+.2+r.uniform(0,2),click(),.25)

@@ -1,7 +1,7 @@
 import sys,subprocess,json
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
-    g=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']).new_page(viewport={'width':1080,'height':1920});g.on('pageerror',lambda e:print(e));g.goto('http://localhost:8124/k.html');g.evaluate('document.fonts.ready');g.wait_for_function('window.ok')
+    g=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']).new_page(viewport={'width':1080,'height':1920});g.on('pageerror',lambda e:print(e));g.goto('http://localhost:8125/k.html');g.evaluate('document.fonts.ready');g.wait_for_function('window.ok')
     if sys.argv[1]=='t':
         for t in map(float,sys.argv[2:]):g.evaluate(f'R({t})');g.screenshot(path=f'f{t:05.1f}.jpg',type='jpeg',quality=85)
     else:
