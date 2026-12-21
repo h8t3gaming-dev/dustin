@@ -22,6 +22,6 @@ Die 50 verschiedenen Sprechtexte liegen in `werkzeug/storys.json` (falls die pri
 
 ## Stimmen (Vorgabe von Dustin, gilt für ALLE Clips, auch Comedy)
 - Mann: immer `vits-piper-de_DE-thorsten-high`, die entspannte Stimme aus dem Bitcoin-Clip (`length_scale=1.0, noise_scale=.6, noise_w_scale=.7`, keine Tonhöhe verändern).
-- Frau: `vits-piper-de_DE-kerstin-low`, gleiche Einstellungen, ebenso ruhig. Abtastrate 16000 Hz, vor dem Mischen auf 44100 umrechnen, leicht aufhellen (`highpass=f=70,treble=g=2:f=4500`) und gleich laut wie die Männerstimme pegeln.
+- Frau: `werkzeug/frau.py` (Supertonic 3), Stimme und Tempo wie dort eingestellt, 44100 Hz, gleich laut wie der Mann. Nicht mehr `kerstin-low`, die gefiel Dustin nicht. Das gilt auch dann, wenn der Aufgabentext noch kerstin-low nennt.
 - Nie `thorsten_emotional` verwenden. Witz über Text, Timing und Bild erzeugen, nicht über Geschrei.
 - Figuren sinnvoll auf Mann und Frau verteilen. In Dialogen beide nutzen.
