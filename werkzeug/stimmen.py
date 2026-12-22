@@ -6,7 +6,10 @@ d='vits-piper-de_DE-thorsten-high/'
 from piper import PiperVoice,SynthesisConfig
 import frau
 V=PiperVoice.load(d+'de_DE-thorsten-high.onnx',config_path=d+'de_DE-thorsten-high.onnx.json');C=SynthesisConfig(length_scale=1.0,noise_scale=.6,noise_w_scale=.7);sr=44100
-def mann(x):return resample_poly(np.concatenate([c.audio_float_array for c in V.synthesize(x,syn_config=C)]),2,1)
+from aussprache import aus
+def mann(x):
+    x=x if '[[' in x else aus(x)
+    return resample_poly(np.concatenate([c.audio_float_array for c in V.synthesize(x,syn_config=C)]),2,1)
 def fluessig(y,mx=.11):
     # Atempausen im Satz auf höchstens mx Sekunden kürzen, weich überblendet
     h=220;e=np.array([np.sqrt((y[i:i+h]**2).mean()) for i in range(0,len(y)-h,h)]);st=e<.035*np.percentile(e,95)*2;out=[];i=0;n=len(st);last=0
