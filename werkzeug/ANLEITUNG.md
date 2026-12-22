@@ -1,3 +1,6 @@
+# IDEE ZUERST BAUEN (Dustin hat gelacht): Toast und Toaster
+Ein Toast redet vor dem Frühstück mit dem Toaster: „Mach mich goldbraun, nicht wieder so wie meinen Bruder.“ Toaster: „Dein Bruder war ein Unfall.“ Im Hintergrund liegt der Bruder, komplett schwarz. Toaster hat nur zwei Stufen: „noch gefroren“ und „Kohle“. Als eigene Idee E002 im nächsten Comedy-Platz bauen, danach diesen Abschnitt löschen.
+
 # HAUPTFIGUR WECHSELN (Wunsch von Dustin, 22.12.2026)
 - Nulli höchstens in jedem dritten Clip als Hauptfigur, nie in zwei Clips hintereinander (in status.csv die Hauptfigur mit notieren). Sonst eine andere Hauptfigur im selben Comic-Look: Tiere (Katze, Taube, Hund, Waschbär, Faultier), Obst und Gemüse, Gegenstände mit Gesicht (Toaster, Wecker, Kaffeetasse, Handy). Gilt auch für Technik-Clips. Keine Monster, keine bekannten Figuren.
 - Nicht nur Nulli umfärben: eigene Körperform, eigene Details, eigene Bewegung. Bausteine: Katze in neu_c0441/k.js, Taube in neu_e001/k.js, Gemüseköpfe in neu_c0321/k.js. Gelungene neue Figuren als Funktion in werkzeug/figuren.js sammeln und wieder auftreten lassen.
