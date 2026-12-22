@@ -1,3 +1,7 @@
+# POSTEN AB 22.12.2026, 22 UHR (geht dem Aufgabentext und allen älteren Abschnitten vor)
+- YOUTUBE: ALLE Clips, auch die von 10 bis 22 Uhr, nur noch in youtube_nacht.json eintragen (zeit = TikTok-Uhrzeit, status "offen", die von 4 und 6 Uhr "reserve"). NICHT mehr über Metricool. Eine eigene Aufgabe lädt alle 2 Stunden einen hoch (1:18, 3:18, 5:18 …). ERROR-Posts von YouTube nicht mehr selbst nachtragen.
+- TIKTOK: Das Metricool-Gratiskonto hat nur 20 Veröffentlichungen im Kalendermonat, die sind für Dezember aufgebraucht („account limit“). Ist der Buffer-Connector vorhanden und dort TikTok petermenis33 verbunden, TikTok über Buffer planen (gratis höchstens 10 geplante Posts gleichzeitig). Sonst die fertigen Clips mit TikTok-Text in tiktok_warteliste.json sammeln und das im Abschluss klar sagen.
+
 # WUNSCH FÜR 23.12.2026, 8:00 UHR
 Der Lauf um 1:17 baut für 8:00 Uhr (TikTok + YouTube) den Technik-Clip, Richtung Handy wie „Geheime iPhone-Taste“ (`neu_t001`) und IP68 (`neu_t078`): ein überraschender Handy-Trick, den man sofort ausprobieren kann, am besten für iPhone und Android, mit Nulli und trockenem Humor. Thema noch nicht verwendet (status.csv prüfen), Menüpfade per Websuche belegen. Zählt als Wissensclip dieses Laufs. Danach diesen Abschnitt löschen.
 
