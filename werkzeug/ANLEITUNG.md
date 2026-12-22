@@ -1,3 +1,6 @@
+# JEDER LAUF UM 11:17: LANGES VIDEO FÜR TIKTOK EINPLANEN
+In `tiktok_lang.json` stehen lange Videos für 13 Uhr. Der Lauf um 11:17 plant den Eintrag für den FOLGENDEN Tag über Buffer ein (upload_asset mit video, create_post mit text und titel, dueAt = zeit) und setzt status auf "geplant". Ist ein Eintrag für heute 13 Uhr noch "offen", ihn sofort mit einplanen. Zählt nicht zu den 3 Clips des Laufs. YouTube ist dafür schon bis 27.12. geplant.
+
 # AUSSPRACHE (Dustin am 22.12.2026: „bro der sagt AKTIN falsch“)
 `aussprache.py` gibt der Männerstimme Fachwörter in exakter Lautschrift vor ([[ … ]]), `stimmen.py` benutzt es automatisch, beide Dateien zusammen ins Arbeitsverzeichnis legen. Neue Fremd- oder Fachwörter dort eintragen, statt sie im Text lautmalerisch zu schreiben. Vor dem Rendern mit `V.phonemize(aus(text))` prüfen: Wörter auf -tie, -ie, -ion, englische Wörter, Abkürzungen, Städtenamen. Die Spracherkennung allein merkt falsche Betonung nicht.
 
