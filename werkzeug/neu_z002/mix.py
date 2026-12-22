@@ -1,0 +1,20 @@
+import sys;sys.path.insert(0,'.')
+from ton import *
+D,A,E=laden('z002');n=len(G['o'])/sr;S,z=schnitte('z002')
+for t,_ in S[1:]:add(t-.1,wusch(.2),.09)
+glo=lambda f:ding(f)[:int(.5*sr)]
+for j,f in enumerate([1568,1976,2349]):add(.05+j*.12,glo(f),.1)
+add(z['mir']+.4,bumm(60),.5)
+for j in range(6):add(z['schmuck']+.1+j*.14,glo([1568,1760,1976,2349,2637,3136][j]),.07)
+add(z['vier']+.25,wusch(.12),.4);add(z['engel']+.05,glo(2093),.16);add(z['engel']+.2,glo(2637),.12)
+add(z['noch']+.05,bumm(45),.8);add(z['angst'],falsch(),.12);add(z['warst'],plopp(),.4);add(z['ich'],plopp(),.4)
+add(z['pinkel'],wasser(1.0)*huelle(1.0,1)[:len(wasser(1.0))],.05);add(z['pinkel']+.02,bumm(70),.4)
+add(z['sprung'],wusch(.45),.8);add(z['kipp'],rausch(.6,200,1200)*huelle(.6),.5);k=z['krach'];add(k,bumm(40),1.3);add(k,bumm(70),.9);add(k,rausch(.6,800,7000)*np.exp(-T(.6)*7),.5)
+for j in range(9):add(k+.1+j*.07,ding(1400+(j*731)%1700)[:int(.25*sr)],.09)
+add(z['wer']+.7,grille(),.07);add(z['spitze']+.05,bumm(45),.7);add(z['welcher']+.02,plopp(),.4)
+for j in range(4):add(z['welcher']+.1+j*.17,rausch(.07,300,1500)*huelle(.07),.3)
+add(z['schluck']+.15,plopp(),.8);add(z['schluck']+.45,(lambda t:np.sign(np.sin(2*np.pi*(95-60*t)*t))*np.sin(np.pi*t/.22)*.5)(T(.22)),.35)
+add(z['folge']+.12,plopp(),.6);add(z['folge']+.25,glo(2093),.12);add(z['ohne'],bumm(50),.6);add(z['ende']+.4,glo(2637),.15)
+M=musik(118,[[48,55,60,64],[45,52,57,60],[41,48,57,60],[43,50,55,59]],[0,2,3,2,1,2,3,None],klang=marimba)
+for a,b in((z['noch'],z['sagen']),(z['krach'],z['nein']),(z['spitze'],z['folge'])):M[int(a*sr):int(b*sr)]=0
+fertig(M*.8)

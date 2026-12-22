@@ -1,6 +1,14 @@
 # BELEGTE ZEITEN
 23.12.2026 10:00 ist schon belegt (0561 paket-dach, TikTok + YouTube). Der Lauf um 1:17 plant dort nichts Zweites, sondern baut für 8 und 12 Uhr und danach den nächsten freien Platz. Immer erst die geplanten Posts prüfen.
 
+# NEUE FIGUREN UND DIALOG-BAUSTEIN (22.12.2026 abends)
+- `figuren.js`: `haustier({katze,fell,dunkel,hell,band})` sitzende Katze oder Hund, `socke({...})`, `fass({farbe})` mit `voll(k)` für aufgeblasene Backen, `fassfest(...)` Fass ohne Gesicht, `pfannkuchen()`. Neue Figuren hier anhängen.
+- `dialog.py`: `baue([(farbe,stimme,untertitel,aussprache,pause)],ordner,ende)`. farbe m/f/k, stimme '' Mann, '§' höher, '%' tiefer, 'frau'. `text.py` in den Hauptordner als `text_NAME.py` legen und dort starten.
+- Beispiele: `neu_z002` (Katze und Hund, Baum kippt), `neu_e003` (Socke, Waschmaschine), `neu_w001` (wahre Geschichte mit Dialog zwischen zwei Fässern, 72 s).
+- Aussprache: Ahornsirup = „A-horn-sierup“. „Diebe haben“ am Satzanfang wird als „die beklauen“ gehört, besser „Einbrecher haben“.
+- Rendern, Hochladen und Spracherkennung immer im Hintergrund starten (nohup), sonst bricht der Befehl nach 2 Minuten ab.
+- Die Trendseite ignix.social ließ sich im Nachtlauf nicht öffnen (Freigabe fehlte). Dann nur sichere Saison-Hashtags nehmen.
+
 # VORLAGE FÜR HUMOR UND DIALOG: `neu_e002` (Toast und Toaster, 22.12.2026)
 Zwei Figuren streiten, kurze trockene Antworten, jede Antwort macht es schlimmer, die böse Pointe kommt am Ende zurück („Du siehst aus wie dein Bruder.“). 30 bis 40 Sekunden. Stimmen: Sprecher normal, eine Figur höher, eine tiefer (siehe text.py), Sprecherfarben m/f/k in buehne.js. Diesen Aufbau für die meisten Comedy- und Tierclips nehmen, mit immer neuen Figuren und Geschichten. Kurze Tierclips (5 bis 15 s, Tier mit genervtem Dialog) sind auch erwünscht, Beispiele von Dustin gingen in diese Richtung.
 Dustin ist etwa eine Woche weg und will nicht gefragt werden: einfach nach Plan weiterbauen und posten.
