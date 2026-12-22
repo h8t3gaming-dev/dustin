@@ -12,4 +12,4 @@ bau([
 ('f','Richtig. Angenommen von: Herrn Schornstein.',None,.18),
 ('m','Also holst du die Leiter, kletterst rauf und reißt es auf. Und drin ist genau das, was du bestellt hast.',None,.3),
 ('m','Eine neue Türklingel.','Eine neue Tür-Klingel.',.25),
-('m','Folge mir. Aber klingel vorher.',None,0)],'c0561',1.6,tempo_m=.94)
+('m','Lasst gerne ein Like da und ein Follow. Wir werfen es auch nicht aufs Dach.','Lasst gerne ein Leik da, und ein Follo. Wir werfen es auch nicht aufs Dach.',0)],'c0561',1.6,tempo_m=.94)

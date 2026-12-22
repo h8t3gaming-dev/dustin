@@ -14,4 +14,4 @@ bau([
 ('m','Ist es trotzdem passiert: Abtrocknen, Anschluss nach unten, vorsichtig ausklopfen, an der Luft liegen lassen.',None,.08),
 ('m','Kein Föhn, kein Wattestäbchen. Und mindestens fünf Stunden nicht ans Kabel.',None,.12),
 ('m','IP68 ist also ein Airbag. Den testest du ja auch nicht jeden Samstag.','Ih Peh achtundsechzig ist also ein Ährbäg. Den testest du ja auch nicht jeden Samstag.',.15),
-('m','Folge mir. Ich halte dicht. Dreißig Minuten.',None,0)],'t078',1.6,tempo_m=.95)
+('m','Lasst gerne ein Like da und ein Follow. Ich halte dicht. Dreißig Minuten.','Lasst gerne ein Leik da, und ein Follo. Ich halte dicht. Dreißig Minuten.',0)],'t078',1.6,tempo_m=.95)

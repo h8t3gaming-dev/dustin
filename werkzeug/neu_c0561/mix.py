@@ -15,5 +15,5 @@ for j in range(5):add(z['steig']+j*.2,bumm(170+20*(j%2)),.25)
 for j in range(4):add(z['reiss']+j*.2,rausch(.16,1200,6000)*huelle(.16),.3)
 add(z['blick'],ding(1760),.08);dd=lambda f:ding(f)*1
 add(z['klingel']+.02,ding(659),.4);add(z['klingel']+.42,ding(523),.4);add(z['platt'],grille(),.07);add(z['platt']+.12,grille(),.07)
-add(z['folge']+.12,plopp(),.6);add(z['folge']+.3,ding(1976),.13);add(z['ende']+.15,ding(659),.4);add(z['ende']+.5,ding(523),.4)
+add(z['folge']+.12,plopp(),.6);add(z['folge']+.3,ding(1976),.13);add(z['dach3']+.2,bumm(90),.7);add(z['ende']+.15,ding(659),.4);add(z['ende']+.5,ding(523),.4)
 fertig(musik(132,[[48,55,60,64],[53,57,60,65],[50,57,62,65],[43,50,55,59]],[0,2,1,2,3,2,1,None],bass=(0,4),klang=marimba,g=.16)*.75)
