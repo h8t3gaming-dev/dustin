@@ -1,3 +1,7 @@
+# HAUPTFIGUR WECHSELN (Wunsch von Dustin, 22.12.2026)
+- Nulli höchstens in jedem dritten Clip als Hauptfigur, nie in zwei Clips hintereinander (in status.csv die Hauptfigur mit notieren). Sonst eine andere Hauptfigur im selben Comic-Look: Tiere (Katze, Taube, Hund, Waschbär, Faultier), Obst und Gemüse, Gegenstände mit Gesicht (Toaster, Wecker, Kaffeetasse, Handy). Gilt auch für Technik-Clips. Keine Monster, keine bekannten Figuren.
+- Nicht nur Nulli umfärben: eigene Körperform, eigene Details, eigene Bewegung. Bausteine: Katze in neu_c0441/k.js, Taube in neu_e001/k.js, Gemüseköpfe in neu_c0321/k.js. Gelungene neue Figuren als Funktion in werkzeug/figuren.js sammeln und wieder auftreten lassen.
+
 # HASHTAGS (Wunsch von Dustin, 22.12.2026, ersetzt „4 bis 6 Hashtags“)
 - Zu Beginn jedes Laufs nachsehen, was in Deutschland gerade trendet: https://ignix.social/de/trends/tiktok (Liste „Trend-Hashtags · Deutschland“), sonst Websuche „TikTok Trend Hashtags Deutschland diese Woche“. Auf das Datum achten, nichts Abgelaufenes.
 - In JEDEN Clip mindestens einen aktuellen Trend-Hashtag nehmen, und zwar den, der am ehesten zum Clip passt (Jahreszeit, Weihnachten, Silvester, Winter gehen fast immer). Keine Trends zu Unglücken, Personen, Politik, Krypto oder Marken.
