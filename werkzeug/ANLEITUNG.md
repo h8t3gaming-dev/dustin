@@ -1,3 +1,6 @@
+# HASHTAG #f4f IMMER DABEI (Wunsch von Dustin, 22.12.2026)
+In jede neue Beschreibung auf TikTok UND YouTube gehört zusätzlich #f4f, auch in youtube_nacht.json. Es zählt zu den 10 bis 12 Hashtags mit. Die übrigen Hashtag-Regeln gelten weiter.
+
 # BELEGTE ZEITEN
 23.12.2026 10:00 ist schon belegt (0561 paket-dach, TikTok + YouTube). Der Lauf um 1:17 plant dort nichts Zweites, sondern baut für 8 und 12 Uhr und danach den nächsten freien Platz. Immer erst die geplanten Posts prüfen.
 
