@@ -1,26 +1,28 @@
 import sys;sys.path.insert(0,'.')
 from ton import *
-D,A,E=laden('c0321');S,z=schnitte('c0321')
-still={'dunkel','fuss','starr'}
-for t,q in S[1:]:
-    if q not in still:add(t-.1,wusch(.2),.12)
-brumm=lambda d:(lambda t:(np.sin(2*np.pi*50*t)+.5*np.sin(2*np.pi*100*t)+.25*np.sin(2*np.pi*150*t))*np.minimum(1,t/.2)*np.minimum(1,(d-t)/.05))(T(d))
-add(0,brumm(z['dunkel']),.03);add(z['auf'],brumm(z['pizza']-z['auf']),.03)
-add(z['frage'],plopp(),.4);add(z['lampe'],ding(1760),.12);add(z['miete']+.35,falsch(),.2);add(z['wach'],bumm(70),.5)
-add(z['schwingt']+.1,wusch(.8),.4);add(z['lampe2'],bumm(55),.8)
-for q in(.2,.27,.45):add(z['lampe2']+q,klick(),.7)
-add(z['dunkel'],bumm(48),.8)
-for j in range(5):add(z['dunkel']+.15+j*.28,grille(),.05)
-add(z['fuss'],plopp(),.3);y=T(.8);add(z['joghurt'],np.sin(2*np.pi*(300+60*np.sin(2*np.pi*6*y))*y)*huelle(.8),.12)
-for j in range(4):add(z['laeuft']+j*.26,bumm(120),.35)
-for j in range(8):add(z['panik']+j*.11,bumm(150+30*(j%3)),.3)
-add(z['milch']+.36,bumm(90),1.0);add(z['milch']+.36,ding(784),.25)
-y=T(.9);add(z['ei']+.1,np.sin(2*np.pi*(900+140*np.sin(2*np.pi*7*y))*y)*huelle(.9),.07)
-add(z['auf'],klick(),.7);add(z['auf']+.02,wusch(.5),.5);add(z['mensch'],bumm(60),.6)
-for j in range(4):add(z['starr']+.15+j*.3,grille(),.06)
-add(z['zu'],wusch(1.4),.25);add(z['pizza']-.08,bumm(55),.7);add(z['pizza']+.35,piep(880),.15);add(z['pizza']+.5,piep(1320),.15)
-add(z['rueck'],wusch(.4),.5);add(z['rueck']+.1,falsch(),.15);add(z['folge']+.05,klick(),.7);add(z['folge']+.12,plopp(),.5);add(z['folge']+.3,ding(1976),.13);add(z['ende']+.55,klick(),.8);add(z['ende']+.57,bumm(50),.6)
-M=musik(96,[[45,52,57,60],[44,52,56,59],[43,50,55,58],[41,48,53,57]],[0,None,2,None,3,None,1,2],bass=(0,2,4,6),lang=.3,g=.12)
-n=len(M);k=np.ones(n)
-for a,b in((z['dunkel'],z['joghurt']),(z['starr'],z['zu'])):k[int(a*sr):int(b*sr)]=0
-fertig(M*np.convolve(k[::50],np.ones(20)/20,'same').repeat(50)[:n]*.8)
+D,A,E=laden('c0321');n=len(G['o'])/sr;at=lambda i,q:A[i]+q*(E[i]-A[i])
+k=open('c0321/k.js').read();a=k.index('const S=')+8;S=eval(k[a:k.index(';\n',a)]);z=dict((b,a) for a,b in S)
+for t,_ in S[1:]:add(t-.1,wusch(.2),.12)
+def brumm(a,b,g):
+    x=T(b-a);add(a,(np.sin(2*np.pi*50*x)+.5*np.sin(2*np.pi*100*x))*np.minimum(1,x/.3)*np.minimum(1,(b-a-x)/.2),g)
+brumm(0,z['dunkel'],.022);brumm(z['folge'],z['aus'],.022)
+for j in range(3):add(.15+j*.4,klick(),.3)
+add(z['tom'],plopp(),.6);add(z['lampe']+.2,ding(1568),.12);add(z['riech']+.6,falsch(),.18);add(z['senf'],bumm(70),.35)
+for j in range(2):add(z['horch']+.1+j*.3,bumm(60),.7)
+for j in range(4):add(z['schritt']+.05+j*.24,bumm(75),.55)
+add(z['auf']+.05,plopp(),.5);add(z['auf']+.25,ding(1318),.12);add(z['starr'],bumm(55),.5);add(z['nix']+.3,grille(),.07);add(z['blick2'],grille(),.06);add(z['blick2']+.5,grille(),.06)
+add(z['zu']+.2,wusch(.8),.35);add(z['gleich'],bumm(60),.4)
+d=(E[8]-A[8])/3
+for j in range(3):add(z['zahl']+j*d+.03,bumm(90+20*j),.8);add(z['zahl']+j*d+.03,ding(880+j*220),.1)
+add(z['dunkel']-.05,bumm(45),1.0);add(z['dunkel']-.05,klick(),.8);add(z['recht2']+.2,ding(1760),.15);add(z['panik'],falsch(),.2)
+for j in range(5):add(z['panik2']+j*.17,bumm(120),.2)
+for j in range(4):add(z['zehn']+.05+j*.25,bumm(75),.4)
+add(z['neu'],plopp(),.4);add(z['neu']+.1,ding(1318),.12);add(z['folge']+.12,plopp(),.6);add(z['folge']+.3,ding(1976),.13);add(z['aus'],klick(),.9);add(z['aus'],bumm(45),.8)
+M=np.zeros(len(G['o']));bt=60/100;ak=[[45,52,57,60],[41,48,53,57],[43,50,55,59],[40,47,52,56]];hz=lambda q:440*2**((q-69)/12);t=0;i=0
+while t<n:
+    c=ak[(i//8)%4]
+    if not(z['zahl']<t<z['recht']):
+        for f,g in([(hz(c[[0,2,3,2,1,3,2,3][i%8]]+12),.09)] if i%8 not in(3,7) else [])+([(hz(c[0]-12),.26)] if i%4==0 else []):
+            y=zupf(f,.35);a=int(t*sr);y=y[:len(M)-a];M[a:a+len(y)]+=y*g
+    t+=bt/2;i+=1
+fertig(M*.75)
