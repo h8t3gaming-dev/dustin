@@ -1,16 +1,11 @@
 # HASHTAG #f4f IMMER DABEI (Wunsch von Dustin, 22.12.2026)
 In jede neue Beschreibung auf TikTok UND YouTube gehört zusätzlich #f4f, auch in youtube_nacht.json. Es zählt zu den 10 bis 12 Hashtags mit. Die übrigen Hashtag-Regeln gelten weiter.
 
-# BELEGTE ZEITEN
-23.12.2026 10:00 ist schon belegt (0561 paket-dach, TikTok + YouTube). Der Lauf um 1:17 plant dort nichts Zweites, sondern baut für 8 und 12 Uhr und danach den nächsten freien Platz. Immer erst die geplanten Posts prüfen.
-
-# MESSLATTE FÜR ALLE CLIPS (Dustin am 22.12.2026: „DAT SIEHT SEHR GUT AUS, zukünftige Clips alle so aufbauen“)
-Vorlage `neu_z001` (Der Waschbär wäscht gar nicht, Figur in `waschbaer.js`). So sollen ALLE Clips aussehen, egal ob Tier, Comedy oder Wissen:
-- Eigene, sofort erkennbare Hauptfigur mit Details (Fellzeichnung, Ohren, Schwanz), nicht nur eine umgefärbte Nulli.
-- Erster Satz ist eine überraschende Behauptung. Danach trocken erzählt, jeder Satz ein eigenes Bild mit Handlung, alle 1 bis 3 Sekunden ein Schnitt.
-- Wechsel zwischen einer schönen, detaillierten Kulisse (Wald, Teich) und einfarbigen, kräftigen Studio-Hintergründen, dazu Totale, Halbnah, Nah.
-- Kleine Zusatzgags als Schildchen („Hygiene: 0 %“, „Kapitel 1: Bein“) und Requisiten (Brille beim Krebs-Lesen).
-- Stummer Moment kurz vor Schluss, dann Like und Follow mit passendem Spruch.
+# LUSTIG GEHT VOR SCHÖN (Dustin am 22.12.2026 über den Waschbär-Clip: „wo ist der aber lustig?“)
+Der Waschbär-Clip Z001 ist aussortiert: Optik gut, aber nicht lustig. Die Optik von `neu_z001` (eigene Figur mit Details, schöne Kulisse, viele Schnitte, kleine Schildchen) weiter nehmen, den Text NICHT als Vorbild. Reine Fakten-Erzählung reicht nicht.
+- Humor-Messlatte ist Toast & Toaster: trocken, schwarz, böse zu Ende gedacht („Dein Bruder war ein Unfall.“). Auch Tier- und Wissensclips brauchen das.
+- Schwarzer Humor heißt: jemand sagt etwas Schlimmes völlig ruhig. Über Figuren, Tiere, Gegenstände und Situationen, nie über echte Opfer, Gruppen von Menschen oder Selbstverletzung.
+- Vor dem Bauen den Text prüfen: mindestens alle 8 Sekunden ein echter Lacher, Pointe am Schluss. Sonst Text neu schreiben.
 
 # TIERCLIPS UND BUNTER MIX (Wunsch von Dustin, 22.12.2026)
 Jeder Lauf baut: 1 Tierclip + 1 Comedy + 1 Wissen (abwechselnd Technik-Trick und wahre kuriose Geschichte). Das sind 4 Tierclips am Tag. In den Tierclips spielen Tiere die Hauptrolle, nicht Nulli. Tierart jedes Mal wechseln, in status.csv mit Nummern Z001, Z002 … eintragen (wahre Geschichten W001 …). Tierclips abwechselnd in diesen Bauarten:
