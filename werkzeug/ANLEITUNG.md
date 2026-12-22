@@ -1,3 +1,8 @@
+# ERSATZWEGE (Dustin, 22.12.2026: streikt eine Verbindung, automatisch die nächste nehmen)
+- TikTok: Buffer, sonst Metricool (blogId 9130253, gratis 20 Veröffentlichungen im Kalendermonat, wieder ab 1. Januar 2027), sonst tiktok_warteliste.json und im nächsten Lauf zuerst.
+- YouTube: macht die Aufgabe „YouTube hochladen mit Ersatzwegen“ (Zapier, Buffer, Metricool). Bau-Läufe tragen nur in youtube_nacht.json ein.
+- Anderen Weg nur nehmen, wenn sicher ist, dass der erste nichts veröffentlicht hat. Nie doppelt.
+
 # ANFANG STÄRKER (Zahlen vom 22.12.2026)
 Bei den TikTok-Clips mit den meisten Aufrufen schauen die Leute im Schnitt nur 3 bis 4,5 Sekunden zu. Deshalb: in Sekunde 0 schon mitten in der Handlung, der erste Satz ist kurz und selbst schon ein Lacher oder eine Frechheit (kein „Sieben Uhr morgens“, kein Aufbau), nach spätestens 3 Sekunden der zweite Gag oder eine Überraschung im Bild.
 
