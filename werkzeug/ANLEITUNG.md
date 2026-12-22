@@ -1,3 +1,6 @@
+# WUNSCH FÜR 23.12.2026, 8:00 UHR
+Der Lauf um 1:17 baut für 8:00 Uhr (TikTok + YouTube) den Technik-Clip, Richtung Handy wie „Geheime iPhone-Taste“ (`neu_t001`) und IP68 (`neu_t078`): ein überraschender Handy-Trick, den man sofort ausprobieren kann, am besten für iPhone und Android, mit Nulli und trockenem Humor. Thema noch nicht verwendet (status.csv prüfen), Menüpfade per Websuche belegen. Zählt als Wissensclip dieses Laufs. Danach diesen Abschnitt löschen.
+
 # YOUTUBE 10 AM TAG, TIKTOK 12 (Dustin am 22.12.2026: „10 sind ok“)
 Es werden weiter 12 Clips am Tag gebaut, alle kommen auf TikTok. Auf YouTube kommen die Clips von 0, 2, 8, 10, 12, 14, 16, 18, 20 und 22 Uhr. Die Clips von 4 und 6 Uhr ebenfalls in youtube_nacht.json eintragen, aber mit status "reserve" statt "offen", sonst fehlt tagsüber der Platz. Fällt ein YouTube-Clip für 0 oder 8 Uhr aus, den ältesten Reserve-Clip auf diese Zeit und auf "offen" setzen.
 
