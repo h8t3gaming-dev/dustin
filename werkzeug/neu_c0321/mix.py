@@ -1,0 +1,26 @@
+import sys;sys.path.insert(0,'.')
+from ton import *
+D,A,E=laden('c0321');S,z=schnitte('c0321')
+still={'dunkel','fuss','starr'}
+for t,q in S[1:]:
+    if q not in still:add(t-.1,wusch(.2),.12)
+brumm=lambda d:(lambda t:(np.sin(2*np.pi*50*t)+.5*np.sin(2*np.pi*100*t)+.25*np.sin(2*np.pi*150*t))*np.minimum(1,t/.2)*np.minimum(1,(d-t)/.05))(T(d))
+add(0,brumm(z['dunkel']),.03);add(z['auf'],brumm(z['pizza']-z['auf']),.03)
+add(z['frage'],plopp(),.4);add(z['lampe'],ding(1760),.12);add(z['miete']+.35,falsch(),.2);add(z['wach'],bumm(70),.5)
+add(z['schwingt']+.1,wusch(.8),.4);add(z['lampe2'],bumm(55),.8)
+for q in(.2,.27,.45):add(z['lampe2']+q,klick(),.7)
+add(z['dunkel'],bumm(48),.8)
+for j in range(5):add(z['dunkel']+.15+j*.28,grille(),.05)
+add(z['fuss'],plopp(),.3);y=T(.8);add(z['joghurt'],np.sin(2*np.pi*(300+60*np.sin(2*np.pi*6*y))*y)*huelle(.8),.12)
+for j in range(4):add(z['laeuft']+j*.26,bumm(120),.35)
+for j in range(8):add(z['panik']+j*.11,bumm(150+30*(j%3)),.3)
+add(z['milch']+.36,bumm(90),1.0);add(z['milch']+.36,ding(784),.25)
+y=T(.9);add(z['ei']+.1,np.sin(2*np.pi*(900+140*np.sin(2*np.pi*7*y))*y)*huelle(.9),.07)
+add(z['auf'],klick(),.7);add(z['auf']+.02,wusch(.5),.5);add(z['mensch'],bumm(60),.6)
+for j in range(4):add(z['starr']+.15+j*.3,grille(),.06)
+add(z['zu'],wusch(1.4),.25);add(z['pizza']-.08,bumm(55),.7);add(z['pizza']+.35,piep(880),.15);add(z['pizza']+.5,piep(1320),.15)
+add(z['rueck'],wusch(.4),.5);add(z['rueck']+.1,falsch(),.15);add(z['folge']+.05,klick(),.7);add(z['folge']+.12,plopp(),.5);add(z['folge']+.3,ding(1976),.13);add(z['ende']+.55,klick(),.8);add(z['ende']+.57,bumm(50),.6)
+M=musik(96,[[45,52,57,60],[44,52,56,59],[43,50,55,58],[41,48,53,57]],[0,None,2,None,3,None,1,2],bass=(0,2,4,6),lang=.3,g=.12)
+n=len(M);k=np.ones(n)
+for a,b in((z['dunkel'],z['joghurt']),(z['starr'],z['zu'])):k[int(a*sr):int(b*sr)]=0
+fertig(M*np.convolve(k[::50],np.ones(20)/20,'same').repeat(50)[:n]*.8)

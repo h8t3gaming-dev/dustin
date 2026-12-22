@@ -13,6 +13,14 @@ Vorlage: `t069/` (Router hinter dem Sofa). Bausteine: `comic.js` (Comic-Look mit
 - Prüfen: Sofa, Möbel oder Köpfe dürfen die Kamera nicht verdecken, Schattenrisse und Formen dürfen nicht unfreiwillig anstößig aussehen, Text im Bild nicht unter den Untertiteln.
 - Technik 62 bis 80 Sekunden, Comedy 30 bis 45. Comedy-Themen mischen, Steuergeld höchstens jeder fünfte Comedy-Clip.
 
+## Neue Bausteine (22.12.2026 mittags, zuerst diese nehmen)
+- `buehne.js`: gemeinsamer Anfang für k.js (Renderer, Licht, `at`, `kb` Kasten, `zy` Zylinder, `flach`, `schild`, `leinwand`, `boden`, `cp` Kamera, Farben ROT/GRUEN/GELB/PINK). Am Ende `start(S,szene,schilder)`. k.js wird dadurch viel kürzer.
+- `comic.js`: `frucht({haut,arm,schuh,prof,bein,schulter,tief,glatt})` baut Obst, Gemüse, Ei oder Becher im Comic-Look mit denselben Methoden wie `nulli`. Neue Laune `zu` (Augen zugekniffen), `gesicht.dunkel(0..1)` für dunkle Szenen.
+- `ton.py`: `schnitte(ordner)` liest die Schnittzeiten, `musik(bpm,akkorde,muster,...)` macht Musik in einer Zeile, dazu `marimba`, `piep`.
+- Beispiele: `neu_c0561` (Winterstraße, Haus, Lieferwagen, Katapult), `neu_c0321` (Kühlschrank innen, Karotte, Tomate, Ei, Gurke, Joghurt, Licht an/aus), `neu_t078` (Schwimmhalle, unter Wasser, Labor, Staubsaugerbeutel, Werkstatt, Auto).
+- Rendern dauert jetzt nur etwa 5 bis 8 Sekunden pro Clip-Sekunde. k.js und comic.js erst ändern, wenn der Browser die Seite geladen hat.
+- Schneeflocken und Staub nur hinter die Figuren setzen, sonst liegen sie auf den Augen. Große Gegenstände nah an der Kamera (Lieferwagen) in anderen Schnitten ausblenden.
+
 # Schnellweg (seit 22.12.2026, bevorzugt)
 Baukasten statt Einzelvorlagen, alle Dateien liegen direkt in `werkzeug/`:
 - `stimmen.py`: `bau([(m|f, Untertitel, Aussprache|None, Pause, Szene)], ordner, ende)` spricht Mann und Frau gemischt und schreibt `ordner/voice.wav` und `t.json`. Aussprache-Tipps: iPhone = Eifohn, iOS = Ei Oh Ess, App = Äpp, Handy = Händi, Touch = Tatsch, Google = Guhgel.

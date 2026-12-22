@@ -27,3 +27,19 @@ auto=lambda d=1.2:(rausch(d,90,700)+.35*rausch(d,900,3000))*huelle(d,3)
 hupe=lambda d=.35:(lambda t:(np.sign(np.sin(2*np.pi*392*t))+np.sign(np.sin(2*np.pi*494*t)))*.25*np.minimum(1,t/.01)*np.minimum(1,(d-t)/.03))(T(d))
 grille=lambda:(lambda t:np.sin(2*np.pi*4200*t)*np.exp(-t*70)*(1+np.sin(2*np.pi*60*t)))(T(.1))
 zupf=lambda f,d=.5:(lambda t:(np.sin(2*np.pi*f*t)+.35*np.sin(4*np.pi*f*t)*np.exp(-t*9))*np.exp(-t*6.5)*np.minimum(1,t/.004))(T(d))
+
+def schnitte(o):
+    # Liste S aus k.js: gibt [(Zeit, Name)] und {Name: Zeit}
+    D=json.load(open(o+'/t.json'));A=[x['a'] for x in D];E=[x['b'] for x in D];at=lambda i,q:A[i]+q*(E[i]-A[i])
+    k=open(o+'/k.js').read();a=k.index('const S=')+8;S=eval(k[a:k.index(';\n',a)]);return S,dict((b,a) for a,b in S)
+def musik(bpm,ak,muster,bass=(0,3,6),klang=None,lang=.4,okt=12,g=.10):
+    # ak = Liste von 4-Ton-Akkorden (MIDI), muster = 8 Schritte mit Akkordton-Index oder None
+    n=len(G['o'])/sr;M=np.zeros(len(G['o']));hz=lambda q:440*2**((q-69)/12);t=0;i=0;kl=klang or zupf
+    while t<n:
+        c=ak[(i//8)%len(ak)];q=muster[i%8]
+        for f,l in([(hz(c[q]+okt),g)] if q is not None else [])+([(hz(c[0]-12),.26)] if i%8 in bass else []):
+            y=kl(f,lang) if l==g else zupf(f,.45);a=int(t*sr);y=y[:len(M)-a];M[a:a+len(y)]+=y*l
+        t+=30/bpm;i+=1
+    return M
+marimba=lambda f,d=.35:(lambda t:(np.sin(2*np.pi*f*t)+.3*np.sin(2*np.pi*3.93*f*t)*np.exp(-t*30))*np.exp(-t*11)*np.minimum(1,t/.002))(T(d))
+piep=lambda f=1050,d=.13:(lambda t:np.sin(2*np.pi*f*t)*np.minimum(1,t/.003)*np.minimum(1,(d-t)/.01))(T(d))
