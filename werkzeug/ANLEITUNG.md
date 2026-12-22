@@ -6,6 +6,10 @@ Vorlage: `t069/` (Router hinter dem Sofa). Bausteine: `comic.js` (Comic-Look mit
 - Stimme flüssig: `stimmen.bau` kürzt Atempausen selbst. Pausen zwischen Sätzen 0.05 bis 0.12, nur vor Pointen bis 0.25. `tempo_m=.93 bis .96`, `tempo_f=1.08`. WLAN als „Weh-Lann“, Router als „Ruhter“, Couch als „Kautsch“ schreiben.
 - Untertitel groß, 1 bis 3 Wörter (`window.CH=9`, Schrift 118 px, siehe t069/k.html).
 - Schluss: Stimme sagt „Folge mir, …“ mit kleinem Witz, dazu Einblendung „+ Folge mir“.
+- Weitere fertige Beispiele im neuen Stil: `neu_c0461` (Supermarkt, zwei Stimmen, sprechender Automat), `neu_t001` (Handy groß, Menüs, Klopfhand), `neu_c0041` (Keller, Fördertopf, Lieferwagen). Zum Bauen Ordner ohne `neu_` anlegen, text.py eine Ebene höher als ORDNER.py ausführen, dann `cd ORDNER; python3 ../lip.py`, `python3 ORDNER/mix.py`, `bash go.sh ORDNER`. Kulissen und Handlung neu erfinden, nicht dieselben Szenen wiederholen.
+- `python3 shot.py ORDNER t $(python3 proben.py ORDNER)` zeichnet je ein Bild pro Schnitt. Immer alle ansehen: Figuren dürfen nicht halb abgeschnitten sein (für Figur + Gegenstand Kameraabstand etwa 6 bis 7.5), Schriften auf Bildschirmen oben halten, weil die Untertitel bei 70 bis 80 % der Höhe liegen.
+- Rendern dauert rund 13 bis 15 Sekunden pro Clip-Sekunde. Mehrere Clips nacheinander rendern und währenddessen den nächsten vorbereiten.
+- Hochladen nur mit `bash werkzeug/hochladen.sh DATEI kurzname` (Zweig „clips“), keine Videos mehr in main.
 - Prüfen: Sofa, Möbel oder Köpfe dürfen die Kamera nicht verdecken, Schattenrisse und Formen dürfen nicht unfreiwillig anstößig aussehen, Text im Bild nicht unter den Untertiteln.
 - Technik 62 bis 80 Sekunden, Comedy 30 bis 45. Comedy-Themen mischen, Steuergeld höchstens jeder fünfte Comedy-Clip.
 
