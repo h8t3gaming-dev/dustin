@@ -1,3 +1,11 @@
+# WAHRE GESCHICHTEN, VIEL MEHR DAVON (Dustin am 22.12.2026 über den Sirup-Raub: „SOWAS IST LUSTIG, SOWAS LIEBEN DIE LEUTE“)
+- Der Wissensclip ist ab jetzt fast immer eine WAHRE, absurde Geschichte (Vorbild W001 ahornsirup-raub), nur noch etwa jeder dritte ein Technik-Trick. Auch Tierclips dürfen wahre Geschichten sein.
+- Anfang immer mit „Wahre Geschichte:“ und sofort dem irrsten Fakt („Wahre Geschichte: In Kanada wurde Ahornsirup für 18 Millionen Dollar geklaut.“). Dazu Einblendung „WAHRE GESCHICHTE“.
+- Steuergeld-Geschichten ab jetzt am liebsten ECHT, mit Namen der Stadt, Summe und Jahr (Stoff: Schwarzbuch vom Bund der Steuerzahler, Rechnungshöfe, Lokalzeitungen). Höchstens ein Steuer-Clip am Tag. Die Regel „keine Behörden“ gilt dafür nicht, die Stadt darf genannt werden.
+- PFLICHT bei „wahr“: Jede Zahl und jeder Ort durch mindestens zwei seriöse Quellen belegt. Widersprechen sie sich oder hat sich die Stadt dazu erklärt, fair erwähnen oder anderes Thema. Nichts dazuerfinden, Witze klar als Kommentar des Erzählers. Keine Privatpersonen mit Namen, niemandem eine Straftat unterstellen, die nicht gerichtlich festgestellt ist. Keine Unglücke mit Toten.
+- In der Beschreibung statt des Satire-Hinweises: „Wahre Geschichte. Quelle: NAME“. Erfundene Steuer-Clips behalten den Satire-Hinweis und heißen nie „wahr“.
+- Hashtags dazu: #wahregeschichte #kurioses #truestory #funfacts #f4f. Quellen mit Link in status.csv notieren.
+
 # ERSATZWEGE (Dustin, 22.12.2026: streikt eine Verbindung, automatisch die nächste nehmen)
 - TikTok: Buffer, sonst Metricool (blogId 9130253, gratis 20 Veröffentlichungen im Kalendermonat, wieder ab 1. Januar 2027), sonst tiktok_warteliste.json und im nächsten Lauf zuerst.
 - YouTube: macht die Aufgabe „YouTube hochladen mit Ersatzwegen“ (Zapier, Buffer, Metricool). Bau-Läufe tragen nur in youtube_nacht.json ein.
