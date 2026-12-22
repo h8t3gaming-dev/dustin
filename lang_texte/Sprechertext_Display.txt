@@ -1,0 +1,87 @@
+[0:00] Du schaust jeden Tag darauf, tippst, wischst und zoomst. Aber was steckt hinter diesem Glas?
+
+[0:16] In diesem Video zerlegen wir ein Smartphone-Display Schicht für Schicht.
+
+[0:28] Ein Display ist nicht nur eine Scheibe. Es besteht aus mehreren sehr dünnen Schichten.
+
+[0:44] Vereinfacht sind es drei: Schutzglas, Berührungssensor und das eigentliche Bildfeld.
+
+[0:56] Ganz oben liegt das Schutzglas. Es wird chemisch gehärtet, damit es Kratzer und Stöße besser übersteht.
+
+[1:13] Unzerstörbar ist es trotzdem nicht. Darauf liegt meist noch eine dünne Schicht gegen Fingerabdrücke.
+
+[1:29] Darunter, oder direkt ins Display eingebaut, sitzt der Berührungssensor.
+
+[1:40] Er ist ein feines Netz aus Leiterbahnen, die man kaum sehen kann.
+
+[1:54] Ganz unten liegt das Bildfeld. Hier entstehen die Farben, meist mit LCD oder OLED.
+
+[2:09] Vergrößerst du das Bild sehr stark, siehst du winzige Punkte. Das sind die Pixel.
+
+[2:25] Viele Handys haben mehr als zwei Millionen davon.
+
+[2:35] Jedes Pixel setzt sich aus noch kleineren Lichtpunkten zusammen, den Subpixeln.
+
+[2:48] Sie leuchten rot, grün oder blau. Bei manchen Displays teilen sich Nachbarpixel einige davon.
+
+[3:04] Durch unterschiedliche Helligkeit entstehen Mischfarben. Rot und Grün zusammen ergeben zum Beispiel Gelb.
+
+[3:18] Leuchten alle drei voll, siehst du Weiß. Sind alle aus, siehst du Schwarz.
+
+[3:33] Bei acht Bit kann jede Grundfarbe 256 Helligkeitsstufen annehmen.
+
+[3:44] Zusammen ergibt das rund 16,7 Millionen mögliche Farben.
+
+[3:54] Beim LCD leuchten die Pixel nicht selbst. Hinten sitzt eine Hintergrundbeleuchtung.
+
+[4:07] Flüssigkristalle wirken wie winzige Ventile. Sie lassen je nach Spannung mehr oder weniger Licht durch.
+
+[4:24] Farbfilter machen daraus Rot, Grün und Blau.
+
+[4:33] Beim OLED leuchtet jeder Subpixel selbst. Organische Materialien geben Licht ab, wenn Strom fließt.
+
+[4:48] Für Schwarz bleibt das Pixel einfach aus. Deshalb wirkt Schwarz so tief.
+
+[5:02] Dunkle Darstellungen können bei OLED außerdem Strom sparen.
+
+[5:12] Beide Techniken haben Stärken. OLED glänzt bei Kontrast und Bauform.
+
+[5:24] LCDs sind oft günstiger und weniger anfällig für eingebrannte Bilder.
+
+[5:36] Zeigt ein OLED sehr lange dasselbe helle Bild, können einzelne Subpixel stärker altern.
+
+[5:51] Dann bleibt ein blasser Schatten sichtbar. Handys verschieben deshalb manche Symbole unmerklich.
+
+[6:05] Das Bild steht nicht still. Es wird viele Male pro Sekunde neu aufgebaut.
+
+[6:20] Bei 60 Hertz sind es 60 Mal, bei 120 Hertz doppelt so oft. Bewegungen wirken dann flüssiger.
+
+[6:38] Eine höhere Rate verbraucht meist mehr Strom.
+
+[6:47] Und wie merkt das Handy, wo du tippst? Die meisten nutzen kapazitiven Touch.
+
+[7:02] Im Sensor liegt ein Gitter mit elektrischen Feldern. Dein Finger leitet Strom und verändert das Feld.
+
+[7:19] Ein Chip misst, an welchem Kreuzungspunkt sich etwas ändert, und berechnet daraus die Position.
+
+[7:35] So werden auch mehrere Finger gleichzeitig erkannt, etwa beim Zoomen.
+
+[7:47] Normale Handschuhe isolieren. Der Sensor bemerkt deinen Finger dann kaum.
+
+[7:59] Spezielle Handschuhe haben leitende Fäden in den Fingerspitzen.
+
+[8:09] Alles zusammen geht blitzschnell. Der Sensor meldet die Berührung, der Prozessor berechnet die Reaktion.
+
+[8:25] Ein Steuerchip schickt dann die neuen Farbwerte an die Pixel.
+
+[8:37] Ein Sensor misst oft das Umgebungslicht und passt die Helligkeit an.
+
+[8:50] Das schont die Augen im Dunkeln und spart Akku, denn das Display ist einer der großen Stromverbraucher.
+
+[9:08] Fassen wir zusammen. Oben schützt das Glas, darunter erkennt ein Sensor deine Finger.
+
+[9:23] Millionen Pixel erzeugen das Bild, und Chips steuern das Ganze.
+
+[9:35] Weißt du, ob dein Handy ein LCD oder ein OLED hat? Schau in die technischen Daten.
+
+[9:52] Schreib es in die Kommentare.

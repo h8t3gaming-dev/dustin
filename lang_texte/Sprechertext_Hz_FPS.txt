@@ -1,0 +1,73 @@
+[0:00] 120 Hertz, 60 FPS: Diese Angaben siehst du bei Handys, Monitoren und Spielen. Oft werden sie verwechselt.
+
+[0:21] In diesem Video lernst du den Unterschied und warum beide zusammenpassen sollten.
+
+[0:37] Kurz gesagt: FPS beschreibt, wie viele Bilder erzeugt werden. Hertz beschreibt, wie oft der Bildschirm sie anzeigen kann.
+
+[0:59] Das eine macht der Rechner, das andere das Display.
+
+[1:11] Videos und Spiele sind eigentlich viele Einzelbilder hintereinander, wie bei einem Daumenkino.
+
+[1:27] Wechseln sie schnell genug, sieht dein Gehirn eine flüssige Bewegung.
+
+[1:41] FPS steht für Frames per Second, also Bilder pro Sekunde.
+
+[1:55] Bei 60 FPS werden jede Sekunde 60 Bilder geliefert.
+
+[2:08] Hier siehst du den Unterschied. Oben springt der Ball nur selten weiter, unten viermal so oft. Gezeigt in Zeitlupe.
+
+[2:31] Wenige Bilder wirken ruckelig.
+
+[2:38] Bei Spielen berechnen Prozessor und vor allem Grafikchip jedes Bild neu.
+
+[2:53] Je aufwendiger die Grafik, desto länger dauert ein Bild und desto niedriger sind die FPS.
+
+[3:12] Hertz ist eine Einheit für Vorgänge pro Sekunde. Beim Display meint man die Bildwiederholrate.
+
+[3:30] Ein Bildschirm mit 144 Hertz kann sein Bild 144 Mal pro Sekunde erneuern.
+
+[3:47] Ein 120-Hertz-Display kann doppelt so oft ein neues Bild zeigen wie eines mit 60 Hertz.
+
+[4:06] Scrollen und Bewegungen wirken dadurch weicher.
+
+[4:16] Jetzt kommt das Wichtigste. Liefert ein Spiel 200 FPS, zeigt ein 60-Hertz-Bildschirm trotzdem höchstens 60 volle Bilder pro Sekunde.
+
+[4:39] Umgekehrt gilt: Hat der Bildschirm 144 Hertz, das Spiel aber nur 30 FPS, bleiben es 30 verschiedene Bilder.
+
+[5:01] Das schwächere Glied bestimmt, wie flüssig es aussieht.
+
+[5:13] Bei 60 FPS hat der Rechner für jedes Bild rund 16,7 Millisekunden Zeit.
+
+[5:30] Bei 120 FPS sind es nur noch etwa 8,3 Millisekunden.
+
+[5:43] Passen Bildlieferung und Bildschirm nicht zusammen, kann das Bild scheinbar zerreißen.
+
+[5:58] Dabei sieht man oben schon ein neues Bild und unten noch das alte. Das heißt Tearing.
+
+[6:18] VSync gleicht die Ausgabe an den Bildschirm an, kann aber die Eingabe verzögern.
+
+[6:35] Bei G-Sync und FreeSync richtet sich der Bildschirm nach den FPS, innerhalb eines bestimmten Bereichs.
+
+[6:54] Nicht nur der Durchschnitt zählt. Brechen die FPS plötzlich ein, spürt man Ruckler.
+
+[7:11] Gleichmäßige Bilder fühlen sich oft besser an als hohe, stark schwankende Werte.
+
+[7:27] Filme laufen klassisch mit 24 Bildern pro Sekunde. Das wirkt für viele filmreif.
+
+[7:44] Die Bewegungsunschärfe hilft, dass es trotzdem flüssig aussieht.
+
+[7:56] Hohe FPS und hohe Hertz können bei schnellen Spielen helfen. Die Steuerung fühlt sich direkter an.
+
+[8:16] Aus einem Anfänger macht das aber noch keinen Profi.
+
+[8:28] Manche Geräte stehen ab Werk nicht auf der höchsten Rate. Schau in die Einstellungen.
+
+[8:46] Viele Spiele haben eine FPS-Anzeige. Bei Monitoren müssen auch Kabel und Anschluss die Rate unterstützen.
+
+[9:06] Merk dir: FPS kommt vom Rechner oder Video, Hertz gehört zum Bildschirm.
+
+[9:21] Am besten passen beide zusammen. Höhere Werte kosten allerdings oft mehr Strom und Akku.
+
+[9:39] Mit wie viel Hertz und FPS spielst du?
+
+[9:51] Schreib es in die Kommentare.

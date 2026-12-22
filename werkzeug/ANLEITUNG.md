@@ -1,3 +1,9 @@
+# AUSSPRACHE (Dustin am 22.12.2026: „bro der sagt AKTIN falsch“)
+`aussprache.py` gibt der Männerstimme Fachwörter in exakter Lautschrift vor ([[ … ]]), `stimmen.py` benutzt es automatisch, beide Dateien zusammen ins Arbeitsverzeichnis legen. Neue Fremd- oder Fachwörter dort eintragen, statt sie im Text lautmalerisch zu schreiben. Vor dem Rendern mit `V.phonemize(aus(text))` prüfen: Wörter auf -tie, -ie, -ion, englische Wörter, Abkürzungen, Städtenamen. Die Spracherkennung allein merkt falsche Betonung nicht.
+
+# LANGE ERKLÄRVIDEOS (Dustin, 22.12.2026)
+Dustin schickt 10-Minuten-Videos ohne Ton mit Sprechertext. Täglich um 12 Uhr eins komplett auf YouTube (Buffer, regularVideo) und um 13 Uhr dasselbe komplett im Hochformat auf TikTok. Sie sind ZUSÄTZLICH, die 12 kurzen Clips bleiben. Werkzeug: `lang.py` (Stimme), `langbau.py` (yt.mp4 quer, tt.mp4 hoch), `lang_hochladen.sh`. Geplant wird das im Chat, Bau-Läufe lassen 12 Uhr YouTube und 13 Uhr TikTok frei.
+
 # WAHRE GESCHICHTEN, VIEL MEHR DAVON (Dustin am 22.12.2026 über den Sirup-Raub: „SOWAS IST LUSTIG, SOWAS LIEBEN DIE LEUTE“)
 - Der Wissensclip ist ab jetzt fast immer eine WAHRE, absurde Geschichte (Vorbild W001 ahornsirup-raub), nur noch etwa jeder dritte ein Technik-Trick. Auch Tierclips dürfen wahre Geschichten sein.
 - Anfang immer mit „Wahre Geschichte:“ und sofort dem irrsten Fakt („Wahre Geschichte: In Kanada wurde Ahornsirup für 18 Millionen Dollar geklaut.“). Dazu Einblendung „WAHRE GESCHICHTE“.

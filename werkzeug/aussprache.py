@@ -1,0 +1,16 @@
+# Aussprache-Wörterbuch für die Männerstimme (thorsten). aus(text) ersetzt Fachwörter durch exakte Lautschrift [[ … ]].
+import re
+PH={'Aktie':'ˈaktsjə','Aktien':'ˈaktsjən','Aktienmarkt':'ˈaktsjənmˌaɾkt','Aktiengesellschaft':'ˈaktsjənɡəzˌɛlʃaft','Aktiengesellschaften':'ˈaktsjənɡəzˌɛlʃaftən','Aktionär':'aktsjoːnˈɛːɾ','Aktionäre':'aktsjoːnˈɛːrə','Stammaktien':'ʃtˈamˌaktsjən','Vorzugsaktien':'fˈoːɾtsuːksˌaktsjən','AG':'aːɡˈeː',
+'Dividende':'diːvidˈɛndə','Dividenden':'diːvidˈɛndən','Branchen':'brˈaŋʃən','Fonds':'fˈɔŋ','Fondsanteile':'fˈɔŋˌantaɪlə','Depot':'deːpˈoː','Spread':'sprˈɛt','Broker':'brˈoːkɜ','Brokern':'brˈoːkɜn','IPO':'ˈiː pˈeː ˈoː','ETF':'ˈeː tˈeː ˈɛf','ETFs':'ˈeː tˈeː ˈɛfs','DAX':'dˈaks',
+'Trading':'trˈeɪdɪŋ','Traden':'trˈeɪdən','traden':'trˈeɪdən','tradet':'trˈeɪdət','Trader':'trˈeɪdɜ','Daytrader':'dˈeɪtrˌeɪdɜ','Swingtrader':'svˈɪŋtrˌeɪdɜ','Scalping':'skˈɛlpɪŋ','Kerzencharts':'kˈɛɾtsəntʃˌaɾts','Short':'ʃˈɔɾt','CFDs':'tsˈeː ˈɛf dˈeːs','ESMA':'ˈɛsmaː','Stop-Loss':'stˈɔp lˈɔs','Demokonto':'dˈeːmoːkˌɔntoː','Signalgruppe':'zɪɡnˈaːlɡrˌʊpə','Smartphone':'smˈaɾtfoːn',
+'Mining':'mˈaɪnɪŋ','minen':'mˈaɪnən','Miner':'mˈaɪnɜ','Mining-Pools':'mˈaɪnɪŋpˌuːls','Cloud-Mining':'klˈaʊtmˌaɪnɪŋ','Pool':'pˈuːl','Bitcoin':'bˈɪtkɔɪn','Bitcoin-Kurs':'bˈɪtkɔɪnkˌʊɾs','Blockchain':'blˈɔktʃeɪn','Hashfunktion':'hˈɛʃfʊŋktsjˌoːn','Double-Spending-Problem':'dˈabəl spˈɛndɪŋ problˈeːm','Nonce':'nˈɔns','Mempool':'mˈɛmpuːl','Nodes':'nˈoʊts','ASICs':'ˈeɪsɪks','Halving':'hˈaːvɪŋ','SHA-256':'ʃˈaː tsvaɪhˈʊndɜt zˈɛksʊntfˌʊnftsɪç','Terawattstunden':'tˈeːravatʃtˌʊndən','Computer':'kɔmpjˈuːtɜ','Computern':'kɔmpjˈuːtɜn',
+'Coins':'kˈɔɪns','Stablecoins':'stˈeɪbəlkɔɪns','Tokenisierung':'toːkəniːzˈiːrʊŋ','MiCA':'mˈiːkaː','Rug':'rˈak','Quantencomputer':'kvˈantənkɔmpjˌuːtɜ','USA':'uː ɛs ˈaː','EU':'eː ˈuː',
+'Display':'dɪsplˈeɪ','Displays':'dɪsplˈeɪs','Smartphone-Display':'smˈaɾtfoːn dɪsplˌeɪ','120-Hertz-Display':'hˈʊndɜttsvantsɪç hˈɛɾts dɪsplˌeɪ','OLED':'ˈoːlɛt','LCD':'ˈɛl tsˈeː dˈeː','LCDs':'ˈɛl tsˈeː dˈeːs','Touch':'tˈatʃ','Chip':'tʃˈɪp','Chips':'tʃˈɪps','Grafikchip':'ɡrˈɑːfɪktʃˌɪp','Steuerchip':'ʃtˈɔøɜtʃˌɪp','Subpixel':'zˈʊppˌɪksəl','Subpixeln':'zˈʊppˌɪksəln','Handy':'hˈɛndiː','Handys':'hˈɛndiːs',
+'FPS':'ˈɛf pˈeː ˈɛs','FPS-Anzeige':'ˈɛf pˈeː ˈɛs ˈantsaɪɡə','Frames':'frˈeɪms','per':'pˈøːɾ','Second':'sˈɛkənt','VSync':'vˈiːsɪŋk','G-Sync':'dʒˈiːsɪŋk','FreeSync':'frˈiːsɪŋk','Tearing':'tˈɛːrɪŋ','Scrollen':'skrˈoːlən','WLAN':'vˈeːlaːn','Router':'rˈuːtɜ','Chance':'ʃˈaŋsə','Chancen':'ʃˈaŋsən','Hardware':'hˈaɾtvɛːɾ','Zoomen':'tsˈuːmən','zoomst':'tsˈuːmst','Like':'lˈaɪk','Follow':'fˈɔloʊ'}
+ZAHL={'3,125':'drei Komma eins zwei fünf','1,56':'eins Komma fünf sechs','16,7':'sechzehn Komma sieben','8,3':'acht Komma drei','2016':'zweitausendsechzehn','2024':'zweitausendvierundzwanzig','2026':'zweitausendsechsundzwanzig','2028':'zweitausendachtundzwanzig','2140':'zweitausendeinhundertvierzig','256':'zweihundertsechsundfünfzig'}
+def aus(t):
+    if 'Frames per Second' not in t:ph={k:v for k,v in PH.items() if k!='per'}
+    else:ph=PH
+    r=re.compile(r'(?<![\w-])('+'|'.join(sorted(map(re.escape,[*ph,*ZAHL]),key=len,reverse=True))+r')(?![\w]|-\w)([.,:;?!]*)')
+    # Satzzeichen mit in die Klammer, sonst verschluckt Piper die Pause
+    return r.sub(lambda m:f'[[ {ph[m[1]]}{m[2]} ]]' if m[1] in ph else ZAHL[m[1]]+m[2],t)

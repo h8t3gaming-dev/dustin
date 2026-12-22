@@ -1,0 +1,123 @@
+[0:00] Jede Sekunde arbeiten weltweit riesige Mengen von Computern an einem Zahlenrätsel. Man nennt das Mining.
+
+[0:10] In diesem Video erfährst du, was dabei passiert, wer daran verdient und warum es so viel Strom braucht.
+
+[0:22] Stell dir vor, Mia will Tom etwas Bitcoin schicken. Normalerweise würde eine Bank prüfen, ob sie genug Geld hat.
+
+[0:35] Bei Bitcoin gibt es keine Bank. Trotzdem darf niemand Geld ausgeben, das er nicht besitzt.
+
+[0:46] Eine Datei kann man beliebig oft kopieren. Digitales Geld darf man aber nicht zweimal ausgeben können.
+
+[0:57] Das nennt man das Double-Spending-Problem. Bitcoin löst es mit einem Netzwerk und mit Mining.
+
+[1:07] Alle Zahlungen stehen in einem öffentlichen Kassenbuch. Tausende Computer speichern eine eigene Kopie davon.
+
+[1:17] Diese Computer heißen Knoten oder Nodes. Sie kontrollieren sich gegenseitig.
+
+[1:24] Mia unterschreibt ihre Zahlung digital mit ihrem privaten Schlüssel. Nur sie kennt ihn.
+
+[1:33] Jeder im Netzwerk kann prüfen, dass die Unterschrift echt ist, ohne den Schlüssel zu sehen.
+
+[1:44] Die Zahlung ist aber noch nicht bestätigt. Sie landet erst in einem Warteraum, dem Mempool.
+
+[1:54] Miner wählen daraus Zahlungen aus. Wer eine höhere Gebühr zahlt, kommt meistens schneller dran.
+
+[2:04] Die ausgewählten Zahlungen werden in einem Block gesammelt. Jeder Block baut auf dem vorherigen auf.
+
+[2:15] So entsteht eine Kette von Blöcken, die Blockchain.
+
+[2:21] Um Blöcke zu verbinden, nutzt Bitcoin eine Hashfunktion namens SHA-256. Sie erzeugt aus Daten eine Art Fingerabdruck.
+
+[2:33] Ändert sich nur ein einziges Zeichen, sieht der Fingerabdruck völlig anders aus.
+
+[2:42] Zurückrechnen kann man ihn nicht. Aus dem Ergebnis lassen sich die Daten nicht erraten.
+
+[2:52] Jetzt kommt das Rätsel. Der Fingerabdruck des Blocks muss kleiner sein als ein Zielwert.
+
+[3:02] Vereinfacht gesagt: Er muss mit sehr vielen Nullen beginnen.
+
+[3:09] Dafür verändern Miner eine Zahl im Block, die Nonce, und berechnen den Fingerabdruck neu.
+
+[3:19] Es gibt keine Abkürzung. Man kann nur raten, raten und nochmals raten.
+
+[3:27] Stell es dir wie Würfeln vor. Du brauchst viele Sechsen hintereinander.
+
+[3:35] Wer mehr Würfel gleichzeitig wirft, hat bessere Chancen. Sicher gewinnt aber niemand.
+
+[3:44] Findet ein Miner eine passende Zahl, schickt er seinen Block sofort an das Netzwerk.
+
+[3:54] Die anderen können die Lösung in Sekundenbruchteilen prüfen. Suchen ist schwer, prüfen ist leicht.
+
+[4:04] Die Knoten prüfen den ganzen Block. Verstößt er gegen die Regeln, wird er abgelehnt.
+
+[4:14] Dann war die ganze Arbeit umsonst. Schummeln lohnt sich also kaum.
+
+[4:22] Im Durchschnitt entsteht etwa alle zehn Minuten ein neuer Block.
+
+[4:30] Manchmal dauert es nur Sekunden, manchmal viel länger, weil alles vom Zufall abhängt.
+
+[4:39] Was passiert, wenn mehr Computer mitmachen? Dann würden Blöcke zu schnell gefunden.
+
+[4:48] Deshalb passt Bitcoin alle 2016 Blöcke die Schwierigkeit an, also ungefähr alle zwei Wochen.
+
+[4:58] Mehr Rechenleistung macht das Rätsel schwerer, weniger macht es leichter.
+
+[5:05] Warum macht jemand das? Der Sieger erhält eine Belohnung in neuen Bitcoin.
+
+[5:14] Seit April 2024 sind es 3,125 Bitcoin pro Block. Dazu kommen die Gebühren der Zahlungen.
+
+[5:25] Etwa alle vier Jahre wird die Belohnung halbiert. Das nennt man Halving.
+
+[5:33] Das nächste Halving wird ungefähr 2028 erwartet. Dann gibt es nur noch rund 1,56 Bitcoin pro Block.
+
+[5:45] Insgesamt wird es nie mehr als 21 Millionen Bitcoin geben. Der größte Teil ist schon geschaffen.
+
+[5:56] Die letzten Bruchteile entstehen erst um das Jahr 2140. Danach leben Miner vor allem von Gebühren.
+
+[6:07] Nehmen wir an, jemand ändert heimlich eine alte Zahlung. Dann ändert sich der Fingerabdruck dieses Blocks.
+
+[6:18] Der nächste Block passt nicht mehr dazu, und alle folgenden auch nicht.
+
+[6:27] Der Fälscher müsste alles neu berechnen und dabei schneller sein als der ehrliche Rest.
+
+[6:37] Wer mehr als die Hälfte der Rechenleistung kontrolliert, könnte eigene Zahlungen rückgängig machen.
+
+[6:46] Fremde Unterschriften fälschen könnte er damit nicht. Bei Bitcoin wäre so ein Angriff extrem teuer.
+
+[6:57] Am Anfang konnte man mit einem normalen Computer minen. Später kamen Grafikkarten.
+
+[7:06] Heute nutzt man ASICs. Das sind Spezialgeräte, die nur SHA-256 berechnen, dafür enorm schnell.
+
+[7:15] Allein findet ein kleiner Miner vielleicht jahrelang keinen Block. Deshalb schließen sich viele zu Mining-Pools zusammen.
+
+[7:27] Sie rechnen gemeinsam und teilen die Belohnung nach geleisteter Arbeit. Der Pool behält eine Gebühr.
+
+[7:37] Mining braucht sehr viel Strom. Schätzungen liegen bei weit über hundert Terawattstunden im Jahr.
+
+[7:47] Das ist vergleichbar mit dem Verbrauch eines ganzen Landes.
+
+[7:54] Kritiker sehen darin eine große Belastung für das Klima. Alte Geräte werden außerdem zu Elektroschrott.
+
+[8:05] Befürworter sagen, der Aufwand schützt das Netzwerk und nutzt teilweise Strom, der sonst verloren ginge.
+
+[8:15] Wie sauber Mining ist, hängt stark davon ab, woher der Strom kommt.
+
+[8:24] Ob sich Mining lohnt, hängt vom Bitcoin-Kurs, der Schwierigkeit, der Hardware und dem Strompreis ab.
+
+[8:34] Zieh alle Kosten von den Einnahmen ab. Erst was übrig bleibt, ist Gewinn.
+
+[8:44] In Deutschland ist Strom teuer. Privates Bitcoin Mining lohnt sich deshalb meistens nicht.
+
+[8:53] Dazu kommen Lärm, Hitze und der Preis der Geräte.
+
+[9:00] Sei vorsichtig bei Angeboten, die sichere Gewinne mit Mining versprechen. Sichere Gewinne gibt es nicht.
+
+[9:10] Gerade beim Cloud-Mining gab es viele Betrugsfälle. Auch Steuern solltest du vorher klären.
+
+[9:20] Fassen wir zusammen. Miner sammeln Zahlungen in Blöcken und suchen durch Raten eine passende Zahl.
+
+[9:30] Das Netzwerk prüft das Ergebnis, der Sieger wird belohnt, und die Kette wird schwerer zu fälschen.
+
+[9:41] Mining ersetzt also das Vertrauen in eine Bank durch Regeln, Mathematik und viel Rechenarbeit.
+
+[9:51] Ist das den Stromverbrauch wert? Schreib deine Meinung in die Kommentare.
