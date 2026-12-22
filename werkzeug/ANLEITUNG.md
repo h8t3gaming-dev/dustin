@@ -57,3 +57,9 @@ Die 50 verschiedenen Sprechtexte liegen in `werkzeug/storys.json` (falls die pri
 - Frau: `werkzeug/frau.py` (Supertonic 3), Stimme und Tempo wie dort eingestellt, 44100 Hz, gleich laut wie der Mann. Nicht mehr `kerstin-low`, die gefiel Dustin nicht. Von Dustin ausgewählt, fest eingestellt (`STIMME=0`).
 - Nie `thorsten_emotional` verwenden. Witz über Text, Timing und Bild erzeugen, nicht über Geschrei.
 - Figuren sinnvoll auf Mann und Frau verteilen. In Dialogen beide nutzen.
+
+
+# YOUTUBE NACHTS (ab 22.12.2026)
+Die Clips von 0, 2, 4, 6 und 8 Uhr lädt eine eigene Aufgabe zur selben Uhrzeit wie TikTok über Zapier auf YouTube. Der Bau-Lauf trägt sie dafür in `youtube_nacht.json` (Hauptordner, Zweig main) ein, NICHT in Metricool für YouTube. Eintrag:
+{"zeit":"2026-12-23T02:00","kurzname":"...","video":"Link aus hochladen.sh","titel":"... #shorts","beschreibung":"vollständiger YouTube-Text","tags":["..."],"kategorie":"23 oder 28","status":"offen"}
+Vor dem Schreiben immer `git pull`, danach sofort pushen. Nur anhängen, fremde Einträge nicht ändern. Erledigte Einträge haben status "fertig" und den YouTube-Link.
