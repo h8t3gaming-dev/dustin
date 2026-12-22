@@ -1,3 +1,6 @@
+# ANFANG STÄRKER (Zahlen vom 22.12.2026)
+Bei den TikTok-Clips mit den meisten Aufrufen schauen die Leute im Schnitt nur 3 bis 4,5 Sekunden zu. Deshalb: in Sekunde 0 schon mitten in der Handlung, der erste Satz ist kurz und selbst schon ein Lacher oder eine Frechheit (kein „Sieben Uhr morgens“, kein Aufbau), nach spätestens 3 Sekunden der zweite Gag oder eine Überraschung im Bild.
+
 # POSTEN AB 22.12.2026, 22 UHR (geht dem Aufgabentext und allen älteren Abschnitten vor)
 - YOUTUBE: ALLE Clips, auch die von 10 bis 22 Uhr, nur noch in youtube_nacht.json eintragen (zeit = TikTok-Uhrzeit, status "offen", die von 4 und 6 Uhr "reserve"). NICHT mehr über Metricool. Eine eigene Aufgabe lädt alle 2 Stunden einen hoch (1:18, 3:18, 5:18 …). ERROR-Posts von YouTube nicht mehr selbst nachtragen.
 - TIKTOK: heißt seit 22.12.2026 nullplantv.1 (vorher petermenis33) und läuft nur noch über Buffer, Ablauf und Kennungen stehen im Aufgabentext. Nicht über Metricool (20 Gratis-Posts im Dezember verbraucht).
