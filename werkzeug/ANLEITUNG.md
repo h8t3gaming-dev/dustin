@@ -1,3 +1,6 @@
+# BELEGTE ZEITEN
+23.12.2026 10:00 ist schon belegt (0561 paket-dach, TikTok + YouTube). Der Lauf um 1:17 plant dort nichts Zweites, sondern baut für 8 und 12 Uhr und danach den nächsten freien Platz. Immer erst die geplanten Posts prüfen.
+
 # MESSLATTE FÜR ALLE CLIPS (Dustin am 22.12.2026: „DAT SIEHT SEHR GUT AUS, zukünftige Clips alle so aufbauen“)
 Vorlage `neu_z001` (Der Waschbär wäscht gar nicht, Figur in `waschbaer.js`). So sollen ALLE Clips aussehen, egal ob Tier, Comedy oder Wissen:
 - Eigene, sofort erkennbare Hauptfigur mit Details (Fellzeichnung, Ohren, Schwanz), nicht nur eine umgefärbte Nulli.
