@@ -1,3 +1,20 @@
+# Schnellweg (seit 22.12.2026, bevorzugt)
+Baukasten statt Einzelvorlagen, alle Dateien liegen direkt in `werkzeug/`:
+- `stimmen.py`: `bau([(m|f, Untertitel, Aussprache|None, Pause, Szene)], ordner, ende)` spricht Mann und Frau gemischt und schreibt `ordner/voice.wav` und `t.json`. Aussprache-Tipps: iPhone = Eifohn, iOS = Ei Oh Ess, App = Äpp, Handy = Händi, Touch = Tatsch, Google = Guhgel.
+- `figur.js`: `figur({...})` baut jede Obst- oder Gemüsefigur aus Halbmaßen und Breitenprofil, mit Gesicht (Launen wut, platt, froh, schreck), Lippen, Armen, Beinen. Dazu Licht, Schilder, Kästen.
+- `unter.js`: Untertitel, Hervorhebung je Sprecher in eigener Farbe. `ton.py`: Geräusche und Mischung.
+- `shot.py ORDNER t 0 1 5 ...` macht Standbilder und die Übersicht `ORDNER/bogen.jpg` (nur diese ansehen spart viel). `go.sh ORDNER` rendert.
+
+Ablauf: leerer Arbeitsordner, `setup.sh`, alles aus `werkzeug/` hineinkopieren (auch `lip.py`, `frau.py`, `asr_44100.py`). Text nach dem Muster `brunnen/text.py` schreiben (`python3 -c` oder Kopie im Hauptordner), dann im Unterordner `python3 ../lip.py` und zum Gegenhören `python3 ../asr_44100.py` (Link auf `sherpa-onnx-whisper-small` nötig). `python3 -m http.server 8125 &` im Hauptordner. Standbilder, `python3 ORDNER/mix.py`, `bash go.sh ORDNER`.
+Die Stimmen klingen bei jedem Aufruf leicht anders: Nach neuem Sprechen immer auch `lip.py` und `mix.py` neu ausführen. Zeiten in Bild und Ton immer aus `t.json` ableiten.
+
+Beispiele: `brunnen` (Zitrone und Kirsche, draußen, Autos, Wasser), `giesskannen` (Aubergine und Gurke, Keller, Lieferwagen), `t001` (Technik als SVG: Handy, Hand, Menüs, Karten).
+Bisherige Figuren: Kartoffel, Zitrone, Kirsche, Aubergine, Gurke. Bisherige Kulissen: Rathaus, Park, Kreisverkehr, Keller. Beim nächsten Clip andere nehmen.
+
+Gelernt: Erstes Bild prüfen (keine geschlossenen Augen, Haken sofort sichtbar). Kamera nicht in Häuser setzen. Zeigehand im Technik-Clip nach rechts aus dem Bild führen, nicht über die Untertitel. Technik-Clips 65 bis 80 Sekunden.
+
+---
+(Älterer Weg, Hinweise gelten weiter:)
 # So entsteht ein Clip (Vorlage: parkbank)
 1. Leeren Arbeitsordner anlegen, `setup.sh` ausführen, Vorlage `parkbank/*` und `lip.py` hineinkopieren.
 2. `tts.py`: Sätze (Untertitel, Stimmung, Tempo, optional Aussprache) anpassen. Stimmen siehe Abschnitt „Stimmen“ (die Vorlage parkbank nutzt schon die Frauenstimme über frau.py). Zahlen für die Aussprache ausschreiben. Dann `python3 tts.py && python3 lip.py`, mit `../bitcoin/asr.py` gegenhören (Transkript prüfen, falsch verstandene Wörter umschreiben). Gesamtlänge 30 bis 45 Sekunden.
