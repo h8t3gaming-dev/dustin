@@ -22,6 +22,10 @@ Vorlage: `t069/` (Router hinter dem Sofa). Bausteine: `comic.js` (Comic-Look mit
 - Rendern dauert jetzt nur etwa 5 bis 8 Sekunden pro Clip-Sekunde. k.js und comic.js erst ändern, wenn der Browser die Seite geladen hat.
 - Schneeflocken und Staub nur hinter die Figuren setzen, sonst liegen sie auf den Augen. Große Gegenstände nah an der Kamera (Lieferwagen) in anderen Schnitten ausblenden.
 
+- Schlusssatz: „… ein Follow da“ klingt bei der Männerstimme wie „Verluter“. Sicher verständlich ist die Aussprache `Lasst gerne ein Leik da, und ein Follo. …`, Untertitel „Lasst gerne ein Like da und ein Follow.“
+- Vor dem Bauen die Nummer in status.csv als „in Arbeit“ eintragen und sofort pushen, kurz vor dem Einplanen noch einmal `git fetch` und status.csv lesen. Mehrere Sitzungen arbeiten gleichzeitig.
+- Weiteres Beispiel: `neu_c0861` (Herbstpark, Laufen mit Kamerafahrt, Oma mit Rollator, Ente, Lunge, Smartwatch mit Gesicht).
+
 # Schnellweg (seit 22.12.2026, bevorzugt)
 Baukasten statt Einzelvorlagen, alle Dateien liegen direkt in `werkzeug/`:
 - `stimmen.py`: `bau([(m|f, Untertitel, Aussprache|None, Pause, Szene)], ordner, ende)` spricht Mann und Frau gemischt und schreibt `ordner/voice.wav` und `t.json`. Aussprache-Tipps: iPhone = Eifohn, iOS = Ei Oh Ess, App = Äpp, Handy = Händi, Touch = Tatsch, Google = Guhgel.
