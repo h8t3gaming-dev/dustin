@@ -1,3 +1,14 @@
+# STIL AB 22.12.2026 (Vorgabe von Dustin, gilt für Comedy UND Technik, geht allem weiter unten vor)
+Vorlage: `t069/` (Router hinter dem Sofa). Bausteine: `comic.js` (Comic-Look mit schwarzen Konturen, Hausfigur „Nulli“), `figur.js` (Obst und Gemüse), `unter.js`, `ton.py`, `stimmen.py`.
+- Erzählung in „Du“-Form: Zuschauer sofort in eine Lage werfen, dann Problem, Wendung, Lösung oder Pointe. Trockener Humor, kurze Hauptsätze, die ineinandergreifen.
+- Alle 1 bis 3 Sekunden ein neuer Bildausschnitt (Liste `S` in k.js: Startzeit aus `at(Satz, Anteil)`, Name). Wechsel zwischen Gesicht nah, Gegenstand nah, Totale. Jeder Schnitt zeigt genau das, was gerade gesagt wird.
+- Hausfigur Nulli: `nulli({haut,pulli,hose})`, Methoden `gesicht({laune,o,w,lx,ly})`, `hand(i,x,y,z,rz,zeigen)`, `haltung('steh'|'geh'|'sitz'|'knie')`. Nulli spielt in Technik-Clips das „Du“. In Comedy-Clips Obst- und Gemüsefiguren oder Nulli mit Nebenfiguren in anderen Farben. Für Obst im Comic-Look `TM` und `co` aus comic.js benutzen.
+- Stimme flüssig: `stimmen.bau` kürzt Atempausen selbst. Pausen zwischen Sätzen 0.05 bis 0.12, nur vor Pointen bis 0.25. `tempo_m=.93 bis .96`, `tempo_f=1.08`. WLAN als „Weh-Lann“, Router als „Ruhter“, Couch als „Kautsch“ schreiben.
+- Untertitel groß, 1 bis 3 Wörter (`window.CH=9`, Schrift 118 px, siehe t069/k.html).
+- Schluss: Stimme sagt „Folge mir, …“ mit kleinem Witz, dazu Einblendung „+ Folge mir“.
+- Prüfen: Sofa, Möbel oder Köpfe dürfen die Kamera nicht verdecken, Schattenrisse und Formen dürfen nicht unfreiwillig anstößig aussehen, Text im Bild nicht unter den Untertiteln.
+- Technik 62 bis 80 Sekunden, Comedy 30 bis 45. Comedy-Themen mischen, Steuergeld höchstens jeder fünfte Comedy-Clip.
+
 # Schnellweg (seit 22.12.2026, bevorzugt)
 Baukasten statt Einzelvorlagen, alle Dateien liegen direkt in `werkzeug/`:
 - `stimmen.py`: `bau([(m|f, Untertitel, Aussprache|None, Pause, Szene)], ordner, ende)` spricht Mann und Frau gemischt und schreibt `ordner/voice.wav` und `t.json`. Aussprache-Tipps: iPhone = Eifohn, iOS = Ei Oh Ess, App = Äpp, Handy = Händi, Touch = Tatsch, Google = Guhgel.
