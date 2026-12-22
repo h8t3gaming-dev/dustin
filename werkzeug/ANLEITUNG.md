@@ -1,3 +1,6 @@
+# YOUTUBE: WARTESCHLANGE (22.12.2026, geht dem Nachholen im Aufgabentext vor)
+YouTube lässt nur etwa 10 Uploads in 24 Stunden zu. Die Aufgabe „YouTube-Clips hochladen und nachholen“ läuft jetzt alle 2 Stunden um :05 Uhr und holt fehlgeschlagene YouTube-Posts selbst nach. Bau-Läufe tragen ERROR-Posts deshalb NICHT mehr selbst nach, damit nichts doppelt erscheint. Alles andere bleibt: 10 bis 22 Uhr Metricool, 0 bis 8 Uhr youtube_nacht.json.
+
 # BELEGTE ZEITEN
 23.12.2026 10:00 ist schon belegt (0561 paket-dach, TikTok + YouTube). Der Lauf um 1:17 plant dort nichts Zweites, sondern baut für 8 und 12 Uhr und danach den nächsten freien Platz. Immer erst die geplanten Posts prüfen.
 
