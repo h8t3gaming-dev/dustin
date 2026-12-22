@@ -1,3 +1,10 @@
+# BELEGTE ZEITEN
+23.12.2026 10:00 ist schon belegt (0561 paket-dach, TikTok + YouTube). Der Lauf um 1:17 plant dort nichts Zweites, sondern baut für 8 und 12 Uhr und danach den nächsten freien Platz. Immer erst die geplanten Posts prüfen.
+
+# VORLAGE FÜR HUMOR UND DIALOG: `neu_e002` (Toast und Toaster, 22.12.2026)
+Zwei Figuren streiten, kurze trockene Antworten, jede Antwort macht es schlimmer, die böse Pointe kommt am Ende zurück („Du siehst aus wie dein Bruder.“). 30 bis 40 Sekunden. Stimmen: Sprecher normal, eine Figur höher, eine tiefer (siehe text.py), Sprecherfarben m/f/k in buehne.js. Diesen Aufbau für die meisten Comedy- und Tierclips nehmen, mit immer neuen Figuren und Geschichten. Kurze Tierclips (5 bis 15 s, Tier mit genervtem Dialog) sind auch erwünscht, Beispiele von Dustin gingen in diese Richtung.
+Dustin ist etwa eine Woche weg und will nicht gefragt werden: einfach nach Plan weiterbauen und posten.
+
 # HASHTAG #f4f IMMER DABEI (Wunsch von Dustin, 22.12.2026)
 In jede neue Beschreibung auf TikTok UND YouTube gehört zusätzlich #f4f, auch in youtube_nacht.json. Es zählt zu den 10 bis 12 Hashtags mit. Die übrigen Hashtag-Regeln gelten weiter.
 
@@ -14,9 +21,6 @@ B) TIER BENIMMT SICH WIE EIN MENSCH, 12 bis 25 Sekunden, EIN Gag, fast ohne Erz�
 C) TIER MIT VERTONTEN GEDANKEN, 15 bis 30 Sekunden: Tier tut etwas Normales, die Stimme spricht laut aus, was es denkt („Ich muss mal. JETZT. Aus dem Weg!“). Kurz, hektisch, große Schrift.
 Wahre kuriose Geschichten (60 bis 75 Sekunden): Alltagsgegenstand, unglaubliche Zahl im ersten Satz, wie es ging, wie es aufflog. Nur gut belegte Fälle, keine Namen von Privatpersonen, nichts als Anleitung zum Nachmachen.
 Nur eigene Figuren, Texte und Ideen, keine fremden Clips, Figuren oder fremdes Bildmaterial übernehmen. Die Tiere tun sich nichts Grausames an, keine echten Quälereien als Witz. In den kurzen Bauarten B und C reicht am Ende die Einblendung „❤ Like + Folgen“, der gesprochene Satz darf dort wegfallen, wenn er den Gag bremst.
-
-# IDEE ZUERST BAUEN (Dustin hat gelacht): Toast und Toaster
-Ein Toast redet vor dem Frühstück mit dem Toaster: „Mach mich goldbraun, nicht wieder so wie meinen Bruder.“ Toaster: „Dein Bruder war ein Unfall.“ Im Hintergrund liegt der Bruder, komplett schwarz. Toaster hat nur zwei Stufen: „noch gefroren“ und „Kohle“. Als eigene Idee E002 im nächsten Comedy-Platz bauen, danach diesen Abschnitt löschen.
 
 # HAUPTFIGUR WECHSELN (Wunsch von Dustin, 22.12.2026)
 - Nulli höchstens in jedem dritten Clip als Hauptfigur, nie in zwei Clips hintereinander (in status.csv die Hauptfigur mit notieren). Sonst eine andere Hauptfigur im selben Comic-Look: Tiere (Katze, Taube, Hund, Waschbär, Faultier), Obst und Gemüse, Gegenstände mit Gesicht (Toaster, Wecker, Kaffeetasse, Handy). Gilt auch für Technik-Clips. Keine Monster, keine bekannten Figuren.
