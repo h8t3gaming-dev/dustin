@@ -1,3 +1,6 @@
+# YOUTUBE 10 AM TAG, TIKTOK 12 (Dustin am 22.12.2026: „10 sind ok“)
+Es werden weiter 12 Clips am Tag gebaut, alle kommen auf TikTok. Auf YouTube kommen die Clips von 0, 2, 8, 10, 12, 14, 16, 18, 20 und 22 Uhr. Die Clips von 4 und 6 Uhr ebenfalls in youtube_nacht.json eintragen, aber mit status "reserve" statt "offen", sonst fehlt tagsüber der Platz. Fällt ein YouTube-Clip für 0 oder 8 Uhr aus, den ältesten Reserve-Clip auf diese Zeit und auf "offen" setzen.
+
 # YOUTUBE: WARTESCHLANGE (22.12.2026, geht dem Nachholen im Aufgabentext vor)
 YouTube lässt nur etwa 10 Uploads in 24 Stunden zu. Die Aufgabe „YouTube-Clips hochladen und nachholen“ läuft jetzt alle 2 Stunden um :05 Uhr und holt fehlgeschlagene YouTube-Posts selbst nach. Bau-Läufe tragen ERROR-Posts deshalb NICHT mehr selbst nach, damit nichts doppelt erscheint. Alles andere bleibt: 10 bis 22 Uhr Metricool, 0 bis 8 Uhr youtube_nacht.json.
 

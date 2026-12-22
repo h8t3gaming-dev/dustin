@@ -72,7 +72,7 @@
    "lustig"
   ],
   "kategorie": "23",
-  "status": "offen"
+  "status": "reserve"
  },
  {
   "zeit": "2026-12-23T06:00",
@@ -91,6 +91,6 @@
    "animation"
   ],
   "kategorie": "23",
-  "status": "offen"
+  "status": "reserve"
  }
 ]
