@@ -1,3 +1,11 @@
+# MESSLATTE FÜR ALLE CLIPS (Dustin am 22.12.2026: „DAT SIEHT SEHR GUT AUS, zukünftige Clips alle so aufbauen“)
+Vorlage `neu_z001` (Der Waschbär wäscht gar nicht, Figur in `waschbaer.js`). So sollen ALLE Clips aussehen, egal ob Tier, Comedy oder Wissen:
+- Eigene, sofort erkennbare Hauptfigur mit Details (Fellzeichnung, Ohren, Schwanz), nicht nur eine umgefärbte Nulli.
+- Erster Satz ist eine überraschende Behauptung. Danach trocken erzählt, jeder Satz ein eigenes Bild mit Handlung, alle 1 bis 3 Sekunden ein Schnitt.
+- Wechsel zwischen einer schönen, detaillierten Kulisse (Wald, Teich) und einfarbigen, kräftigen Studio-Hintergründen, dazu Totale, Halbnah, Nah.
+- Kleine Zusatzgags als Schildchen („Hygiene: 0 %“, „Kapitel 1: Bein“) und Requisiten (Brille beim Krebs-Lesen).
+- Stummer Moment kurz vor Schluss, dann Like und Follow mit passendem Spruch.
+
 # TIERCLIPS UND BUNTER MIX (Wunsch von Dustin, 22.12.2026)
 Jeder Lauf baut: 1 Tierclip + 1 Comedy + 1 Wissen (abwechselnd Technik-Trick und wahre kuriose Geschichte). Das sind 4 Tierclips am Tag. In den Tierclips spielen Tiere die Hauptrolle, nicht Nulli. Tierart jedes Mal wechseln, in status.csv mit Nummern Z001, Z002 … eintragen (wahre Geschichten W001 …). Tierclips abwechselnd in diesen Bauarten:
 A) TIERWISSEN, 62 bis 75 Sekunden, trocken erzählt wie ein kleiner Krimi: überraschende Behauptung über ein Alltagstier im ersten Satz, dann was es wirklich tut, absurde Vergleiche aus dem Menschenleben (Gepäck, Miete, Feierabend), ein Mythos wird richtiggestellt, trockene Pointe. Flacher Comic-Look, ruhiger Hintergrund, 1 bis 2 große Wörter. Beispiele: Waschbär wäscht gar nicht, Krähen merken sich Gesichter, Faultier und der wöchentliche Klogang, Tauben als Postboten, Eichhörnchen vergessen Verstecke. FAKTEN vorher per Websuche an seriösen Quellen prüfen, Unsicheres weglassen.
