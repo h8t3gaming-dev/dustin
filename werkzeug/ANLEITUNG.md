@@ -1,3 +1,10 @@
+# HUMOR UND SLANG (Wunsch von Dustin, 22.12.2026, „ich knick ja ab“, gilt für alle Comedy-Clips)
+- Lockere Freundes-Sprache in den Dialogen: „Digga“, „Moruk“, „was labert die“, „Alter“, „wild“. Sparsam und treffend, 2 bis 4 Mal pro Clip, die Erzählung bleibt gut verständlich. Aussprache immer mit der Spracherkennung prüfen (siehe `neu_c0441b/text.py`). Slang nicht an Herkunft oder Klischees knüpfen, alle Figuren dürfen so reden.
+- Immer mehr Dialog: Kumpel, der alles schlimmer macht (Kevin mit Kopfhörern), Chefin Zitronengelb mit roter Brille, die „5G-Katze“ als Dauergast. Daneben laufend neue Figuren erfinden: Tiere, Gegenstände mit Gesicht, Obst, Monster. Nicht jeder Clip mit Nulli.
+- Neben den 50 Texten dürfen EIGENE Ideen gebaut werden: lustige Alltagsmomente mit Freunden, Ironie, Satire. Beispiele: Gruppenchat-Panne, „bin in 5 Minuten da“, Umzug mit Kumpels, Döner um 3 Uhr nachts, Sprachnachricht mit 9 Minuten, Splitten der Rechnung, Fitnessstudio im Januar. Eigene Ideen in status.csv mit E001, E002 … eintragen. Mindestens die Hälfte der Comedy-Clips so.
+- Angetrunken oder verpeilt (ab 18 erkennbar, Heimweg, Philosophieren auf dem Bordstein, Pizza im Bett) geht: Witz über den Quatsch danach. Kein Zeigen oder Anpreisen von Drogenkonsum, kein Trinkwettbewerb, kein Fahren, nichts Gefährliches zum Nachmachen, denn solche Clips sperrt TikTok oder zeigt sie kaum.
+- Witze gegen Situationen, nicht gegen Gruppen von Menschen.
+
 # STIL AB 22.12.2026 (Vorgabe von Dustin, gilt für Comedy UND Technik, geht allem weiter unten vor)
 Vorlage: `t069/` (Router hinter dem Sofa). Bausteine: `comic.js` (Comic-Look mit schwarzen Konturen, Hausfigur „Nulli“), `figur.js` (Obst und Gemüse), `unter.js`, `ton.py`, `stimmen.py`.
 - Erzählung in „Du“-Form: Zuschauer sofort in eine Lage werfen, dann Problem, Wendung, Lösung oder Pointe. Trockener Humor, kurze Hauptsätze, die ineinandergreifen.
