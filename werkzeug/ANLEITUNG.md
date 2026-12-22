@@ -1,3 +1,8 @@
+# HASHTAGS (Wunsch von Dustin, 22.12.2026, ersetzt „4 bis 6 Hashtags“)
+- Zu Beginn jedes Laufs nachsehen, was in Deutschland gerade trendet: https://ignix.social/de/trends/tiktok (Liste „Trend-Hashtags · Deutschland“), sonst Websuche „TikTok Trend Hashtags Deutschland diese Woche“. Auf das Datum achten, nichts Abgelaufenes.
+- In JEDEN Clip mindestens einen aktuellen Trend-Hashtag nehmen, und zwar den, der am ehesten zum Clip passt (Jahreszeit, Weihnachten, Silvester, Winter gehen fast immer). Keine Trends zu Unglücken, Personen, Politik, Krypto oder Marken.
+- Insgesamt 10 bis 12 Hashtags: 1 bis 2 Trend, 2 bis 3 große (#fyp #fürdich #viral #humor), 6 bis 8 passende zum Thema (#comedy #lustig #witzig #alltag #animation …). Gilt für TikTok und YouTube. Auf YouTube höchstens 15.
+
 # HUMOR UND SLANG (Wunsch von Dustin, 22.12.2026, „ich knick ja ab“, gilt für alle Comedy-Clips)
 - Slang wie „Digga“, „Moruk“, „was labert die“, „Alter“ nur AB UND ZU (Dustin: „nicht dauerhaft, sonst wirds komisch“): höchstens in etwa jedem vierten Comedy-Clip, dort 1 bis 3 Mal und nur in Dialogen, nie in Technik-Clips. Aussprache mit der Spracherkennung prüfen (siehe `neu_c0441b/text.py`). Nicht an Herkunft oder Klischees knüpfen.
 - Immer mehr Dialog: Kumpel, der alles schlimmer macht (Kevin mit Kopfhörern), Chefin Zitronengelb mit roter Brille, die „5G-Katze“ als Dauergast. Daneben laufend neue Figuren erfinden: Tiere, Gegenstände mit Gesicht, Obst und Gemüse. KEINE Monster (Dustin). Nicht jeder Clip mit Nulli.
