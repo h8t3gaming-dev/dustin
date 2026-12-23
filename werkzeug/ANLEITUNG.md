@@ -144,6 +144,9 @@ Vorlage: `t069/` (Router hinter dem Sofa). Bausteine: `comic.js` (Comic-Look mit
 - Prüfen: Sofa, Möbel oder Köpfe dürfen die Kamera nicht verdecken, Schattenrisse und Formen dürfen nicht unfreiwillig anstößig aussehen, Text im Bild nicht unter den Untertiteln.
 - Technik 62 bis 80 Sekunden, Comedy 30 bis 45. Comedy-Themen mischen, Steuergeld höchstens jeder fünfte Comedy-Clip.
 
+## YOUTUBE: ZERNIO IST WEG 1 (seit 23.12. 20:00, erster Clip war pünktlich öffentlich)
+Konto 6b2be8094362aa5598bfae47. Werkzeug posts_create_post über call_tool, mit scheduled_for, media_items und platforms/platformSpecificData (title, visibility public, madeForKids false, containsSyntheticMedia true, categoryId). Ein Eintrag mit Status „geplant“ liegt schon bei Zernio: nicht nochmal hochladen, auch nicht über Zapier, Buffer oder Schedule & Chill. Hat ein Lauf keinen Zugriff auf Zernio, bleibt der Eintrag „offen“, dann gelten die alten Ersatzwege zur Uhrzeit.
+
 ## FESTE HASHTAGS (Dustin, 23.12. 16:49) – gilt für TikTok und YouTube, nur in der Beschreibung
 - Clip nennt eine Stadt oder Gemeinde (Steuer, wahre Geschichte): IMMER der Ortsname als Hashtag, dazu #steuer #germany #tax #money #deutschland (die Steuer-Hashtags nur, wenn es um Steuergeld geht).
 - Technik, zum Beispiel Handys: IMMER #apple #android #smartphones, dazu wie bisher #iphone #tech.
