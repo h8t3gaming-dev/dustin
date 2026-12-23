@@ -1,3 +1,6 @@
+# BUFFER UND YOUTUBE (gemessen am 23.12.2026)
+Buffer lässt gratis nur EINEN YouTube-Post in rollenden 24 Stunden zu, nicht pro Kalendertag. Wer Buffer außer der Reihe für YouTube nimmt, blockiert das lange Video um 12 Uhr.
+
 # 5 CLIPS AM TAG (Dustin am 23.12.2026: „mach nur noch 5 Clips am tag 8-12-16-20-24, auf beiden Plattformen“)
 Uhrzeiten: 8, 12, 16, 20 und 0 Uhr, TikTok und YouTube derselbe Clip zur selben Zeit. 12 Uhr ist das lange Video, wenn eins da ist. Ältere Angaben mit 12 oder 10 Clips am Tag, 2-Stunden-Raster, 13 Uhr oder 1:18 gelten nicht mehr. Weniger Clips heißt: mehr Zeit pro Clip für Witz und Bild.
 
