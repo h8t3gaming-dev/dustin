@@ -1,3 +1,8 @@
+# DAUERREGEL 12 UHR (Dustin, 23.12. 23:47)
+Um 12:00 mittags läuft auf TikTok und YouTube IMMER dasselbe lange Video. Sobald ein langes Video für YouTube eingeplant wird, wird es im selben Schritt auch für TikTok (Hochformat) auf denselben Tag um 12:00 in Buffer eingeplant. Kein Kurzclip um 12:00, solange lange Videos da sind.
+Schon auf BEIDEN eingeplant, nicht nochmal einplanen: 25.12. Krypto, 26.12. Display, 27.12. Hz und FPS, 28.12. Mining. Einzige Ausnahme ist der 24.12. (TikTok Aktien, YouTube Traden, so mit ihm abgesprochen).
+Achtung: Buffer zeigt 0:00 nachts als „12:00 AM“ und 12:00 mittags als „12:00 PM“.
+
 # LOGIK PRÜFEN (Dustin am 23.12.2026 zum Rauchmelder-Clip: „der ist dumm, man sieht, wenn Rauchmelder leuchten“)
 Vor dem Bauen fragen: Würde das im echten Leben so gehen? Gibt es eine einfache Lösung, die jeder kennt und die den Witz kaputt macht? Dann andere Idee. Rauchmelder und Gans (von ihm auf TikTok gelöscht) sind gestrichen und werden nicht nochmal gepostet.
 Leere TikTok- und YouTube-Termine nach dem Tausch vom 23.12.: 25.12. 00:00 und 25.12. 08:00. Der Lauf am 24.12. um 5:17 füllt zuerst diese beiden. Vorher in Buffer nachsehen, was belegt ist.
