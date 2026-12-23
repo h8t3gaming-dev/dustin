@@ -1,3 +1,7 @@
+# HASHTAGS IN DEN YOUTUBE-TITEL (Dustin am 23.12.2026: „Hashtags kommen in den titel übrigens“)
+Jeder YouTube-Titel endet mit #shorts (nur bei Shorts) und 3 bis 4 passenden Hashtags, #f4f immer dabei. Beispiel von ihm: „EIN Foto zeigen und er wischt weiter? So geht das nicht mehr 📱 #shorts #apple #lifehacks #f4f #tech“. Höchstens 100 Zeichen zusammen, Emoji zählen doppelt. Lieber den Satz kürzen als #f4f weglassen. Beschreibung bleibt wie gehabt.
+Neue Verbindung für YouTube: Schedule & Chill (Konto 1027 NullPlanTV). Noch in Erprobung, Stand steht in youtube_nacht.json.
+
 # BUFFER UND YOUTUBE (gemessen am 23.12.2026)
 Buffer lässt gratis nur EINEN YouTube-Post in rollenden 24 Stunden zu, nicht pro Kalendertag. Wer Buffer außer der Reihe für YouTube nimmt, blockiert das lange Video um 12 Uhr.
 
