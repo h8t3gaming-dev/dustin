@@ -147,7 +147,7 @@ Vorlage: `t069/` (Router hinter dem Sofa). Bausteine: `comic.js` (Comic-Look mit
 ## FESTE HASHTAGS (Dustin, 23.12. 16:49) – gilt für TikTok und YouTube, nur in der Beschreibung
 - Clip nennt eine Stadt oder Gemeinde (Steuer, wahre Geschichte): IMMER der Ortsname als Hashtag, dazu #steuer #germany #tax #money #deutschland (die Steuer-Hashtags nur, wenn es um Steuergeld geht).
 - Technik, zum Beispiel Handys: IMMER #apple #android #smartphones, dazu wie bisher #iphone #tech.
-- #f4f bleibt immer dabei.
+- Bei jedem Clip: #daily #instadaily #f4f.
 
 ## PLAN 24.12. (von Dustin gewählt, 23.12. 16:32) – geht allem Älteren vor
 0:00 Paket, 8:00 Hügel, 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 Schweiz, 20:00 Punkt petzt, 25.12. 0:00 Kekse. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. Der Hamster-Clip wurde nicht gewählt: nicht posten. Frei ist nur noch 25.12. 8:00.
