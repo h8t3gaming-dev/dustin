@@ -1,3 +1,7 @@
+# NIE POSTEN (von Dustin gelöscht oder abgelehnt, Stand 24.12. 0:14)
+Kekse/Keksdose, Strohbock Gävle, Hamster, Katze mit Geschenk, Rauchmelder, Gans, IP68, Kühlschranklicht, Gießkannen. Was Dustin in Buffer löscht, bleibt gelöscht: nicht neu einplanen, auch nicht auf YouTube.
+Er will lieber lustige, dumme Comedy als erzählte Nacherzählungen.
+
 # HAMSTER-CLIP NIE POSTEN (Dustin, 23.12. 23:55)
 Wählt Dustin bei einer Auswahl einen Clip nicht aus, gilt er als abgelehnt. Lücken mit NEUEN Clips füllen, nie mit abgelehnten.
 
@@ -167,7 +171,7 @@ Konto 6b2be8094362aa5598bfae47. Werkzeug posts_create_post über call_tool, mit 
 - Bei jedem Clip: #daily #instadaily #f4f.
 
 ## PLAN 24.12. (von Dustin gewählt, 23.12. 16:32) – geht allem Älteren vor
-0:00 Paket, 8:00 Schweiz (Hügel lief schon 23.12. 20:10 statt der Katze), 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 Strohbock Gävle (wird im Chat gebaut), 20:00 Punkt petzt, 25.12. 0:00 Kekse. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. 25.12. 8:00 Batterien und 16:00 Reis werden in der Nacht im Chat gebaut (kurznamen strohbock, batterien, handy-reis). Der nächste freie Platz ist 25.12. 20:00, danach 26.12. 0:00 und so weiter.
+0:00 Paket, 8:00 Schweiz (Hügel lief schon 23.12. 20:10 statt der Katze), 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 FREI, 20:00 Punkt petzt, 25.12. 0:00 FREI. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. 25.12. 8:00 Batterien und 16:00 Reis werden in der Nacht im Chat gebaut (kurznamen strohbock, batterien, handy-reis). Der nächste freie Platz ist 25.12. 20:00, danach 26.12. 0:00 und so weiter.
 
 ## Neue Bausteine (22.12.2026 mittags, zuerst diese nehmen)
 - `buehne.js`: gemeinsamer Anfang für k.js (Renderer, Licht, `at`, `kb` Kasten, `zy` Zylinder, `flach`, `schild`, `leinwand`, `boden`, `cp` Kamera, Farben ROT/GRUEN/GELB/PINK). Am Ende `start(S,szene,schilder)`. k.js wird dadurch viel kürzer.
