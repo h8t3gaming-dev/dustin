@@ -144,6 +144,11 @@ Vorlage: `t069/` (Router hinter dem Sofa). Bausteine: `comic.js` (Comic-Look mit
 - Prüfen: Sofa, Möbel oder Köpfe dürfen die Kamera nicht verdecken, Schattenrisse und Formen dürfen nicht unfreiwillig anstößig aussehen, Text im Bild nicht unter den Untertiteln.
 - Technik 62 bis 80 Sekunden, Comedy 30 bis 45. Comedy-Themen mischen, Steuergeld höchstens jeder fünfte Comedy-Clip.
 
+## FESTE HASHTAGS (Dustin, 23.12. 16:49) – gilt für TikTok und YouTube, nur in der Beschreibung
+- Clip nennt eine Stadt oder Gemeinde (Steuer, wahre Geschichte): IMMER der Ortsname als Hashtag, dazu #steuer #germany #tax #money #deutschland (die Steuer-Hashtags nur, wenn es um Steuergeld geht).
+- Technik, zum Beispiel Handys: IMMER #apple #android #smartphones, dazu wie bisher #iphone #tech.
+- #f4f bleibt immer dabei.
+
 ## PLAN 24.12. (von Dustin gewählt, 23.12. 16:32) – geht allem Älteren vor
 0:00 Paket, 8:00 Hügel, 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 Schweiz, 20:00 Punkt petzt, 25.12. 0:00 Kekse. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. Der Hamster-Clip wurde nicht gewählt: nicht posten. Frei ist nur noch 25.12. 8:00.
 
