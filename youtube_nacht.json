@@ -114,8 +114,11 @@
    "animation"
   ],
   "kategorie": "23",
-  "status": "läuft",
-  "hinweis": "23.12. 12:00 über Schedule & Chill aus dem Chat"
+  "status": "fertig",
+  "hinweis": "",
+  "link": "https://www.youtube.com/watch?v=-0jN1W8rTGw",
+  "hochgeladen": "2026-12-23T11:59",
+  "weg": "Schedule & Chill"
  },
  {
   "zeit": "2026-12-23T08:00",
@@ -153,8 +156,11 @@
    "lustig"
   ],
   "kategorie": "15",
-  "status": "läuft",
-  "hinweis": "23.12. 12:00 über Schedule & Chill aus dem Chat"
+  "status": "geplant",
+  "hinweis": "privat hochgeladen, publish_at 23.12. 16:00. Um 16:10 prüfen. NICHT nochmal hochladen.",
+  "link": "https://www.youtube.com/watch?v=5Q-df_5uxcU",
+  "hochgeladen": "2026-12-23T11:59",
+  "weg": "Schedule & Chill"
  },
  {
   "zeit": "2026-12-23T20:00",
@@ -173,8 +179,8 @@
    "lustig"
   ],
   "kategorie": "23",
-  "status": "läuft",
-  "hinweis": "23.12. 12:00 wird aus dem Chat vorgeladen"
+  "status": "offen",
+  "hinweis": "23.12. 12:01 Limit bei Schedule & Chill voll, dort abgesagt"
  },
  {
   "zeit": "2026-12-24T00:00",
@@ -192,8 +198,8 @@
    "lustig"
   ],
   "kategorie": "15",
-  "status": "läuft",
-  "hinweis": "23.12. 12:00 wird aus dem Chat vorgeladen"
+  "status": "offen",
+  "hinweis": "23.12. 12:01 Limit bei Schedule & Chill voll, dort abgesagt"
  },
  {
   "zeit": "2026-12-24T08:00",
@@ -211,8 +217,8 @@
    "lustig"
   ],
   "kategorie": "23",
-  "status": "läuft",
-  "hinweis": "23.12. 12:00 wird aus dem Chat vorgeladen"
+  "status": "offen",
+  "hinweis": "23.12. 12:01 Limit bei Schedule & Chill voll, dort abgesagt"
  },
  {
   "zeit": "2026-12-24T16:00",
