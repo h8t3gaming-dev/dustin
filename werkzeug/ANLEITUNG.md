@@ -1,3 +1,6 @@
+# NUR FÜR DEN LAUF AM 23.12.2026, 13:17 UHR
+TikTok am 24.12. um 12 Uhr ist LEER (das Traden-Video ging schon am 23.12. um 9 Uhr raus und bleibt online). Bitte einen dritten Clip dafür bauen und in Buffer für TikTok 24.12. 12:00 einplanen. NICHT für YouTube eintragen, dort läuft um 12 Uhr Traden über Buffer. Traden auf TikTok nicht nochmal posten.
+
 # YOUTUBE BEI JEDEM TIKTOK-TERMIN VERSUCHEN (Dustin am 23.12.2026: „youtube trotzdem immer versuchen wenn tiktok an der reihe ist“)
 Zu jeder Zeit (8, 12, 16, 20, 0 Uhr) den fälligen offenen Eintrag aus youtube_nacht.json versuchen, Reihenfolge der Wege:
 1. Zapier (youtube_upload_video).
