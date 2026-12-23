@@ -15,7 +15,7 @@ Achtung: Buffer zeigt 0:00 nachts als „12:00 AM“ und 12:00 mittags als „12
 
 # LOGIK PRÜFEN (Dustin am 23.12.2026 zum Rauchmelder-Clip: „der ist dumm, man sieht, wenn Rauchmelder leuchten“)
 Vor dem Bauen fragen: Würde das im echten Leben so gehen? Gibt es eine einfache Lösung, die jeder kennt und die den Witz kaputt macht? Dann andere Idee. Rauchmelder und Gans (von ihm auf TikTok gelöscht) sind gestrichen und werden nicht nochmal gepostet.
-Leere TikTok- und YouTube-Termine nach dem Tausch vom 23.12.: 25.12. 00:00 und 25.12. 08:00. Der Lauf am 24.12. um 5:17 füllt zuerst diese beiden. Vorher in Buffer nachsehen, was belegt ist.
+Welche Termine frei sind, steht im Abschnitt PLAN 24.12.; vorher immer in Buffer nachsehen.
 
 # TIKTOK AM 24.12.2026 UM 12 UHR IST BELEGT
 Dort läuft das Aktien-Video (Dustin hat es am 23.12. gelöscht und will es am 24.12. um 12 Uhr). KEINEN dritten Clip dafür bauen, nur die normalen zwei. Pro Uhrzeit immer nur EIN Clip je Plattform.
@@ -171,7 +171,7 @@ Konto 6b2be8094362aa5598bfae47. Werkzeug posts_create_post über call_tool, mit 
 - Bei jedem Clip: #daily #instadaily #f4f.
 
 ## PLAN 24.12. (von Dustin gewählt, 23.12. 16:32) – geht allem Älteren vor
-0:00 Paket, 8:00 Schweiz (Hügel lief schon 23.12. 20:10 statt der Katze), 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 Batterien, 20:00 Punkt petzt, 25.12. 0:00 FREI. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. Freie Plätze: 25.12. 0:00, 8:00, 16:00, 20:00, danach 26.12. 0:00 und so weiter. Handy im Reis (handy-reis) wartet auf Dustins Ja, nicht selbst einplanen.
+0:00 Paket, 8:00 Schweiz (Hügel lief schon 23.12. 20:10 statt der Katze), 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 Batterien, 20:00 Punkt petzt, 25.12. 0:00 FREI. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. 25.12. 8:00 Handy im Reis (auf beiden geplant). Freie Plätze: 25.12. 0:00, 16:00, 20:00, danach 26.12. 0:00, 8:00, 16:00, 20:00 und so weiter.
 
 ## Neue Bausteine (22.12.2026 mittags, zuerst diese nehmen)
 - `buehne.js`: gemeinsamer Anfang für k.js (Renderer, Licht, `at`, `kb` Kasten, `zy` Zylinder, `flach`, `schild`, `leinwand`, `boden`, `cp` Kamera, Farben ROT/GRUEN/GELB/PINK). Am Ende `start(S,szene,schilder)`. k.js wird dadurch viel kürzer.
