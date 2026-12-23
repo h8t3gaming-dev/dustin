@@ -112,3 +112,15 @@ export function kuh({muetze=false}={}){const G=new T.Group(),K=new T.Group();K.p
 // Kartoffel als Soldat (oder ohne Helm)
 export function kartoffel({farbe=0xe0b070,arm=0x5a6b48,helm=true}={}){const f=frucht({prof:[[.001,-.42],[.38,-.34],[.6,-.02],[.6,.36],[.5,.78],[.36,1.06],[.001,1.16]],haut:farbe,arm,schuh:0x3a2f2a,tief:.88,bein:.5,schulter:.05}),K=f.K;[[-.42,.05],[.4,-.12],[-.2,-.2],[.46,.4]].forEach(([x,y])=>{const m=new T.Mesh(new T.CircleGeometry(.035,12),new T.MeshBasicMaterial({color:0x9a6f3a}));m.position.set(x,y,.88*Math.sqrt(Math.max(.02,.36-x*x))+.02);m.rotation.y=x;K.add(m)});
  if(helm){const h=co(new T.SphereGeometry(.6,30,16,0,7,0,1.45),0x5f7350,K,0,.86,0,.024);h.scale.set(1,.88,.95);const r=co(new T.CylinderGeometry(.64,.68,.07,34),0x5f7350,K,0,.93,0,.018);co(new T.BoxGeometry(.75,.8,.35),0x75865e,f.G,0,f.oy+.2,-.62,.022)}return f}
+// Kleine Maus auf zwei Beinen mit Schleife. hand(i,x,y,z), schwanz(t), steh()
+export function maus({fell=0xd9d3e6,hell=0xffffff,rosa=0xf5a3b0,schleife=0xe2483d}={}){
+ const G=new T.Group(),K=new T.Group();K.position.y=.72;G.add(K);const a=.54,b=.52,c=.5,cy=.5,z=(x,y,o=0)=>c*Math.sqrt(Math.max(.02,1-(x/a)**2-((y-cy)/b)**2))+o;
+ ell(G,fell,0,.5,0,.42,.5,.38,.026);ell(G,hell,0,.45,.2,.27,.34,.21,0);ell(K,fell,0,cy,0,a,b,c,.026);
+ [-1,1].forEach(s=>{const o=new T.Group();o.position.set(s*.5,.98,-.08);o.rotation.z=-s*.5;K.add(o);ell(o,fell,0,.12,0,.27,.38,.08,.022);ell(o,rosa,0,.1,.07,.17,.26,.03,0);(K.oh=K.oh||[]).push(o);
+  for(let j=0;j<2;j++){const w=co(new T.CapsuleGeometry(.008,.3,3,6),0x0d1017,K,s*.44,.36-.09*j,.36,0);w.rotation.z=Math.PI/2+s*(.2-.25*j)}});
+ const n=co(new T.SphereGeometry(.075,20,16),rosa,K,0,.45,z(0,.45)+.04,.012);[-.03,.03].forEach(x=>co(new T.BoxGeometry(.055,.09,.03),0xffffff,K,x,.13,z(0,.2)+.0,.008));
+ if(schleife!=null){[-1,1].forEach(s=>{const m=ell(K,schleife,s*.17,1.1,.1,.17,.11,.08,.016);m.rotation.z=s*.4});ell(K,schleife,0,1.07,.15,.08,.08,.08,.014)}
+ [-1,1].forEach(s=>ell(G,rosa,s*.2,.06,.22,.13,.08,.24,.018));
+ const pf=[-1,1].map(s=>{const g=new T.Group();G.add(g);const m=ell(g,fell,-s*.09,.03,-.05,.15,.09,.1,.016);m.rotation.z=s*.3;ell(g,rosa,0,0,.04,.08,.08,.08,.014);return g}),hand=(i,x,y,zz)=>pf[i].position.set(x,y,zz),steh=()=>{hand(0,-.3,.6,.4);hand(1,.3,.6,.4)};steh();
+ let q=null;const schwanz=t=>{if(q){q.traverse(o=>o.geometry&&o.geometry.dispose());G.remove(q)}const w=Math.sin(t);q=co(new T.TubeGeometry(new T.CatmullRomCurve3([[.2,.2,-.3],[.65,.12,-.35],[.95,.35+.1*w,-.3],[.85+.1*w,.8,-.3],[1.1+.2*w,1.05,-.3]].map(p=>new T.Vector3(...p))),24,.045,8),TM(rosa),G,0,0,0,.016)};schwanz(0);
+ const gesicht=gesichtsteile(K,z,fell);gesicht({});return{G,K,gesicht,hand,steh,schwanz}}
