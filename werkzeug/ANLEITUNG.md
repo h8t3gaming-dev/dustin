@@ -1,3 +1,12 @@
+# NEU AUS DEM LAUF VOM 23.12.2026, 5:17 UHR
+- Belegt sind am 23.12. auch 16 Uhr (Z004), 18 Uhr (E005) und 20 Uhr (W002). Der Lauf um 11:17 nimmt 22 Uhr, 0 Uhr und den nächsten freien Platz.
+- `figuren.js` neu: `gans()`, `karpfen()` (Ursprung = Wasserlinie), `opa({koch})`, `rauchmelder()` mit `led(k)`, `kompass()` mit `nadel(w)`, `kuh({muetze})`, `kartoffel({helm})`. Beispiele: `neu_z004` (Badezimmer, Festtafel), `neu_e005` (Schlafzimmer nachts, Leiter, fünf Melder), `neu_w002` (Nachtwiese im Regen, Landkarte, Schneeort, Waldbrand, Wachturm).
+- Mehrere Kulissen nebeneinander: Böden sind 60 breit und ragen in die Nachbarkulisse. In `neu_w002` blendet die Liste `AL` alles aus, was weiter als 12 von der Kamera weg ist, und das Licht wandert mit.
+- Zimmerdecken brauchen `castShadow=false`, sonst wird die ganze Szene dunkel. Figuren, die in einer Kulisse nichts zu suchen haben, mit `visible=false` ausblenden, ihr Startplatz ist x=0.
+- Aussprache immer abhören: „was du wiegst“ und „piepst“ klangen falsch bis peinlich, besser „dein Gewicht“ und „das Gepiepe“. Kurze Sätze der tiefen Stimme brauchen ein Füllwort („Oh, der Ehrenplatz“).
+- Einblendungen sind auch Fakten: bei wahren Geschichten keine Zahl zeigen, die keine Quelle nennt.
+- Trendseite ignix.social war in diesem Lauf nicht abrufbar (Freigabe fehlte), deshalb nur Saison-Hashtags.
+
 # NEU AUS DEM LAUF VOM 23.12.2026, 1:17 UHR
 - 23.12. 14 Uhr ist schon belegt (E004 keksdose). Der Lauf um 5:17 nimmt 16, 18 und 20 Uhr oder die nächsten freien Plätze.
 - `figuren.js` neu: `hamster({hut})` mit `lauf(t)` und `steh()`, `keks({chips,loecher})`, `garnrolle()`. Beispiele: `neu_z003` (Hamster im Rad, Schlafzimmer, Bauernhof, Apfelbaum), `neu_e004` (in der Dose, Küche mit Opa), `neu_t101` (Handy groß: Galerie, Menüs mit Schaltern, Suche, letzte Apps).
