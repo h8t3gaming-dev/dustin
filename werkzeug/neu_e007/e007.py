@@ -1,0 +1,22 @@
+from dialog import baue
+Z=[('m','','Mein Paket kommt heute. Zwischen acht und achtzehn Uhr. Ich gehe hier nicht weg.',None,.25),
+('m','','Elf Uhr. Ich war noch nicht mal duschen.',None,.12),
+('f','frau','Ja. Das riecht man.',None,.35),
+('m','','Vierzehn Uhr. Ich muss so dringend aufs Klo.',None,.12),
+('f','frau','Trau dich. Genau dann kommt er.',None,.35),
+('m','','Ich halte das aus.',None,1.0),
+('k','%','Guten Tag! Leider waren Sie nicht zuhause.',None,.25),
+('m','','Ich stehe direkt hinter der Tür!',None,.12),
+('k','%','Das sagen sie alle.',None,.35),
+('m','','Klingel! Hat der geklingelt?',None,.12),
+('f','frau','Mich hat seit 2019 keiner mehr angefasst.','Mich hat seit zweitausendneunzehn keiner mehr angefasst.',.45),
+('m','','Und wo ist jetzt mein Paket?',None,.12),
+('k','%','Beim Nachbarn.',None,.2),
+('m','','Bei welchem?',None,.15),
+('k','%','Bei dem, den du nicht leiden kannst.',None,.35),
+('m','','Und bei dem hat er geklingelt?',None,.12),
+('k','%','Klar. Der war ja auch zuhause.',None,.5),
+('k','§','Danke für die Hose! Sitzt super!',None,.55),
+('m','','Lasst gerne ein Like und ein Follow da. Ich geh jetzt aufs Klo.',None,.25),
+('f','frau','Ding dong.',None,0)]
+baue(Z,'e007',1.6,tm=.97)

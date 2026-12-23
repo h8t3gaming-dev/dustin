@@ -1,3 +1,6 @@
+# LUSTIGE ALLTAGSSITUATIONEN (Dustin, 24.12. 0:31: „diese lustigen alltag situations clips kommen auch sehr gut an“, „humor noch frecher gerne“)
+Freie Plätze zuerst mit solchen Clips füllen: eine Situation, die jeder kennt und über die sich jeder ärgert, Gegenstände reden frech zurück, am Ende sitzt die Pointe. Vorbild neu_e007 (Paket, „Leider waren Sie nicht zuhause“) und neu_e006 (Batterien). 30 bis 45 Sekunden, keine lange Nacherzählung.
+
 # NIE POSTEN (von Dustin gelöscht oder abgelehnt, Stand 24.12. 0:14)
 Kekse/Keksdose, Strohbock Gävle, Hamster, Katze mit Geschenk, Rauchmelder, Gans, IP68, Kühlschranklicht, Gießkannen. Was Dustin in Buffer löscht, bleibt gelöscht: nicht neu einplanen, auch nicht auf YouTube.
 Er will lieber lustige, dumme Comedy als erzählte Nacherzählungen.
@@ -171,7 +174,7 @@ Konto 6b2be8094362aa5598bfae47. Werkzeug posts_create_post über call_tool, mit 
 - Bei jedem Clip: #daily #instadaily #f4f.
 
 ## PLAN 24.12. (von Dustin gewählt, 23.12. 16:32) – geht allem Älteren vor
-0:00 Paket, 8:00 Schweiz (Hügel lief schon 23.12. 20:10 statt der Katze), 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 Batterien, 20:00 Punkt petzt, 25.12. 0:00 Handy im Reis. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. 25.12. 0:00 Handy im Reis (auf beiden geplant). Freie Plätze: 25.12. 8:00, 16:00, 20:00, danach 26.12. 0:00, 8:00, 16:00, 20:00 und so weiter.
+0:00 Paket, 8:00 Schweiz (Hügel lief schon 23.12. 20:10 statt der Katze), 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 Batterien, 20:00 Punkt petzt, 25.12. 0:00 Handy im Reis. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. 25.12. 0:00 Handy im Reis und 8:00 nicht-zuhause (auf beiden geplant). Freie Plätze: 25.12. 16:00, 20:00, danach 26.12. 0:00, 8:00, 16:00, 20:00 und so weiter.
 
 ## Neue Bausteine (22.12.2026 mittags, zuerst diese nehmen)
 - `buehne.js`: gemeinsamer Anfang für k.js (Renderer, Licht, `at`, `kb` Kasten, `zy` Zylinder, `flach`, `schild`, `leinwand`, `boden`, `cp` Kamera, Farben ROT/GRUEN/GELB/PINK). Am Ende `start(S,szene,schilder)`. k.js wird dadurch viel kürzer.

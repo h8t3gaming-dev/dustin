@@ -1,0 +1,20 @@
+import sys;sys.path.insert(0,'.')
+from ton import *
+D,A,E=laden('e007');S,z=schnitte('e007')
+k=lambda f:ding(f)[:int(.5*sr)]
+for t,_ in S[1:]:add(t-.1,wusch(.2),.06)
+add(0,k(1318),.11);add(.15,k(1568),.1);add(z['uhr']+.05,bumm(55),.4);add(z['bleib']+.05,klick(),.8)
+add(z['elf']+.05,k(1046),.1);add(z['riecht']+.05,falsch(),.1);add(z['vier']+.05,k(988),.1);add(z['klo']+.05,bumm(60),.5);add(z['trau']+.05,k(1760),.1)
+for j in range(6):add(z['schleich']+.05+j*.13,bumm(150),.22)
+add(z['schleich']+.42,klick(),1.2);add(z['schleich']+.45,plopp(),.5)
+add(z['zettel']+.03,plopp(),.5);add(z['stehe']+.02,bumm(50),.7);add(z['alle']+.05,falsch(),.09);add(z['frag'],bumm(60),.4);add(z['knopf']+.05,bumm(44),.7)
+for q in(.3,.44):add(z['knopf']+q,grille(),.09)
+add(z['beim']+.05,k(1568),.1);add(z['leiden']+.05,falsch(),.1);add(z['klar']+.05,bumm(48),.6);add(z['still'],bumm(40),.9)
+for j,f in enumerate((784,988,1175)):add(z['hose']-.02+j*.07,k(f),.1)
+add(z['blick'],bumm(42),.8);add(z['folge']+.12,plopp(),.6)
+for j in range(5):add(z['weg']+.4+j*.12,bumm(160),.3)
+g=lambda f:(lambda t:(np.sin(2*np.pi*f*t)+.4*np.sin(4*np.pi*f*t))*np.exp(-t*3.2))(T(1.1))
+add(z['dong']+.02,g(659),.28);add(z['dong']+.42,g(523),.28)
+M=musik(104,[[45,52,57,60],[43,50,55,59],[41,48,53,57],[40,47,52,56]],[0,2,None,1,None,3,2,None],bass=(0,3,6),klang=marimba)
+for a,b in((z['schleich'],z['zettel']),(z['knopf'],z['wo']),(z['still'],z['folge']),(z['dong'],len(M)/sr)):M[int(a*sr):int(b*sr)]=0
+fertig(M*.75)
