@@ -1,3 +1,6 @@
+# KEINE LÜCKEN IM PLAN (Dustin, 23.12. 23:52)
+Dustin will nicht jeden Tag nachsehen müssen. Jeder Lauf füllt die nächsten freien Plätze der Reihe nach, ohne Lücke, auf TikTok und (als Eintrag „offen“ mit derselben zeit) für YouTube. Die Aufgabe „YouTube-Clips über Zernio einplanen“ plant die offenen Einträge um 6:31 und 14:31 bei Zernio ein.
+
 # DAUERREGEL 12 UHR (Dustin, 23.12. 23:47)
 Um 12:00 mittags läuft auf TikTok und YouTube IMMER dasselbe lange Video. Sobald ein langes Video für YouTube eingeplant wird, wird es im selben Schritt auch für TikTok (Hochformat) auf denselben Tag um 12:00 in Buffer eingeplant. Kein Kurzclip um 12:00, solange lange Videos da sind.
 Schon auf BEIDEN eingeplant, nicht nochmal einplanen: 25.12. Krypto, 26.12. Display, 27.12. Hz und FPS, 28.12. Mining. Einzige Ausnahme ist der 24.12. (TikTok Aktien, YouTube Traden, so mit ihm abgesprochen).
@@ -161,7 +164,7 @@ Konto 6b2be8094362aa5598bfae47. Werkzeug posts_create_post über call_tool, mit 
 - Bei jedem Clip: #daily #instadaily #f4f.
 
 ## PLAN 24.12. (von Dustin gewählt, 23.12. 16:32) – geht allem Älteren vor
-0:00 Paket, 8:00 Schweiz (Hügel lief schon 23.12. 20:10 statt der Katze), 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 FREI, 20:00 Punkt petzt, 25.12. 0:00 Kekse. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. Der Hamster-Clip wurde nicht gewählt: nicht posten. Frei sind 24.12. 16:00 und 25.12. 8:00.
+0:00 Paket, 8:00 Schweiz (Hügel lief schon 23.12. 20:10 statt der Katze), 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 Hamster, 20:00 Punkt petzt, 25.12. 0:00 Kekse. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. Der nächste freie Platz ist 25.12. 8:00, danach 16 und 20 Uhr und so weiter.
 
 ## Neue Bausteine (22.12.2026 mittags, zuerst diese nehmen)
 - `buehne.js`: gemeinsamer Anfang für k.js (Renderer, Licht, `at`, `kb` Kasten, `zy` Zylinder, `flach`, `schild`, `leinwand`, `boden`, `cp` Kamera, Farben ROT/GRUEN/GELB/PINK). Am Ende `start(S,szene,schilder)`. k.js wird dadurch viel kürzer.
