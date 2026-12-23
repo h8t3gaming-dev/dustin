@@ -1,3 +1,11 @@
+# NEU AUS DEM LAUF VOM 23.12.2026, 1:17 UHR
+- 23.12. 14 Uhr ist schon belegt (E004 keksdose). Der Lauf um 5:17 nimmt 16, 18 und 20 Uhr oder die nächsten freien Plätze.
+- `figuren.js` neu: `hamster({hut})` mit `lauf(t)` und `steh()`, `keks({chips,loecher})`, `garnrolle()`. Beispiele: `neu_z003` (Hamster im Rad, Schlafzimmer, Bauernhof, Apfelbaum), `neu_e004` (in der Dose, Küche mit Opa), `neu_t101` (Handy groß: Galerie, Menüs mit Schaltern, Suche, letzte Apps).
+- `asr_clip.py ORDNER` hört den fertigen Clip samt Musik ab. `eintrag.py z.json` trägt einen Clip in youtube_nacht.json und status.csv ein (Felder nr, kurzname, zeit, kat, titel, text, tagsyt, tags, status, tag = Datum im Dateinamen).
+- Aussprache: „Code“ allein klingt wie „Kot“, besser „Geheimcode“. Sehr kurze Sätze („Seit wann?“) versteht man schlecht, besser ein Wort davor.
+- Eine ausgestreckte Hand mit Zeigefinger vor dem Gesicht wirkt unglücklich, zum Handy hin kippen (rz .65).
+- Trendseite ignix.social ging über den Web-Abruf. Stand 23.12.: passend waren nur #ferien und #iphone.
+
 # JEDER LAUF UM 11:17: LANGES VIDEO FÜR TIKTOK EINPLANEN
 In `tiktok_lang.json` stehen lange Videos für 13 Uhr. Der Lauf um 11:17 plant den Eintrag für den FOLGENDEN Tag über Buffer ein (upload_asset mit video, create_post mit text und titel, dueAt = zeit) und setzt status auf "geplant". Ist ein Eintrag für heute 13 Uhr noch "offen", ihn sofort mit einplanen. Zählt nicht zu den 3 Clips des Laufs. YouTube ist dafür schon bis 28.12. geplant.
 
@@ -28,17 +36,11 @@ Bei den TikTok-Clips mit den meisten Aufrufen schauen die Leute im Schnitt nur 3
 - TIKTOK: heißt seit 22.12.2026 nullplantv.1 (vorher petermenis33) und läuft nur noch über Buffer, Ablauf und Kennungen stehen im Aufgabentext. Nicht über Metricool (20 Gratis-Posts im Dezember verbraucht).
 - Schon in Buffer geplant: 23.12. um 0, 2, 4, 6 und 10 Uhr.
 
-# WUNSCH FÜR 23.12.2026, 8:00 UHR
-Der Lauf um 1:17 baut für 8:00 Uhr (TikTok + YouTube) den Technik-Clip, Richtung Handy wie „Geheime iPhone-Taste“ (`neu_t001`) und IP68 (`neu_t078`): ein überraschender Handy-Trick, den man sofort ausprobieren kann, am besten für iPhone und Android, mit Nulli und trockenem Humor. Thema noch nicht verwendet (status.csv prüfen), Menüpfade per Websuche belegen. Zählt als Wissensclip dieses Laufs. Danach diesen Abschnitt löschen.
-
 # YOUTUBE 10 AM TAG, TIKTOK 12 (Dustin am 22.12.2026: „10 sind ok“)
 Es werden weiter 12 Clips am Tag gebaut, alle kommen auf TikTok. Auf YouTube kommen die Clips von 0, 2, 8, 10, 12, 14, 16, 18, 20 und 22 Uhr. Die Clips von 4 und 6 Uhr ebenfalls in youtube_nacht.json eintragen, aber mit status "reserve" statt "offen", sonst fehlt tagsüber der Platz. Fällt ein YouTube-Clip für 0 oder 8 Uhr aus, den ältesten Reserve-Clip auf diese Zeit und auf "offen" setzen.
 
 # YOUTUBE: WARTESCHLANGE (22.12.2026, geht dem Nachholen im Aufgabentext vor)
 YouTube lässt nur etwa 10 Uploads in 24 Stunden zu. Die Aufgabe „YouTube-Clips hochladen und nachholen“ läuft jetzt alle 2 Stunden um :05 Uhr und holt fehlgeschlagene YouTube-Posts selbst nach. Bau-Läufe tragen ERROR-Posts deshalb NICHT mehr selbst nach, damit nichts doppelt erscheint. Alles andere bleibt: 10 bis 22 Uhr Metricool, 0 bis 8 Uhr youtube_nacht.json.
-
-# BELEGTE ZEITEN
-23.12.2026 10:00 ist schon belegt (0561 paket-dach, TikTok + YouTube). Der Lauf um 1:17 plant dort nichts Zweites, sondern baut für 8 und 12 Uhr und danach den nächsten freien Platz. Immer erst die geplanten Posts prüfen.
 
 # NEUE FIGUREN UND DIALOG-BAUSTEIN (22.12.2026 abends)
 - `figuren.js`: `haustier({katze,fell,dunkel,hell,band})` sitzende Katze oder Hund, `socke({...})`, `fass({farbe})` mit `voll(k)` für aufgeblasene Backen, `fassfest(...)` Fass ohne Gesicht, `pfannkuchen()`. Neue Figuren hier anhängen.

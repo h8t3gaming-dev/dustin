@@ -43,3 +43,29 @@ export function fass({farbe=0x3f86d8,arm=0x2a3550,schuh=0xffffff}={}){const f=fr
 // Pfannkuchenstapel mit Gesicht auf einem Teller
 export function pfannkuchen(gesicht=true){const G=new T.Group();co(new T.CylinderGeometry(1.05,.8,.1,40),0xffffff,G,0,.05,0,.022);for(let i=0;i<6;i++)co(new T.CylinderGeometry(.76-.012*(i%2),.76-.012*(i%2),.17,40),i%2?0xe9a94c:0xf3bd66,G,.02*Math.sin(i*2),.19+i*.18,0,.02);const c=0xb8601a;co(new T.CylinderGeometry(.6,.62,.05,36),c,G,0,1.2,0,.014);[[-.9,.3],[-.55,.12],[.62,.2],[.95,.45],[1.3,.2]].forEach(([w,l])=>co(new T.CapsuleGeometry(.07,l,4,10),c,G,.775*Math.sin(w),1.14-l/2,.775*Math.cos(w),0));const g=new T.BoxGeometry(.3,.12,.3);co(g,0xffec8a,G,.05,1.28,.05,.018).rotation.y=.5;
  const F=new T.Group();F.position.y=.12;G.add(F);const h=gesicht?gt2(F,(x,y,o=0)=>Math.sqrt(.79*.79-x*x)+o,0xf3bd66):null;return{G,gesicht:h}}
+// Hamster, steht auf zwei Beinen. lauf(t) Beine rennen, hand(i,x,y,z) Pfoten, hut:true = Strohhut
+export function hamster({fell=0xe8a04e,hell=0xfff3dc,rosa=0xf29aa5,hut=false}={}){
+ const G=new T.Group(),K=new T.Group();K.position.y=.62;G.add(K);const a=.68,b=.62,c=.54,cy=.5,z=(x,y,o=0)=>c*Math.sqrt(Math.max(.02,1-(x/a)**2-((y-cy)/b)**2))+o;
+ ell(G,fell,0,.55,0,.6,.5,.5,.026);ell(G,hell,0,.5,.3,.36,.36,.23,0);ell(K,fell,0,cy,0,a,b,c,.026);
+ [-1,1].forEach(s=>{ell(K,fell,s*.44,1.06,-.05,.2,.21,.09,.02);ell(K,rosa,s*.44,1.06,.02,.12,.13,.04,0);ell(K,hell,s*.4,.26,.27,.22,.2,.16,0)});
+ const m=ell(K,hell,0,.3,z(0,.3)-.062,.3,.19,.075,0);m.rotation.x=.25;const n=co(new T.SphereGeometry(.06,20,16),rosa,K,0,.45,z(0,.45)+.03,.012);n.scale.set(1.15,.8,.8);
+ [-.035,.035].forEach(x=>{const q=co(new T.BoxGeometry(.062,.1,.03),0xffffff,K,x,.135,z(0,.2)+.035,.008)});
+ if(hut){const h=new T.Group();h.position.set(0,1.08,0);h.rotation.z=.12;K.add(h);co(new T.CylinderGeometry(.62,.62,.05,30),0xf2d06b,h,0,0,0,.018);co(new T.CylinderGeometry(.3,.36,.3,30),0xf2d06b,h,0,.16,0,.018);co(new T.CylinderGeometry(.365,.37,.08,30),0xe2483d,h,0,.07,0,0)}
+ const fu=[-1,1].map(s=>ell(G,rosa,s*.27,.06,.25,.17,.09,.25,.018)),pf=[-1,1].map(s=>{const g=new T.Group();G.add(g);ell(g,fell,-s*.1,.07,-.06,.16,.13,.13,.018);ell(g,rosa,0,0,.05,.09,.09,.09,.016);return g});
+ const hand=(i,x,y,zz)=>pf[i].position.set(x,y,zz),steh=()=>{hand(0,-.34,.6,.5);hand(1,.34,.6,.5);fu.forEach((f,i)=>f.position.set((i?1:-1)*.27,.06,.25));G.rotation.z=0;K.position.y=.62},
+ lauf=(t,v=26)=>{const q=Math.sin(t*v);fu[0].position.set(-.27+.22*q,.08+.16*Math.max(0,Math.cos(t*v)),.25);fu[1].position.set(.27-.22*q,.08+.16*Math.max(0,-Math.cos(t*v)),.25);hand(0,-.42-.16*q,.62+.12*q,.45);hand(1,.42-.16*q,.62-.12*q,.45);K.position.y=.62+.035*Math.abs(q)};steh();
+ const gesicht=gesichtsteile(K,z,fell);gesicht({});return{G,K,gesicht,hand,steh,lauf}}
+// Runder Keks (chips:true) oder Knopf aus Lebkuchen (loecher:true), flach mit Armen und Beinen
+export function keks({farbe=0xe3a857,arm=0x7a4a2a,chips=true,loecher=false,schuh=0xffffff}={}){
+ const r=.82,cy=.45,p=[];for(let i=0;i<=36;i++){const w=-Math.PI/2+i/36*Math.PI;p.push([r*Math.cos(w)+.001,cy+r*Math.sin(w)])}
+ const f=frucht({prof:p,haut:farbe,arm,schuh,tief:.36,bein:.4,schulter:.12,glatt:0}),K=f.K,z=(x,y)=>.36*Math.sqrt(Math.max(.01,r*r-x*x-(y-cy)**2));
+ if(chips)[[-.5,.95,.1],[.05,1.1,.085],[.55,.85,.09],[-.62,.3,.09],[.6,.25,.1],[-.38,-.12,.09],[.1,-.2,.1],[.45,-.05,.07]].forEach(([x,y,q])=>{const m=co(new T.SphereGeometry(q,14,10),0x5a3320,K,x,y,z(x,y),.012);m.scale.z=.5});
+ if(loecher){const c=q=>new T.MeshBasicMaterial({color:q});for(let i=0;i<22;i++){const w=i/22*6.283,x=.7*Math.cos(w),y=cy+.7*Math.sin(w);const m=co(new T.SphereGeometry(.05,10,8),0xffffff,K,x,y,z(x,y),.008);m.scale.z=.5}
+  [[-.2,1.07],[.2,1.07],[-.45,.18],[.45,.18]].forEach(([x,y])=>{const a=new T.Mesh(new T.CircleGeometry(.1,24),c(0x5a3018));a.position.set(x,y,z(x,y)+.02);K.add(a);const b=new T.Mesh(new T.CircleGeometry(.075,24),c(0x0d1017));b.position.set(x,y,z(x,y)+.026);K.add(b)});const fa=co(new T.CapsuleGeometry(.022,.4,4,8),0xe2483d,K,0,1.07,z(0,1.07)+.05,.008);fa.rotation.z=Math.PI/2}
+ return f}
+// Garnrolle mit Lesebrille und Nadel
+export function garnrolle({farbe=0x8b4fb8,arm=0x5a2f86}={}){const f=frucht({prof:[[.52,-.28],[.52,1.06]],haut:farbe,arm,schuh:0xffffff,tief:1,bein:.42,glatt:0,schulter:.0}),K=f.K;
+ for(let i=0;i<4;i++){co(new T.TorusGeometry(.523,.02,8,40),arm,K,0,-.22+i*.09,0,0).rotation.x=1.571}for(let i=0;i<2;i++)co(new T.TorusGeometry(.523,.02,8,40),arm,K,0,.99+i*.05,0,0).rotation.x=1.571;
+ [-.36,1.16].forEach(y=>{co(new T.CylinderGeometry(.7,.7,.18,40),0xe0ac66,K,0,y,0,.024)});co(new T.CylinderGeometry(.16,.16,.02,24),0x4a2a18,K,0,1.26,0,0);
+ [-1,1].forEach(s=>{const m=co(new T.TorusGeometry(.165,.02,8,30),0xffd23f,K,s*.2,.5,.55,.006);m.scale.y=.62;m.rotation.y=s*.3});
+ const n=new T.Group();n.position.set(.34,1.5,.1);n.rotation.z=-.35;K.add(n);co(new T.CylinderGeometry(.018,.018,.75,8),0xd5dbe8,n,0,0,0,.01);co(new T.SphereGeometry(.08,14,10),0xff3d5e,n,0,.4,0,.012);return f}
