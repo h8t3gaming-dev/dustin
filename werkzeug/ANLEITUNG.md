@@ -1,3 +1,10 @@
+# YOUTUBE BEI JEDEM TIKTOK-TERMIN VERSUCHEN (Dustin am 23.12.2026: „youtube trotzdem immer versuchen wenn tiktok an der reihe ist“)
+Zu jeder Zeit (8, 12, 16, 20, 0 Uhr) den fälligen offenen Eintrag aus youtube_nacht.json versuchen, Reihenfolge der Wege:
+1. Zapier (youtube_upload_video).
+2. Schedule & Chill (get_accounts: Konto 1027; upload_media mit url, dann schedule_post when "now", privacy public, category 22/24/27/28, made_for_kids no, altered_content yes). Danach 60 Sekunden warten und get_post. Steht dort „Waiting for YouTube's daily upload limit“, SOFORT cancel_post, sonst geht der Clip irgendwann später doppelt raus. Am 23.12. war das gemeinsame Limit um 8:44 und auch um 9:21 voll.
+3. Buffer nur, wenn dadurch das lange Video um 12 Uhr nicht blockiert wird (1 YouTube-Post in 24 Stunden).
+Klappt nichts: Eintrag bleibt „offen“ und wird beim nächsten Termin wieder versucht. Status bei_dustin, gestrichen und reserve nie automatisch hochladen.
+
 # HASHTAGS BEI TECHNIK (Dustin am 23.12.2026: „#iphone #android #tech #apple kommen bei technik immer gut“)
 Technik-Clips bekommen IMMER #iphone #android #tech #apple (Apple/iPhone nur, wenn es im Clip vorkommt), in die Beschreibung auf beiden Plattformen. Sein Clip mit diesen Hashtags hatte 300 Aufrufe in 15 Minuten.
 Auswertung 22.12.: Die vier besten YouTube-Clips (1171, 1108, 1018, 614 Aufrufe) hatten nur 5 bis 6 Hashtags, alle direkt zum Thema, kein #fyp, #viral, #december. Ob es daran lag, ist nicht bewiesen (es gab auch schwache Clips mit wenigen). Themen-Hashtags kommen deshalb zuerst, allgemeine zuletzt.
