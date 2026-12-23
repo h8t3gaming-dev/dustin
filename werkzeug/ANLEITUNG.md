@@ -5,6 +5,7 @@
 - Zimmerdecken brauchen `castShadow=false`, sonst wird die ganze Szene dunkel. Figuren, die in einer Kulisse nichts zu suchen haben, mit `visible=false` ausblenden, ihr Startplatz ist x=0.
 - Aussprache immer abhören: „was du wiegst“ und „piepst“ klangen falsch bis peinlich, besser „dein Gewicht“ und „das Gepiepe“. Kurze Sätze der tiefen Stimme brauchen ein Füllwort („Oh, der Ehrenplatz“).
 - Einblendungen sind auch Fakten: bei wahren Geschichten keine Zahl zeigen, die keine Quelle nennt.
+- `hochladen.sh` repariert: Beim Aufräumen auf 24 Clips wurde der NEUE Clip gelöscht (Link gab 404, content-length 14). Jetzt bleiben der neue und alle noch offenen Clips aus den Warteschlangen. Nach dem Hochladen trotzdem prüfen, dass content-length der Dateigröße entspricht.
 - Trendseite ignix.social war in diesem Lauf nicht abrufbar (Freigabe fehlte), deshalb nur Saison-Hashtags.
 
 # NEU AUS DEM LAUF VOM 23.12.2026, 1:17 UHR
