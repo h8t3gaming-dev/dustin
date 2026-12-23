@@ -1,5 +1,7 @@
+# 5 CLIPS AM TAG (Dustin am 23.12.2026: „mach nur noch 5 Clips am tag 8-12-16-20-24, auf beiden Plattformen“)
+Uhrzeiten: 8, 12, 16, 20 und 0 Uhr, TikTok und YouTube derselbe Clip zur selben Zeit. 12 Uhr ist das lange Video, wenn eins da ist. Ältere Angaben mit 12 oder 10 Clips am Tag, 2-Stunden-Raster, 13 Uhr oder 1:18 gelten nicht mehr. Weniger Clips heißt: mehr Zeit pro Clip für Witz und Bild.
+
 # NEU AUS DEM LAUF VOM 23.12.2026, 5:17 UHR
-- Belegt sind am 23.12. auch 16 Uhr (Z004), 18 Uhr (E005) und 20 Uhr (W002). Der Lauf um 11:17 nimmt 22 Uhr, 0 Uhr und den nächsten freien Platz.
 - `figuren.js` neu: `gans()`, `karpfen()` (Ursprung = Wasserlinie), `opa({koch})`, `rauchmelder()` mit `led(k)`, `kompass()` mit `nadel(w)`, `kuh({muetze})`, `kartoffel({helm})`. Beispiele: `neu_z004` (Badezimmer, Festtafel), `neu_e005` (Schlafzimmer nachts, Leiter, fünf Melder), `neu_w002` (Nachtwiese im Regen, Landkarte, Schneeort, Waldbrand, Wachturm).
 - Mehrere Kulissen nebeneinander: Böden sind 60 breit und ragen in die Nachbarkulisse. In `neu_w002` blendet die Liste `AL` alles aus, was weiter als 12 von der Kamera weg ist, und das Licht wandert mit.
 - Zimmerdecken brauchen `castShadow=false`, sonst wird die ganze Szene dunkel. Figuren, die in einer Kulisse nichts zu suchen haben, mit `visible=false` ausblenden, ihr Startplatz ist x=0.
@@ -9,21 +11,18 @@
 - Trendseite ignix.social war in diesem Lauf nicht abrufbar (Freigabe fehlte), deshalb nur Saison-Hashtags.
 
 # NEU AUS DEM LAUF VOM 23.12.2026, 1:17 UHR
-- 23.12. 14 Uhr ist schon belegt (E004 keksdose). Der Lauf um 5:17 nimmt 16, 18 und 20 Uhr oder die nächsten freien Plätze.
 - `figuren.js` neu: `hamster({hut})` mit `lauf(t)` und `steh()`, `keks({chips,loecher})`, `garnrolle()`. Beispiele: `neu_z003` (Hamster im Rad, Schlafzimmer, Bauernhof, Apfelbaum), `neu_e004` (in der Dose, Küche mit Opa), `neu_t101` (Handy groß: Galerie, Menüs mit Schaltern, Suche, letzte Apps).
 - `asr_clip.py ORDNER` hört den fertigen Clip samt Musik ab. `eintrag.py z.json` trägt einen Clip in youtube_nacht.json und status.csv ein (Felder nr, kurzname, zeit, kat, titel, text, tagsyt, tags, status, tag = Datum im Dateinamen).
 - Aussprache: „Code“ allein klingt wie „Kot“, besser „Geheimcode“. Sehr kurze Sätze („Seit wann?“) versteht man schlecht, besser ein Wort davor.
 - Eine ausgestreckte Hand mit Zeigefinger vor dem Gesicht wirkt unglücklich, zum Handy hin kippen (rz .65).
 - Trendseite ignix.social ging über den Web-Abruf. Stand 23.12.: passend waren nur #ferien und #iphone.
 
-# JEDER LAUF UM 11:17: LANGES VIDEO FÜR TIKTOK EINPLANEN
-In `tiktok_lang.json` stehen lange Videos für 13 Uhr. Der Lauf um 11:17 plant den Eintrag für den FOLGENDEN Tag über Buffer ein (upload_asset mit video, create_post mit text und titel, dueAt = zeit) und setzt status auf "geplant". Ist ein Eintrag für heute 13 Uhr noch "offen", ihn sofort mit einplanen. Zählt nicht zu den 3 Clips des Laufs. YouTube ist dafür schon bis 28.12. geplant.
 
 # AUSSPRACHE (Dustin am 22.12.2026: „bro der sagt AKTIN falsch“)
 `aussprache.py` gibt der Männerstimme Fachwörter in exakter Lautschrift vor ([[ … ]]), `stimmen.py` benutzt es automatisch, beide Dateien zusammen ins Arbeitsverzeichnis legen. Neue Fremd- oder Fachwörter dort eintragen, statt sie im Text lautmalerisch zu schreiben. Vor dem Rendern mit `V.phonemize(aus(text))` prüfen: Wörter auf -tie, -ie, -ion, englische Wörter, Abkürzungen, Städtenamen. Die Spracherkennung allein merkt falsche Betonung nicht.
 
 # LANGE ERKLÄRVIDEOS (Dustin, 22.12.2026)
-Dustin schickt 10-Minuten-Videos ohne Ton mit Sprechertext. Täglich um 12 Uhr eins komplett auf YouTube (Buffer, regularVideo) und um 13 Uhr dasselbe komplett im Hochformat auf TikTok. Sie sind ZUSÄTZLICH, die 12 kurzen Clips bleiben. Werkzeug: `lang.py` (Stimme), `langbau.py` (yt.mp4 quer, tt.mp4 hoch), `lang_hochladen.sh`. Geplant wird das im Chat, Bau-Läufe lassen 12 Uhr YouTube und 13 Uhr TikTok frei.
+Dustin schickt 10-Minuten-Videos ohne Ton mit Sprechertext. Täglich um 12 Uhr eins komplett auf YouTube (Buffer, regularVideo) und zur selben Zeit im Hochformat auf TikTok. Es IST der 12-Uhr-Clip des Tages. Werkzeug: `lang.py` (Stimme), `langbau.py` (yt.mp4 quer, tt.mp4 hoch), `lang_hochladen.sh`. Geplant wird das im Chat, Bau-Läufe lassen 12 Uhr frei, solange ein langes Video da ist.
 
 # WAHRE GESCHICHTEN, VIEL MEHR DAVON (Dustin am 22.12.2026 über den Sirup-Raub: „SOWAS IST LUSTIG, SOWAS LIEBEN DIE LEUTE“)
 - Der Wissensclip ist ab jetzt fast immer eine WAHRE, absurde Geschichte (Vorbild W001 ahornsirup-raub), nur noch etwa jeder dritte ein Technik-Trick. Auch Tierclips dürfen wahre Geschichten sein.
@@ -46,8 +45,6 @@ Bei den TikTok-Clips mit den meisten Aufrufen schauen die Leute im Schnitt nur 3
 - TIKTOK: heißt seit 22.12.2026 nullplantv.1 (vorher petermenis33) und läuft nur noch über Buffer, Ablauf und Kennungen stehen im Aufgabentext. Nicht über Metricool (20 Gratis-Posts im Dezember verbraucht).
 - Schon in Buffer geplant: 23.12. um 0, 2, 4, 6 und 10 Uhr.
 
-# YOUTUBE 10 AM TAG, TIKTOK 12 (Dustin am 22.12.2026: „10 sind ok“)
-Es werden weiter 12 Clips am Tag gebaut, alle kommen auf TikTok. Auf YouTube kommen die Clips von 0, 2, 8, 10, 12, 14, 16, 18, 20 und 22 Uhr. Die Clips von 4 und 6 Uhr ebenfalls in youtube_nacht.json eintragen, aber mit status "reserve" statt "offen", sonst fehlt tagsüber der Platz. Fällt ein YouTube-Clip für 0 oder 8 Uhr aus, den ältesten Reserve-Clip auf diese Zeit und auf "offen" setzen.
 
 # YOUTUBE: WARTESCHLANGE (22.12.2026, geht dem Nachholen im Aufgabentext vor)
 YouTube lässt nur etwa 10 Uploads in 24 Stunden zu. Die Aufgabe „YouTube-Clips hochladen und nachholen“ läuft jetzt alle 2 Stunden um :05 Uhr und holt fehlgeschlagene YouTube-Posts selbst nach. Bau-Läufe tragen ERROR-Posts deshalb NICHT mehr selbst nach, damit nichts doppelt erscheint. Alles andere bleibt: 10 bis 22 Uhr Metricool, 0 bis 8 Uhr youtube_nacht.json.
