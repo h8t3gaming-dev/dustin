@@ -114,8 +114,8 @@
    "animation"
   ],
   "kategorie": "23",
-  "status": "bei_dustin",
-  "hinweis": "23.12. 9:22: Schedule & Chill abgesagt (Limit voll), Zapier abgelehnt. An Dustin zum Selbst-Hochladen geschickt. NICHT automatisch hochladen, erst Kanal prüfen."
+  "status": "läuft",
+  "hinweis": "23.12. 12:00 über Schedule & Chill aus dem Chat"
  },
  {
   "zeit": "2026-12-23T08:00",
@@ -153,7 +153,8 @@
    "lustig"
   ],
   "kategorie": "15",
-  "status": "offen"
+  "status": "läuft",
+  "hinweis": "23.12. 12:00 über Schedule & Chill aus dem Chat"
  },
  {
   "zeit": "2026-12-23T20:00",
@@ -172,7 +173,8 @@
    "lustig"
   ],
   "kategorie": "23",
-  "status": "offen"
+  "status": "läuft",
+  "hinweis": "23.12. 12:00 wird aus dem Chat vorgeladen"
  },
  {
   "zeit": "2026-12-24T00:00",
@@ -190,7 +192,8 @@
    "lustig"
   ],
   "kategorie": "15",
-  "status": "offen"
+  "status": "läuft",
+  "hinweis": "23.12. 12:00 wird aus dem Chat vorgeladen"
  },
  {
   "zeit": "2026-12-24T08:00",
@@ -208,7 +211,8 @@
    "lustig"
   ],
   "kategorie": "23",
-  "status": "offen"
+  "status": "läuft",
+  "hinweis": "23.12. 12:00 wird aus dem Chat vorgeladen"
  },
  {
   "zeit": "2026-12-24T16:00",
@@ -262,7 +266,10 @@
    "einfach erklärt"
   ],
   "kategorie": "27",
-  "status": "läuft",
-  "hinweis": "23.12. 11:58 Versuch aus dem Chat"
+  "status": "fertig",
+  "hinweis": "",
+  "link": "https://www.youtube.com/watch?v=fPwU4cAnL1c",
+  "hochgeladen": "2026-12-23T11:58",
+  "weg": "Schedule & Chill"
  }
 ]
