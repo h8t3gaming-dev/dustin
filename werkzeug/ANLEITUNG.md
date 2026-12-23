@@ -171,7 +171,7 @@ Konto 6b2be8094362aa5598bfae47. Werkzeug posts_create_post über call_tool, mit 
 - Bei jedem Clip: #daily #instadaily #f4f.
 
 ## PLAN 24.12. (von Dustin gewählt, 23.12. 16:32) – geht allem Älteren vor
-0:00 Paket, 8:00 Schweiz (Hügel lief schon 23.12. 20:10 statt der Katze), 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 Batterien, 20:00 Punkt petzt, 25.12. 0:00 FREI. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. 25.12. 8:00 Handy im Reis (auf beiden geplant). Freie Plätze: 25.12. 0:00, 16:00, 20:00, danach 26.12. 0:00, 8:00, 16:00, 20:00 und so weiter.
+0:00 Paket, 8:00 Schweiz (Hügel lief schon 23.12. 20:10 statt der Katze), 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 Batterien, 20:00 Punkt petzt, 25.12. 0:00 Handy im Reis. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. 25.12. 0:00 Handy im Reis (auf beiden geplant). Freie Plätze: 25.12. 8:00, 16:00, 20:00, danach 26.12. 0:00, 8:00, 16:00, 20:00 und so weiter.
 
 ## Neue Bausteine (22.12.2026 mittags, zuerst diese nehmen)
 - `buehne.js`: gemeinsamer Anfang für k.js (Renderer, Licht, `at`, `kb` Kasten, `zy` Zylinder, `flach`, `schild`, `leinwand`, `boden`, `cp` Kamera, Farben ROT/GRUEN/GELB/PINK). Am Ende `start(S,szene,schilder)`. k.js wird dadurch viel kürzer.
