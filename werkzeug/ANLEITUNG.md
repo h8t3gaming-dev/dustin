@@ -1,3 +1,7 @@
+# LOGIK PRÜFEN (Dustin am 23.12.2026 zum Rauchmelder-Clip: „der ist dumm, man sieht, wenn Rauchmelder leuchten“)
+Vor dem Bauen fragen: Würde das im echten Leben so gehen? Gibt es eine einfache Lösung, die jeder kennt und die den Witz kaputt macht? Dann andere Idee. Rauchmelder und Gans (von ihm auf TikTok gelöscht) sind gestrichen und werden nicht nochmal gepostet.
+Leere TikTok- und YouTube-Termine nach dem Tausch vom 23.12.: 25.12. 00:00 und 25.12. 08:00. Der Lauf am 24.12. um 5:17 füllt zuerst diese beiden. Vorher in Buffer nachsehen, was belegt ist.
+
 # TIKTOK AM 24.12.2026 UM 12 UHR IST BELEGT
 Dort läuft das Aktien-Video (Dustin hat es am 23.12. gelöscht und will es am 24.12. um 12 Uhr). KEINEN dritten Clip dafür bauen, nur die normalen zwei. Pro Uhrzeit immer nur EIN Clip je Plattform.
 

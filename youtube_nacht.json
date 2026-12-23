@@ -163,7 +163,7 @@
   "weg": "Schedule & Chill"
  },
  {
-  "zeit": "2026-12-23T20:00",
+  "zeit": "2026-12-24T16:00",
   "kurzname": "paket-dach",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-22_paket-dach-v2.mp4",
   "titel": "Dein Paket wurde „persönlich übergeben“ 📦🏠",
@@ -180,7 +180,7 @@
   ],
   "kategorie": "23",
   "status": "offen",
-  "hinweis": "23.12. 16:08 Limit bei Schedule & Chill voll, dort abgesagt"
+  "hinweis": "verschoben, statt Rauchmelder"
  },
  {
   "zeit": "2026-12-24T00:00",
@@ -236,7 +236,8 @@
    "nachts"
   ],
   "kategorie": "23",
-  "status": "offen"
+  "status": "gestrichen",
+  "hinweis": "Dustin 23.12.: dumm, man sieht am Lämpchen, welcher piept. Nirgends posten."
  },
  {
   "zeit": "2026-12-24T20:00",
@@ -279,7 +280,7 @@
   "weg": "Schedule & Chill"
  },
  {
-  "zeit": "2026-12-25T00:00",
+  "zeit": "2026-12-23T20:00",
   "kurzname": "katze-geschenk",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-23_katze-geschenk.mp4",
   "titel": "Deine Katze glaubt, du verhungerst 🎁🐭",
@@ -294,10 +295,11 @@
    "animation"
   ],
   "kategorie": "15",
-  "status": "offen"
+  "status": "offen",
+  "hinweis": "Dustin: nach WLAN"
  },
  {
-  "zeit": "2026-12-25T08:00",
+  "zeit": "2026-12-23T16:00",
   "kurzname": "wlan-qr",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-23_wlan-qr.mp4",
   "titel": "Lies nie wieder dein WLAN-Passwort vor 📶",
@@ -312,6 +314,7 @@
    "technik"
   ],
   "kategorie": "28",
-  "status": "offen"
+  "status": "läuft",
+  "hinweis": "Dustin 23.12. 16:11: jetzt. Versuch aus dem Chat."
  }
 ]
