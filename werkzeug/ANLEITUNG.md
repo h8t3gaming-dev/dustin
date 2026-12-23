@@ -22,6 +22,13 @@ Buffer lässt gratis nur EINEN YouTube-Post in rollenden 24 Stunden zu, nicht pr
 # 5 CLIPS AM TAG (Dustin am 23.12.2026: „mach nur noch 5 Clips am tag 8-12-16-20-24, auf beiden Plattformen“)
 Uhrzeiten: 8, 12, 16, 20 und 0 Uhr, TikTok und YouTube derselbe Clip zur selben Zeit. 12 Uhr ist das lange Video, wenn eins da ist. Ältere Angaben mit 12 oder 10 Clips am Tag, 2-Stunden-Raster, 13 Uhr oder 1:18 gelten nicht mehr. Weniger Clips heißt: mehr Zeit pro Clip für Witz und Bild.
 
+# NEU AUS DEM LAUF VOM 23.12.2026, 13:17 UHR
+- `figuren.js` neu: `maus({fell,schleife})` mit `hand`, `steh`, `schwanz(t)`. Beispiele: `neu_z005` (Wohnzimmer mit Kamin, Geschenkschachtel mit Deckel, Wintergarten, Kratzbaum, Karton), `neu_t102` (Besuch vor der Tür, Router groß, QR-Code als Zierde, Zahnrad-Menüs, Drucker, Auto).
+- Der gezeichnete QR-Code (`qr()` in `neu_t102/k.js`) ist absichtlich nicht scanbar. Keinen echten einblenden.
+- Aussprache: „Gastnetz“ klingt wie „Gasnetz“, besser „Gäste-WLAN“ (für die Stimme ohne Bindestrich). „QR-Code“ als „Kuh Err Kohd“, iOS als „Ih Oh Ess“.
+- Beim Warten auf ein Rendern nicht `pgrep -f "go.sh X"` in einem `bash -c` benutzen, das findet sich selbst und wartet ewig. Auf die Zeile „fertig“ in go.log warten.
+- Trendseite ignix.social wieder nicht abrufbar (Freigabe fehlte).
+
 # NEU AUS DEM LAUF VOM 23.12.2026, 5:17 UHR
 - `figuren.js` neu: `gans()`, `karpfen()` (Ursprung = Wasserlinie), `opa({koch})`, `rauchmelder()` mit `led(k)`, `kompass()` mit `nadel(w)`, `kuh({muetze})`, `kartoffel({helm})`. Beispiele: `neu_z004` (Badezimmer, Festtafel), `neu_e005` (Schlafzimmer nachts, Leiter, fünf Melder), `neu_w002` (Nachtwiese im Regen, Landkarte, Schneeort, Waldbrand, Wachturm).
 - Mehrere Kulissen nebeneinander: Böden sind 60 breit und ragen in die Nachbarkulisse. In `neu_w002` blendet die Liste `AL` alles aus, was weiter als 12 von der Kamera weg ist, und das Licht wandert mit.
