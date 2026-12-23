@@ -1,3 +1,7 @@
+# HASHTAGS BEI TECHNIK (Dustin am 23.12.2026: „#iphone #android #tech #apple kommen bei technik immer gut“)
+Technik-Clips bekommen IMMER #iphone #android #tech #apple (Apple/iPhone nur, wenn es im Clip vorkommt), in den YouTube-Titel und in die Beschreibung auf beiden Plattformen. Sein Clip mit diesen Hashtags hatte 300 Aufrufe in 15 Minuten. Hashtags bleiben zusätzlich in der Beschreibung.
+Auswertung 22.12.: Die vier besten YouTube-Clips (1171, 1108, 1018, 614 Aufrufe) hatten nur 5 bis 6 Hashtags, alle direkt zum Thema, kein #fyp, #viral, #december. Ob es daran lag, ist nicht bewiesen (es gab auch schwache Clips mit wenigen). Themen-Hashtags kommen deshalb zuerst, allgemeine zuletzt.
+
 # HASHTAGS IN DEN YOUTUBE-TITEL (Dustin am 23.12.2026: „Hashtags kommen in den titel übrigens“)
 Jeder YouTube-Titel endet mit #shorts (nur bei Shorts) und 3 bis 4 passenden Hashtags, #f4f immer dabei. Beispiel von ihm: „EIN Foto zeigen und er wischt weiter? So geht das nicht mehr 📱 #shorts #apple #lifehacks #f4f #tech“. Höchstens 100 Zeichen zusammen, Emoji zählen doppelt. Lieber den Satz kürzen als #f4f weglassen. Beschreibung bleibt wie gehabt.
 Neue Verbindung für YouTube: Schedule & Chill (Konto 1027 NullPlanTV). Noch in Erprobung, Stand steht in youtube_nacht.json.
