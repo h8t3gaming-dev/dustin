@@ -144,6 +144,9 @@ Vorlage: `t069/` (Router hinter dem Sofa). Bausteine: `comic.js` (Comic-Look mit
 - Prüfen: Sofa, Möbel oder Köpfe dürfen die Kamera nicht verdecken, Schattenrisse und Formen dürfen nicht unfreiwillig anstößig aussehen, Text im Bild nicht unter den Untertiteln.
 - Technik 62 bis 80 Sekunden, Comedy 30 bis 45. Comedy-Themen mischen, Steuergeld höchstens jeder fünfte Comedy-Clip.
 
+## PLAN 24.12. (von Dustin gewählt, 23.12. 16:32) – geht allem Älteren vor
+0:00 Paket, 8:00 Hügel, 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 Schweiz, 20:00 Punkt petzt, 25.12. 0:00 Kekse. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. Der Hamster-Clip wurde nicht gewählt: nicht posten. Frei ist nur noch 25.12. 8:00.
+
 ## Neue Bausteine (22.12.2026 mittags, zuerst diese nehmen)
 - `buehne.js`: gemeinsamer Anfang für k.js (Renderer, Licht, `at`, `kb` Kasten, `zy` Zylinder, `flach`, `schild`, `leinwand`, `boden`, `cp` Kamera, Farben ROT/GRUEN/GELB/PINK). Am Ende `start(S,szene,schilder)`. k.js wird dadurch viel kürzer.
 - `comic.js`: `frucht({haut,arm,schuh,prof,bein,schulter,tief,glatt})` baut Obst, Gemüse, Ei oder Becher im Comic-Look mit denselben Methoden wie `nulli`. Neue Laune `zu` (Augen zugekniffen), `gesicht.dunkel(0..1)` für dunkle Szenen.

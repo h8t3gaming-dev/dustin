@@ -163,7 +163,7 @@
   "weg": "Schedule & Chill"
  },
  {
-  "zeit": "2026-12-24T16:00",
+  "zeit": "2026-12-24T00:00",
   "kurzname": "paket-dach",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-22_paket-dach-v2.mp4",
   "titel": "Dein Paket wurde „persönlich übergeben“ 📦🏠",
@@ -180,7 +180,7 @@
   ],
   "kategorie": "23",
   "status": "offen",
-  "hinweis": "verschoben, statt Rauchmelder"
+  "hinweis": "Reihenfolge von Dustin 23.12. 16:32"
  },
  {
   "zeit": "2026-12-24T00:00",
@@ -198,11 +198,11 @@
    "lustig"
   ],
   "kategorie": "15",
-  "status": "offen",
-  "hinweis": "23.12. 16:08 Limit bei Schedule & Chill voll, dort abgesagt"
+  "status": "reserve",
+  "hinweis": "von Dustin 23.12. nicht ausgewählt; TikTok nur Entwurf"
  },
  {
-  "zeit": "2026-12-24T08:00",
+  "zeit": "2026-12-25T00:00",
   "kurzname": "keksdose",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-23_keksdose.mp4",
   "titel": "Auf der Dose steht Kekse. Drin ist die Wahrheit. 🍪",
@@ -218,7 +218,7 @@
   ],
   "kategorie": "23",
   "status": "offen",
-  "hinweis": "23.12. 16:08 Limit bei Schedule & Chill voll, dort abgesagt"
+  "hinweis": "Reihenfolge von Dustin 23.12. 16:32"
  },
  {
   "zeit": "2026-12-24T16:00",
@@ -240,7 +240,7 @@
   "hinweis": "Dustin 23.12.: dumm, man sieht am Lämpchen, welcher piept. Nirgends posten."
  },
  {
-  "zeit": "2026-12-24T20:00",
+  "zeit": "2026-12-24T16:00",
   "kurzname": "schweiz-liechtenstein",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-23_schweiz-liechtenstein.mp4",
   "titel": "Wahre Geschichte: Die Schweiz ist aus Versehen einmarschiert 🇨🇭",
@@ -255,7 +255,8 @@
    "animation"
   ],
   "kategorie": "23",
-  "status": "offen"
+  "status": "offen",
+  "hinweis": "Reihenfolge von Dustin 23.12. 16:32"
  },
  {
   "zeit": "2026-12-23T12:00",
@@ -318,5 +319,41 @@
   "hinweis": "",
   "hochgeladen": "2026-12-23T16:24",
   "weg": "Dustin selbst"
+ },
+ {
+  "zeit": "2026-12-24T08:00",
+  "kurzname": "huegel-million",
+  "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-23_huegel-million.mp4",
+  "titel": "Wahre Geschichte: Der Hügel für eine Million Euro ⛰️",
+  "beschreibung": "Wahre Geschichte aus Aidlingen: 370 Meter Radweg, eine Million Euro. Und der Hügel wurde nicht mal gefragt. ⛰️🚲 Was hätte deine Stadt mit der Million gemacht? 👇\n\nQuelle: Schwarzbuch 2026/27, Staatsanzeiger, ka-news, Stuttgarter Zeitung\n\nFolge mir für mehr! 💛\nFollow me on TikTok 👉 @nullplantv.1\nhttps://www.tiktok.com/@nullplantv.1\n\n#wahregeschichte #steuerverschwendung #steuergeld #schwarzbuch #aidlingen #böblingen #radweg #fahrrad #schwarzerhumor #animation #f4f #shorts",
+  "tags": [
+   "wahre geschichte",
+   "steuerverschwendung",
+   "schwarzbuch",
+   "aidlingen",
+   "radweg",
+   "schwarzer humor",
+   "animation"
+  ],
+  "kategorie": "23",
+  "status": "offen"
+ },
+ {
+  "zeit": "2026-12-24T20:00",
+  "kurzname": "punkt-petzt",
+  "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-23_punkt-petzt.mp4",
+  "titel": "Der Punkt auf deinem Handy petzt 🟢",
+  "beschreibung": "Der kleine Punkt oben auf dem Handy ist kein Pixelfehler. Er petzt. 🟠🟢 iPhone: Orange = Mikrofon, Grün = Kamera. Android ab Version 12: Grün für beides. Welche App hat bei dir schon mal zugehört? 👇\n\nFolge mir für mehr! 💛\nFollow me on TikTok 👉 @nullplantv.1\nhttps://www.tiktok.com/@nullplantv.1\n\n#handytipps #datenschutz #iphone #android #tech #apple #mikrofon #lifehack #wissen #animation #f4f #shorts",
+  "tags": [
+   "handytipps",
+   "datenschutz",
+   "iphone",
+   "android",
+   "tech",
+   "apple",
+   "mikrofon"
+  ],
+  "kategorie": "28",
+  "status": "offen"
  }
 ]

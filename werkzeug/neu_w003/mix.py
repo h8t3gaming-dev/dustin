@@ -1,0 +1,22 @@
+import sys;sys.path.insert(0,'.')
+from ton import *
+D,A,E=laden('w003');S,z=schnitte('w003')
+k=lambda f:ding(f)[:int(.5*sr)]
+for t,_ in S[1:]:add(t-.1,wusch(.2),.06)
+add(0,k(1318),.12)
+for q in(.3,.45,1.0):add(q,piep(2600,.05),.05)
+add(z['ort']+.05,bumm(60),.5);add(z['char']+.9,k(1568),.1)
+add(z['proz']+.1,rausch(.4,500,3000)*huelle(.4),.25);add(z['proz']+.8,plopp(),.4);add(z['train']+1.2,falsch(),.09)
+for q in(.1,.6,1.1,1.6):add(z['bagger']+q,bumm(38),.8);add(z['bagger']+q+.1,rausch(.3,200,2500)*huelle(.3),.35)
+for j in range(9):add(z['pfahl']+.1+j*.13,klick(),.6);add(z['pfahl']+.1+j*.13,bumm(70),.25)
+for j in range(6):add(z['geld']+1.15+j*.1,k(1318+j*110),.07)
+add(z['geld']+1.75,bumm(45),.8);add(z['stolz']+.1,k(2093),.12);add(z['meter']+.1,plopp(),.4)
+for j in range(9):add(z['bikes']+j*.12,plopp(),.28)
+add(z['kreis']+.2,k(1760),.1);add(z['kreis']+.32,k(1760),.1)
+add(z['kuchen']+.6,plopp(),.4);add(z['du']+.12,bumm(38),1.1)
+for q in(.3,.6,1.4,1.7):add(z['berg']+q,grille(),.09)
+add(z['wach'],bumm(42),.7);add(z['folge']+.12,plopp(),.6);add(z['drohe'],bumm(40),.8)
+for q in(0,.35,.7):add(z['drohe']+.3+q,piep(980,.14),.1)
+M=musik(98,[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]],[0,2,None,1,None,3,2,None],bass=(0,3,6),klang=marimba)
+for a,b in((z['du'],z['folge']),):M[int(a*sr):int(b*sr)]=0
+fertig(M*.75)
