@@ -1,0 +1,25 @@
+import sys;sys.path.insert(0,'.')
+from ton import *
+D,A,E=laden('w004');S,z=schnitte('w004')
+k=lambda f:ding(f)[:int(.5*sr)]
+kn=lambda:rausch(.05,900,6000)*huelle(.05)
+for t,_ in S[1:]:add(t-.1,wusch(.2),.06)
+add(0,k(1318),.12);add(.18,k(1760),.1)
+def zuend(t):add(t,rausch(.45,120,1400)*huelle(.45,.6),.55);add(t,bumm(45),.8);[add(t+.5+q,kn(),.35) for q in(0,.13,.31,.42)]
+zuend(z['feuer']+.05);zuend(z['brennt']+.05);zuend(z['trotz']+.05)
+add(z['froh'],bumm(50),.5);add(z['ort']+.05,plopp(),.4);add(z['ort']+1.6,bumm(45),.8)
+for q in(.15,.7,1.25,1.8):add(z['silv']+q,bumm(70),.35);add(z['silv']+q+.05,k(2093),.05)
+add(z['rakete'],falsch(),.09);add(z['paar']+.1,bumm(55),.6);add(z['paar']+1.4,wusch(.25),.3);add(z['ofen']+.05,plopp(),.4)
+for j in range(16):add(z['heli']+.1+j*.12,bumm(85),.28)
+add(z['wache']+.1,k(1760),.12);add(z['wache']+.22,k(2349),.12);add(z['wache']+1.7,falsch(),.1)
+for q in(0,.12,.24):add(z['eis']+.1+q,k(2637+q*900),.08)
+add(z['kalt'],bumm(48),.6);add(z['ruhe']+.1,k(1568),.1)
+for j in range(9):add(z['voegel']+j*.05+.2,plopp(),.22)
+for j in range(12):add(z['voegel']+.5+j*.1,klick(),.35)
+add(z['dohle']+.02,piep(1500,.07),.12);add(z['dohle']+.12,piep(1200,.08),.12)
+for q in(.3,1.1,1.9):add(z['zaun']+q,piep(2200,.04),.06)
+add(z['bank']+.1,k(1318),.1);add(z['riecht']+.1,rausch(.16,1500,5000)*huelle(.16),.25);add(z['riecht']+.34,rausch(.16,1500,5000)*huelle(.16),.25)
+add(z['folge']+.12,plopp(),.6);add(z['feuerz'],klick(),.9);add(z['feuerz']+.12,bumm(40),.8)
+M=musik(108,[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]],[0,2,None,1,None,3,2,None],bass=(0,3,6),klang=marimba)
+for a,b in((z['rakete'],z['paar']),(z['kalt'],z['ruhe']),(z['riecht'],z['folge'])):M[int(a*sr):int(b*sr)]=0
+fertig(M*.75)
