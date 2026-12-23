@@ -144,6 +144,9 @@ Vorlage: `t069/` (Router hinter dem Sofa). Bausteine: `comic.js` (Comic-Look mit
 - Prüfen: Sofa, Möbel oder Köpfe dürfen die Kamera nicht verdecken, Schattenrisse und Formen dürfen nicht unfreiwillig anstößig aussehen, Text im Bild nicht unter den Untertiteln.
 - Technik 62 bis 80 Sekunden, Comedy 30 bis 45. Comedy-Themen mischen, Steuergeld höchstens jeder fünfte Comedy-Clip.
 
+## KEIN DAUERRAUSCHEN (Dustin, 23.12. 20:09)
+Der Katzen-Clip wurde entfernt: Das Kaminknistern lief durch den ganzen Clip und klang wie Rauschen. Also nie Regen, Wind, Kamin, Knistern oder ähnliche Geräusche als Teppich unter den Clip legen. Nur kurze Geräusche unter einer Sekunde an einer passenden Stelle. Vor dem Hochladen prüfen, dass es in den Sprechpausen still ist (nur Musik).
+
 ## YOUTUBE: ZERNIO IST WEG 1 (seit 23.12. 20:00, erster Clip war pünktlich öffentlich)
 Konto 6b2be8094362aa5598bfae47. Werkzeug posts_create_post über call_tool, mit scheduled_for, media_items und platforms/platformSpecificData (title, visibility public, madeForKids false, containsSyntheticMedia true, categoryId). Ein Eintrag mit Status „geplant“ liegt schon bei Zernio: nicht nochmal hochladen, auch nicht über Zapier, Buffer oder Schedule & Chill. Hat ein Lauf keinen Zugriff auf Zernio, bleibt der Eintrag „offen“, dann gelten die alten Ersatzwege zur Uhrzeit.
 
@@ -153,7 +156,7 @@ Konto 6b2be8094362aa5598bfae47. Werkzeug posts_create_post über call_tool, mit 
 - Bei jedem Clip: #daily #instadaily #f4f.
 
 ## PLAN 24.12. (von Dustin gewählt, 23.12. 16:32) – geht allem Älteren vor
-0:00 Paket, 8:00 Hügel, 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 Schweiz, 20:00 Punkt petzt, 25.12. 0:00 Kekse. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. Der Hamster-Clip wurde nicht gewählt: nicht posten. Frei ist nur noch 25.12. 8:00.
+0:00 Paket, 8:00 FREI (Hügel lief schon 23.12. 20:10 statt der Katze), 12:00 lang (TikTok Aktien, YouTube Traden), 16:00 Schweiz, 20:00 Punkt petzt, 25.12. 0:00 Kekse. Alles auf TikTok in Buffer eingeplant, nichts daran ändern. Der Hamster-Clip wurde nicht gewählt: nicht posten. Frei ist nur noch 25.12. 8:00.
 
 ## Neue Bausteine (22.12.2026 mittags, zuerst diese nehmen)
 - `buehne.js`: gemeinsamer Anfang für k.js (Renderer, Licht, `at`, `kb` Kasten, `zy` Zylinder, `flach`, `schild`, `leinwand`, `boden`, `cp` Kamera, Farben ROT/GRUEN/GELB/PINK). Am Ende `start(S,szene,schilder)`. k.js wird dadurch viel kürzer.
