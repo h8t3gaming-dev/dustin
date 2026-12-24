@@ -1,0 +1,22 @@
+from dialog import baue
+Z=[('m','','Bielefeld kauft sieben Müllwagen mit Wasserstoff. Für siebeneinhalb Millionen Euro.',None,.2),
+('k','§','Ich bin die Zukunft.',None,.3),
+('m','','Und wo tankst du?',None,.12),
+('k','§','Nicht in Bielefeld.',None,.4),
+('m','','Sondern?',None,.12),
+('k','§','In Rheda-Wiedenbrück. Siebzig Kilometer, hin und zurück.','In Reda Wiedenbrück. Siebzig Kilometer, hin und zurück.',.2),
+('m','','Nur zum Tanken?',None,.12),
+('k','§','Ein bis zwei Mal die Woche. Ich hatte sogar Lieblingslieder.',None,.4),
+('m','','Aber in Bielefeld steht doch eine Tankstelle!',None,.15),
+('f','frau','Nur für Busse, Schatz.',None,.45),
+('m','','Das ging über zwei Jahre. Dann machte auch die Tankstelle in Rheda-Wiedenbrück zu.','Das ging über zwei Jahre. Dann machte auch die Tankstelle in Reda Wiedenbrück zu.',.2),
+('k','§','Ich hatte da eine Stempelkarte.',None,.5),
+('m','','Und jetzt?',None,.15),
+('f','frau','Na gut. Komm her, du Stinker.',None,.3),
+('k','§','Und warum nicht gleich so?',None,.15),
+('f','frau','Wir mussten uns erst abstimmen.',None,.3),
+('k','§','Zwei Jahre?',None,.15),
+('f','frau','Ich bin eine deutsche Tankstelle.',None,.5),
+('m','','Lasst gerne ein Like und ein Follow da. Und ja, Bielefeld gibt es wirklich.',None,.2),
+('k','§','Leider.',None,0)]
+baue(Z,'w009',1.5,tm=.96)

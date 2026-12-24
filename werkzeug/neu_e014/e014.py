@@ -1,0 +1,21 @@
+from dialog import baue
+Z=[('k','§','Ach guck. Da rennt wieder einer.',None,.3),
+('m','','Warten Sie! Halt!',None,.25),
+('f','frau','Jetzt warten Sie doch! Der Arme!',None,.2),
+('k','§','Ich warte ja.',None,.2),
+('k','§','Bis er die Hand an der Tür hat.',None,.4),
+('m','','Geschafft!',None,.25),
+('k','§','Tschüüüüss!','Tschüüüüüß!',.5),
+('m','','Ich stehe direkt vor Ihnen!',None,.2),
+('k','§','Abfahrt war um acht.',None,.15),
+('m','','Es ist halb neun!',None,.15),
+('k','§','Eben. Ich bin spät dran.',None,.6),
+('f','frau','Die Ampel ist rot.',None,.2),
+('k','§','Mist.',None,.4),
+('m','','Hallo! Jetzt machen Sie doch auf!',None,.2),
+('k','§','Geht nicht. Hier ist keine Haltestelle.',None,.35),
+('f','frau','Sie sind aber gemein.',None,.15),
+('k','§','Ich hab doch sonst nichts.',None,.5),
+('m','','Lasst gerne ein Like und ein Follow da. Ich nehme den nächsten.',None,.25),
+('k','§','Der nächste bin auch ich.',None,0)]
+baue(Z,'e014',1.5,tm=.95)

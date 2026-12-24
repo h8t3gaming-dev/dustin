@@ -1,0 +1,21 @@
+from dialog import baue
+Z=[('m','','Hadamar in Hessen. Hier steht ein Klo für 355.700 Euro.','Hadamar in Hessen. Hier steht ein Klo für dreihundertfünfundfünfzigtausendsiebenhundert Euro.',.2),
+('k','§','Setz dich. Aber bitte mit Respekt.',None,.35),
+('m','','Und wie oft wirst du benutzt?',None,.12),
+('k','§','Rund sechs Tage.',None,.2),
+('m','','Im Monat?',None,.15),
+('k','§','Im Jahr.',None,.45),
+('k','§','Vier Tage Kirmes, zwei Tage Weihnachtsmarkt. Danach bin ich fix und fertig.',None,.35),
+('m','','Das sind fast 60.000 Euro pro Tag!','Das sind fast sechzigtausend Euro pro Tag!',.12),
+('k','§','Dafür ist bei mir immer frei.',None,.35),
+('m','','Geplant warst du mal für 250.000.','Geplant warst du mal für zweihundertfünfzigtausend.',.12),
+('k','§','Über Weihnachten nimmt doch jeder zu.',None,.35),
+('m','','Und warum hat man dich gebaut?',None,.12),
+('k','§','Auch, weil sonst die Fördermittel verfallen wären.',None,.25),
+('m','','Also musste das Geld einfach weg?',None,.15),
+('k','§','Junge. Ich bin ein Klo. Ich bin vom Fach.',None,.9),
+('m','','Darf ich mal kurz? Es ist dringend!',None,.15),
+('k','§','Kirmes ist im September. Halt durch.',None,.4),
+('m','','Lasst gerne ein Like und ein Follow da. Ich geh in den Busch.',None,.3),
+('f','frau','Besetzt!',None,0)]
+baue(Z,'w005',1.5,tm=.96)

@@ -1,0 +1,20 @@
+from dialog import baue
+Z=[('m','','Noch 180 Pakete. Und ich hab jetzt schon keinen Bock.','Noch hundertachtzig Pakete. Und ich hab jetzt schon keinen Bock.',.25),
+('k','%','Vorsicht! Ich bin zerbrechlich!',None,.2),
+('m','','Ich auch. Fragt mich einer?',None,.95),
+('k','%','Ich war mal eine Vase.',None,.5),
+('m','','Post!',None,.25),
+('f','frau','Dritter Stock, bitte!',None,.35),
+('m','','Kommen Sie mir entgegen?',None,.2),
+('f','frau','Nein, ich kann nicht entgegenkommen.',None,.3),
+('m','','Schade. Ich auch nicht.',None,.3),
+('f','frau','Aber Sie sind doch der Postbote!',None,.2),
+('m','','Ja. Und kein Bergsteiger.',None,.35),
+('f','frau','Mein Paket ist aber wichtig!',None,.2),
+('m','','Steht vorm Aufgang. Tschüüüüüss!','Steht vorm Aufgang. Tschüüüüüß!',.5),
+('f','frau','Hallo? Hallo!',None,.4),
+('k','%','Super. Und jetzt regnet es.',None,.4),
+('m','','Empfänger wollte nicht entgegenkommen. Zustellung erfolgreich.',None,.45),
+('m','','Lasst gerne ein Like und ein Follow da. Müsst ihr aber selber abholen.',None,.3),
+('k','%','Scherben bringen Glück.',None,0)]
+baue(Z,'e011',1.5,tm=.95)
