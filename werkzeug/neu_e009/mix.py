@@ -1,0 +1,23 @@
+import sys;sys.path.insert(0,'.')
+from ton import *
+D,A,E=laden('e009');S,z=schnitte('e009')
+k=lambda f:ding(f)[:int(.5*sr)]
+for t,_ in S[1:]:add(t-.1,wusch(.2),.06)
+add(.01,bumm(55),.6);add(.9,k(1568),.1)
+add(z['jaja']+.03,bumm(60),.4);add(z['gute']+.03,rausch(.2,800,5000)*huelle(.2),.25);add(z['gute']+.2,bumm(50),.6)
+for j,f in enumerate((784,988,1318)):add(z['hier']+.02+j*.07,k(f),.1)
+add(z['fest']+.03,bumm(48),.6);add(z['luege']+.05,falsch(),.09)
+for j in range(5):add(z['luege']+.35+j*.31,klick(),.3)
+add(z['liste']+.03,rausch(.45,900,6000)*huelle(.45),.3);add(z['liste']+.42,plopp(),.5)
+add(z['holt']+.03,k(1568),.1);add(z['gedacht']+.03,bumm(45),.5);add(z['jahre']+.02,bumm(38),.8)
+add(z['tabu']+.03,falsch(),.08)
+for q in(.12,.3):add(z['stille']+q,grille(),.1)
+add(z['kommt']+.03,plopp(),.4);add(z['wer']+.03,k(988),.08);add(z['diedose']+.02,bumm(48),.8);add(z['mir']+.03,falsch(),.07);add(z['tragen']+.05,plopp(),.5)
+for j,f in enumerate((988,784)):add(z['tuer']+.02+j*.25,ding(f),.16)
+add(z['danke']+.03,k(1318),.09);add(z['rede']+.02,bumm(45),.8);add(z['deckel']+.02,bumm(42),.8)
+add(z['blick']+.05,bumm(36),.9);add(z['blick']+.45,klick(),.4)
+for q in(.55,.72):add(z['blick']+q,grille(),.1)
+add(z['folge']+.1,plopp(),.6);add(z['bringt']+.03,bumm(52),.5);add(E[22]+.12,bumm(42),.7)
+M=musik(104,[[48,55,60,64],[53,57,60,65],[50,57,62,65],[43,50,55,59]],[0,None,2,1,None,3,2,None],bass=(0,4),klang=marimba)
+for a,b in((z['stille'],z['essen']),(z['rede'],z['folge'])):M[int(a*sr):int(b*sr)]=0
+fertig(M*.75)

@@ -1,0 +1,25 @@
+import sys;sys.path.insert(0,'.')
+from ton import *
+D,A,E=laden('e010');S,z=schnitte('e010')
+k=lambda f:ding(f)[:int(.5*sr)]
+for t,_ in S[1:]:add(t-.1,wusch(.2),.06)
+add(.01,plopp(),.5);add(z['rein']+.05,wusch(.35),.25);add(z['fall']+.23,bumm(48),1.0);add(z['fall']+.26,rausch(.15,1500,6000)*huelle(.15),.2)
+add(z['jahr']+.03,bumm(42),.6);add(z['tot']+.02,bumm(36),.9);add(z['tot']+.1,ding(392),.12)
+for j,f in enumerate((784,988,1318)):add(z['gisela']+.02+j*.07,k(f),.1)
+add(z['niemand']+.03,falsch(),.09);add(z['ur']+.02,bumm(34),.9);add(z['ur']+.1,rausch(1.0,90,400)*huelle(1.0),.25)
+for q in(.7,.87):add(z['kommode']+q,grille(),.1)
+add(z['spaeter']+.02,bumm(45),.6);add(z['mist']+.03,bumm(60),.7);add(z['mist']+.12,rausch(.25,600,3000)*huelle(.25),.2)
+for j in range(4):add(z['nimm']+.05+j*.33,plopp(),.35)
+add(z['weg']+.0,wusch(.4),.35);add(z['weg']+.43,bumm(70),1.0);add(z['weg']+.45,ding(523),.14);add(z['weg']+.75,k(1568),.09)
+for j,f in enumerate((784,988)):add(z['morgen']+.02+j*.12,k(f),.1)
+add(z['stecker']+.03,klick(),.5);add(z['war']+.02,bumm(38),.8);add(z['stille']+.05,ding(294),.16)
+add(z['kaufe']+.05,plopp(),.4);add(z['pack']+.03,bumm(50),.7)
+for j,f in enumerate((1047,1318)):add(z['pack']+.08+j*.09,k(f),.1)
+for i in range(5):
+    if z['neun']+(i+1)*.1155*1<E[16]:add(z['neun']+.35+i*.1155*2,bumm(80+8*i),.4)
+add(z['kinder']+.02,plopp(),.5)
+for j in range(5):add(z['rutscht']+.05+j*.2,rausch(.08,1500,5000)*huelle(.08),.18)
+add(z['folge']+.1,plopp(),.6);add(z['braucht']+.03,k(1318),.08);add(z['ende']+.05,bumm(42),.6);add(E[19]+.12,bumm(36),.8)
+M=musik(96,[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]],[0,None,1,2,None,3,None,2],bass=(0,3),klang=marimba)
+for a,b in((z['tot'],z['wozu']),(z['war'],z['kaufe'])):M[int(a*sr):int(b*sr)]=0
+fertig(M*.75)

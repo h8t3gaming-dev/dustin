@@ -1,5 +1,5 @@
 // Gelungene Figuren zum Wiederverwenden, alle im Comic-Look aus comic.js
-import {T,cl,io,mix} from './figur.js';import {TM,co,gesichtsteile} from './comic.js';
+import {T,cl,io,mix,kasten} from './figur.js';import {TM,co,gesichtsteile} from './comic.js';
 const ell=(p,c,x,y,z,a,b,d,th=.02)=>{const m=co(new T.SphereGeometry(1,32,24),c,p,x,y,z,0);m.scale.set(a,b,d);if(th){const k=new T.Mesh(new T.SphereGeometry(1,32,24),new T.MeshBasicMaterial({color:0x0d1017,side:T.BackSide}));k.scale.set(1+th*1.3/a,1+th*1.3/b,1+th*1.3/d);m.add(k)}return m};
 // Sitzendes Haustier von vorn (katze:true oder Hund). hand(i,x,y,z) = Vorderpfote, gesicht(...) wie nulli, schwanz(t), n.K = Kopfgruppe
 export function haustier({katze=true,fell=0x8d95ad,dunkel=0x5a6078,hell=0xf6f3ea,innen=0xf0a3ab,band=null}={}){
@@ -146,3 +146,26 @@ export function oma({pulli=0x8b5fd0,hose=0x5a3f86}={}){const n=nu2({haut:0xf6c6a
 export function napf({farbe=0x3f86d8}={}){const G=new T.Group();const P=[[1.12,0],[1.1,.12],[.96,.78],[.9,.8],[.78,.42],[.001,.4]].map(p=>new T.Vector2(...p));co(new T.LatheGeometry(P,48),TM(farbe,{side:2}),G,0,0,0,.026);const bo=co(new T.CircleGeometry(.8,40),0xdfe6f2,G,0,.46,0,0);bo.rotation.x=-Math.PI/2;
  const kr=[],zf=i=>{const q=Math.sin(i*127.1+3.7)*43758.5;return q-Math.floor(q)};for(let i=0;i<260;i++){const r=.27+.54*Math.sqrt(zf(i)),w=6.283*zf(i+500),m=co(new T.CylinderGeometry(.075,.075,.06,10),[0xb0683a,0xc98248,0x96522a][i%3],G,r*Math.cos(w),.53+.2*r+.03*(i%4),r*Math.sin(w),.008);m.rotation.set(i,i*2,i*.7);kr.push(m)}const mi=[];for(let i=0;i<22;i++){const r=.27*Math.sqrt(i/22),w=i*2.4,m=co(new T.CylinderGeometry(.075,.075,.06,10),[0xb0683a,0xc98248,0x96522a][i%3],G,r*Math.cos(w),.58,r*Math.sin(w),.008);m.rotation.set(i,i*2,i*.7);mi.push(m)}
  const F=new T.Group();F.position.set(0,.03,0);F.scale.setScalar(.64);F.rotation.x=-.18;G.add(F);const gesicht=gesichtsteile(F,(x,y,o=0)=>Math.sqrt(1.16*1.16-(x*.64)**2)/.64-.02+o,farbe);gesicht({});return{G,gesicht,voll:k=>mi.forEach(m=>m.visible=k>.5)}}
+// Frischhaltedose mit Gesicht, Armen und Beinen. deckel(true|false), fleck:true = verfärbt von Soße
+export function dose({farbe=0xcfe8f7,rand=0x9fc4dd,deckel=0x2f6fd8,fleck=false,arm=0x2a4a7a}={}){
+ const f=frucht({prof:[[.7,-.25],[.7,1.0]],haut:farbe,arm,schuh:0xffffff,tief:.4,bein:.42,glatt:0,schulter:.12}),K=f.K;K.clear();
+ co(kasten(1.5,1.32,.86,.16),farbe,K,0,.4,0,.026);co(kasten(1.66,.14,1.0,.06),rand,K,0,1.04,0,.022);const iv=co(kasten(1.42,.02,.78,.01),fleck?0xa8501c:0x6d93ad,K,0,1.115,0,0);
+ if(fleck){[[-.5,-.05,.1],[.52,.05,.13],[.3,-.13,.07],[-.33,-.14,.06],[.62,.72,.07],[-.6,.8,.09]].forEach(([x,y,q])=>{const m=new T.Mesh(new T.CircleGeometry(q,20),new T.MeshBasicMaterial({color:0xc4551c}));m.position.set(x,y,.434);m.scale.y=.7;K.add(m)})}
+ const d=new T.Group();K.add(d);co(kasten(1.76,.2,1.1,.08),deckel,d,0,1.17,0,.026);co(kasten(1.4,.06,.78,.03),deckel,d,0,1.29,0,.018);[-1,1].forEach(s=>co(kasten(.1,.34,.5,.04),deckel,d,s*.89,1.03,0,.018));
+ f.deckel=k=>{d.visible=k;iv.visible=!k};f.deckel(false);f.gesicht=gesichtsteile(K,(x,y,o=0)=>.43+o,farbe);f.gesicht({});return f}
+// Mama: braune Haare, Schürze, Ohrringe
+export function mama({pulli=0xe2483d,hose=0x34476b}={}){const n=nu2({haut:0xf6c6a0,pulli,hose,schuh:0x8a3a4a}),K=n.K,H=0x7a4526;[[0,1.12,.42],[0,1.5,.27],[-.36,.98,.3],[.36,.98,.3],[-.55,.68,.25],[.55,.68,.25],[-.57,.36,.22],[.57,.36,.22]].forEach(([x,y,r])=>co(new T.SphereGeometry(r,20,16),H,K,x,y,-.16,.02));
+ [-1,1].forEach(q=>{co(new T.SphereGeometry(.07,14,10),0xffd23f,K,q*.52,.16,.12,.012);const c=new T.Mesh(new T.CircleGeometry(.075,20),new T.MeshBasicMaterial({color:0xf09a8a}));c.position.set(q*.34,.34,.42);c.rotation.y=q*.6;K.add(c)});
+ co(new T.LatheGeometry([[.445,0],[.495,.1],[.475,.5],[.41,.72]].map(p=>new T.Vector2(...p)),30,-.95,1.9),TM(0xffffff,{side:2}),n.G,0,.6,.02,.012);return n}
+// Kabel: Stecker als Kopf, aufgerolltes Kabel als Bauch. typ usb|druck|gisela|alt|neu, staub:true = Spinnweben
+export function kabel({farbe=0x35b5ad,schnur=0x1f7f86,typ='usb',staub=false}={}){
+ const f=frucht({prof:[[.5,-.3],[.56,1.1]],haut:farbe,arm:schnur,schuh:0xffffff,tief:.6,bein:.95,glatt:0,schulter:.0}),K=f.K,G=f.G,me=0xc9d3e6;K.clear();
+ if(typ=='gisela'||typ=='alt'){const g=new T.CylinderGeometry(typ=='alt'?.6:.66,.56,1.34,36);g.scale(1,1,.72);co(g,farbe,K,0,.45,0,.026)}else co(kasten(1.2,1.34,.8,typ=='druck'?.08:.2),farbe,K,0,.45,0,.026);
+ if(typ=='usb'||typ=='neu'){co(kasten(.62,.46,.28,.03),me,K,0,1.33,0,.02);[-.14,.14].forEach(x=>co(kasten(.12,.12,.02,.01),0x23283a,K,x,1.36,.15,0))}
+ if(typ=='druck'){co(kasten(.62,.4,.52,.05),me,K,0,1.3,0,.02);co(kasten(.34,.1,.02,.01),0x23283a,K,0,1.34,.265,0)}
+ if(typ=='gisela'){co(new T.CylinderGeometry(.4,.4,.12,30),0xffd23f,K,0,1.17,0,.018);[[-.26,.34,.3],[-.08,.5,-.12],[.1,.26,.1],[.28,.44,-.35]].forEach(([x,h,r],i)=>{const m=co(i%2?new T.CylinderGeometry(.045,.045,h,12):kasten(.1,h,.06,.02),me,K,x,1.2+h/2,.04,.014);m.rotation.z=r})}
+ if(typ=='alt')[-.2,.2].forEach(x=>co(new T.CylinderGeometry(.055,.055,.42,12),0xb08a4a,K,x,1.32,0,.016));
+ for(let i=0;i<4;i++){const m=co(new T.TorusGeometry(.46-.02*(i%2),.13,12,36),schnur,G,.03*(i%2?1:-1),.2+i*.24,0,.02);m.rotation.x=1.571}
+ {const c=new T.CatmullRomCurve3([[.42,.3,-.1],[.85,.12,.05],[1.0,.45,-.05],[.78,.62,-.1],[.72,.3,.05],[1.15,.1,.1]].map(p=>new T.Vector3(...p)));co(new T.TubeGeometry(c,40,.07,10),schnur,G,0,0,-.15,.016)}
+ if(staub){[[-.45,1.02],[.5,.95],[.42,-.05],[-.5,.0]].forEach(([x,y])=>{const m=new T.Mesh(new T.CircleGeometry(.09,14),new T.MeshBasicMaterial({color:0xe8e4da}));m.position.set(x,y,.405);m.scale.set(1.3,.6,1);K.add(m)})}
+ const rund=typ=='gisela'||typ=='alt';f.gesicht=gesichtsteile(K,(x,y,o=0)=>(rund?.72*Math.sqrt(Math.max(.01,(typ=='alt'?.585:.63)**2-x*x)):.4)+o+.006,farbe);f.gesicht({});return f}

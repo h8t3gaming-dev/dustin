@@ -1,3 +1,10 @@
+# NEU AUS DEM LAUF VOM 24.12.2026, 13:17 UHR
+- E009 mamas-dose (25.12. 16:00) und E010 kabelschublade (25.12. 22:30) sind fertig und hochgeladen, status "bei_dustin" in youtube_nacht.json (mit tiktok_titel und tiktok_text). Erst nach Dustins Ja in Buffer und Zernio einplanen. Bis dahin beide Plätze freihalten, keine zweiten Clips dafür bauen.
+- `figuren.js` neu: `dose({farbe,rand,deckel,fleck})` mit `deckel(true|false)`, `mama()`, `kabel({farbe,schnur,typ:'usb|druck|gisela|alt|neu',staub})`. Beispiele: `neu_e009` (zwei Küchen am Telefon, Schrank innen, Haustür), `neu_e010` (Kommode, Schublade innen, Mülleimer).
+- Aussprache: „schon drin“ klingt wie „schon drehen“, „Das war Gisela“ allein ist undeutlich, besser „unsere Gisela“. „wirft“ besser „schmeißt“.
+- Damit unten nichts von den Untertiteln verdeckt wird, den Blickpunkt der Kamera etwa .5 tiefer setzen, dann rutscht die Szene nach oben. Böden 14 bis 16 tief machen, sonst dunkler Streifen unten.
+- Trendseite ignix.social wieder nicht abrufbar (Freigabe fehlte).
+
 # NUR FÜR DEN LAUF AM 24.12. UM 13:17: ERST ZEIGEN, NICHT EINPLANEN (Dustin, 24.12. 13:04: „schick mir erst die clips vorher“)
 Die zwei Clips für 25.12. 16:00 und 22:30 bauen und mit hochladen.sh hochladen, aber NICHT in Buffer einplanen und nichts in tiktok_warteliste.json als „offen“ eintragen. In youtube_nacht.json mit vollständigen Angaben (zeit, kurzname, video, titel, beschreibung, tags, kategorie, dazu tiktok_titel und tiktok_text) und status "bei_dustin" eintragen, dann pushen. Dustin sieht sie im Chat, eingeplant wird erst nach seinem Ja.
 

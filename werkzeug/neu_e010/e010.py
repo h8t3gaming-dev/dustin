@@ -1,0 +1,22 @@
+from dialog import baue
+Z=[('m','','Das Kabel brauche ich bestimmt noch.',None,.45),
+('k','%','Willkommen. Das hat er bei mir auch gesagt. 2009.','Willkommen. Das hat er bei mir auch gesagt. Zweitausendneun.',.25),
+('k','§','Und? Hat er dich gebraucht?',None,.25),
+('k','%','Ich gehöre zu einem Drucker. Der Drucker ist tot.',None,.35),
+('k','§','Und wozu gehörst du?',None,.2),
+('f','frau','Ich bin Gisela. Das weiß nicht mal der Hersteller.',None,.3),
+('k','§','Und der da ganz unten?',None,.25),
+('k','%','Der lag schon hier, als er die Kommode gekauft hat.',None,.4),
+('k','§','Warum schmeißt er uns nicht einfach weg?',None,.2),
+('k','%','Weil er einen von uns genau einen Tag später braucht.',None,.4),
+('m','','So! Heute wird endlich ausgemistet.',None,.2),
+('f','frau','Nimm mich! Ich will hier raus!',None,.2),
+('m','','Dich hat noch nie jemand gebraucht. Weg damit!',None,.75),
+('m','','Wo ist denn das Kabel mit dem komischen Stecker?',None,.35),
+('k','%','Das war unsere Gisela.',None,.6),
+('m','','Dann kaufe ich eben ein neues. Das gibt es nur im Zehnerpack.','Dann kaufe ich eben ein neues. Das gibt es nur im Zehner Pack.',.35),
+('m','','Die anderen neun hebe ich auf.',None,.5),
+('k','%','Willkommen, Kinder. Rutscht mal zusammen.',None,.5),
+('m','','Lasst gerne ein Like da und ein Follow. Das braucht ihr bestimmt noch.','Lasst gerne ein Leik da, und ein Follo. Das braucht ihr bestimmt noch.',.3),
+('k','%','Genau so fing das bei mir auch an.',None,0)]
+baue(Z,'e010',1.4,tm=.97)
