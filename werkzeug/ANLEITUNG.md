@@ -1,3 +1,8 @@
+# 12:00 UHR: NEUE REGEL (Dustin, 24.12.2026 20:14, gilt dauerhaft und geht allem anderen in dieser Datei vor)
+- TikTok: NIE mehr lange Videos. Um 12:00 läuft dort ein normaler kurzer Clip.
+- YouTube: Um 12:00 läuft das lange Video (Buffer) UND zusätzlich derselbe kurze Clip wie auf TikTok (Zernio).
+- Aussprache: Kevin = „Kewwin“, Whiskey = „Wiski“ (steht in aussprache.py).
+
 # DAS IST DER HUMOR (Dustin, 24.12. 17:12: „genau das ist die art von clips die ich will & das ist der perfekte humor“)
 Vorbild neu_e020 („Nur kurz spazieren“) und neu_e011 (Postbote). So sind sie gebaut:
 - Eine echte Alltagssituation aus Nullis Sicht: Er will nur was ganz Normales, und es wird immer absurder.
@@ -46,7 +51,7 @@ Wählt Dustin bei einer Auswahl einen Clip nicht aus, gilt er als abgelehnt. Lü
 Dustin will nicht jeden Tag nachsehen müssen. Jeder Lauf füllt die nächsten freien Plätze der Reihe nach, ohne Lücke, auf TikTok und (als Eintrag „offen“ mit derselben zeit) für YouTube. Die Aufgabe „YouTube-Clips über Zernio einplanen“ plant die offenen Einträge um 6:31 und 14:31 bei Zernio ein.
 
 # DAUERREGEL 12 UHR (Dustin, 23.12. 23:47)
-Um 12:00 mittags läuft auf TikTok und YouTube IMMER dasselbe lange Video. Sobald ein langes Video für YouTube eingeplant wird, wird es im selben Schritt auch für TikTok (Hochformat) auf denselben Tag um 12:00 in Buffer eingeplant. Kein Kurzclip um 12:00, solange lange Videos da sind.
+(ÜBERHOLT, siehe ganz oben: 12:00-Regel vom 24.12. 20:14)
 Schon auf BEIDEN eingeplant, nicht nochmal einplanen: 25.12. Krypto, 26.12. Display, 27.12. Hz und FPS, 28.12. Mining. Einzige Ausnahme ist der 24.12. (TikTok Aktien, YouTube Traden, so mit ihm abgesprochen).
 Achtung: Buffer zeigt 0:00 nachts als „12:00 AM“ und 12:00 mittags als „12:00 PM“.
 
