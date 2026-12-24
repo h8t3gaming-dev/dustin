@@ -15,6 +15,6 @@ Z=[('m','','Noch 180 Pakete. Und ich hab jetzt schon keinen Bock.','Noch hundert
 ('f','frau','Hallo? Hallo!',None,.4),
 ('k','%','Super. Und jetzt regnet es.',None,.4),
 ('m','','Empfänger wollte nicht entgegenkommen. Zustellung erfolgreich.',None,.45),
-('m','','Lasst gerne ein Like und ein Follow da. Müsst ihr aber selber abholen.',None,.3),
+('m','','Lasst gerne ein Like und ein Follow da. Sonst könnt ihr euer nächstes Paket wieder abholen.',None,.3),
 ('k','%','Scherben bringen Glück.',None,0)]
 baue(Z,'e011',1.5,tm=.95)
