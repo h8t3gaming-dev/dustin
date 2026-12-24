@@ -1,3 +1,6 @@
+# BUFFER VOLL (höchstens 10 geplante TikTok-Posts, gemessen 24.12. 1:15: genau 10)
+Vor dem Einplanen list_posts zählen (status scheduled). Sind es schon 10, den fertigen Clip trotzdem bauen und hochladen und in `tiktok_warteliste.json` eintragen (Liste mit zeit, kurzname, video, titel, text, status "offen"), außerdem wie immer in youtube_nacht.json. Nichts Geplantes löschen, um Platz zu schaffen. Die Aufgabe „YouTube-Clips über Zernio einplanen“ holt die Warteliste um 8:31, 14:31 und 20:31 nach, sobald ein Platz frei ist.
+
 # LUSTIGE ALLTAGSSITUATIONEN (Dustin, 24.12. 0:31: „diese lustigen alltag situations clips kommen auch sehr gut an“, „humor noch frecher gerne“)
 Freie Plätze zuerst mit solchen Clips füllen: eine Situation, die jeder kennt und über die sich jeder ärgert, Gegenstände reden frech zurück, am Ende sitzt die Pointe. Vorbild neu_e007 (Paket, „Leider waren Sie nicht zuhause“) und neu_e006 (Batterien). 30 bis 45 Sekunden, keine lange Nacherzählung.
 
