@@ -432,7 +432,8 @@
    "animation"
   ],
   "kategorie": "23",
-  "status": "offen"
+  "status": "geplant",
+  "hinweis": "Zernio wird gerade eingeplant (24.12. 6:3x). NICHT nochmal hochladen."
  },
  {
   "zeit": "2026-12-25T20:00",
@@ -451,6 +452,7 @@
    "katzenhumor"
   ],
   "kategorie": "15",
-  "status": "offen"
+  "status": "geplant",
+  "hinweis": "Zernio wird gerade eingeplant (24.12. 6:3x). NICHT nochmal hochladen."
  }
 ]
