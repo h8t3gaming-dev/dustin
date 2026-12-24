@@ -1,3 +1,6 @@
+# HASHTAGS NICHT VERGESSEN
+In JEDE Beschreibung, TikTok und YouTube: #daily #instadaily #f4f (fehlte am 24.12. früh bei zwei Clips). Vor dem Eintragen prüfen.
+
 # NEU AUS DEM LAUF VOM 24.12.2026, 5:17 UHR
 - `figuren.js` neu: `pullover({grund,a,b,lid,bund,flecken,loecher})` (Strickpullover mit Gesicht), `angezogen(n,{…})` (derselbe Pullover samt Gesicht auf dem Bauch von nulli/oma), `oma()`, `napf({farbe})` mit `voll(0|1)`. Beispiele: `neu_e008` (Wohnzimmer, Schrank innen, Garage), `neu_z006` (Bett, Küche, gedeckter Tisch, Haustür die aufgeht).
 - Aussprache: „Napf“ allein wird als „ab“ gehört, besser „Schüssel“. „warm“ nach einer Pause klingt wie „wann“, besser „schön warm“. „Lasst gerne ein Leik da, und ein Follo.“ bleibt die sichere Fassung.
