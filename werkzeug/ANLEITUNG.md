@@ -1,3 +1,7 @@
+# NEUE UHRZEITEN, DAUERHAFT (Dustin, 24.12. 12:55) – ersetzt überall die alten Zeiten
+Statt 0:00 nachts jetzt 22:30 Uhr, auf TikTok und YouTube. Die fünf Plätze am Tag sind: 8:00, 12:00 (langes Video), 16:00, 20:00, 22:30. Um 0:00 kommt nichts mehr. Steht irgendwo noch „0 Uhr“, ist 22:30 am Abend davor gemeint.
+24.12. 22:30 Handy im Reis ist belegt. Der 25.12. ist um 8, 12, 16 und 20 Uhr belegt. Nächste freie Plätze: 25.12. 22:30, 26.12. 8:00, 16:00, 20:00, 22:30 und so weiter.
+
 # HASHTAGS NICHT VERGESSEN
 In JEDE Beschreibung, TikTok und YouTube: #daily #instadaily #f4f (fehlte am 24.12. früh bei zwei Clips). Vor dem Eintragen prüfen.
 
