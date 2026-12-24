@@ -11,6 +11,6 @@ export const leinwand=(w,h)=>{const c=document.createElement('canvas');c.width=w
 export const boden=(p,c,w=40,d=24,z=4,y=0)=>{const f=co(new T.PlaneGeometry(w,d),c,p,0,y,z,0);f.rotation.x=-Math.PI/2;return f};
 export const cp=(x,y,z,a,b,c,f=40)=>{cam.fov=f;cam.position.set(x,y,z);cam.lookAt(a,b,c);cam.updateProjectionMatrix()};
 // szene(N,u,t,lip) stellt alles, schild2(N,u,K) zeichnet Einblendungen mit K(x,y,text,seit,drehung,css)
-export const start=(S,szene,schilder)=>{window.R=t=>{let i=0;S.forEach((q,k)=>{if(t>=q[0])i=k});const[a,N]=S[i],u=t-a;szene(N,u,t,lippen(L,t));r.render(s,cam);let h='';const K=(x,y,txt,q,rot=0,ex='')=>h+=`<div class=k style="left:${x}px;top:${y}px;transform:rotate(${rot}deg) scale(${pop(q/.2)});${ex}">${txt}</div>`;schilder(N,u,K);document.getElementById('o').innerHTML=h;untertitel(D,t,{m:'#ffffff',f:'#ffd23f',k:'#7fd8ff'})};window.SS=S;window.ok=1};
+export const start=(S,szene,schilder)=>{window.R=t=>{let i=0;S.forEach((q,k)=>{if(t>=q[0])i=k});const[a,N]=S[i],u=t-a;szene(N,u,t,lippen(L,t));r.render(s,cam);let h='';const K=(x,y,txt,q,rot=0,ex='')=>h+=`<div class=k style="left:${x}px;top:${y}px;transform:rotate(${rot}deg) scale(${pop(q/.2)});${ex}">${txt}</div>`;schilder(N,u,K);document.getElementById('o').innerHTML=h;untertitel(D,t,{m:'#ffffff',f:'#ffd23f',k:'#7fd8ff',j:'#ffb36b'})};window.SS=S;window.ok=1};
 export const ROT='background:#e2483d;color:#fff;',GRUEN='background:#7be08f;',GELB='background:#ffd23f;',PINK="background:#ff3d5e;color:#fff;font-size:86px;";
 export {T,cl,io,mix,cv,TM,co};

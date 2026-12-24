@@ -1,3 +1,12 @@
+# DAS IST DER HUMOR (Dustin, 24.12. 17:12: „genau das ist die art von clips die ich will & das ist der perfekte humor“)
+Vorbild neu_e020 („Nur kurz spazieren“) und neu_e011 (Postbote). So sind sie gebaut:
+- Eine echte Alltagssituation aus Nullis Sicht: Er will nur was ganz Normales, und es wird immer absurder.
+- Sätze sehr kurz (3 bis 8 Wörter), trockene Antworten („Am liebsten gar nicht.“), alle 2 bis 3 Sekunden ein neuer Schnitt.
+- Es PASSIERT ständig was: etwas fliegt, rollt aus, springt ins Bild, jemand rennt weg. Kein reines Gerede.
+- Gern etwas drüber, Satire, schwarzer Humor. Gelacht wird über die Situation.
+- Schluss: Like + Follow mit einer Drohung aus der Geschichte („Sonst bellt der euch auch noch an.“, „Sonst könnt ihr euer nächstes Paket wieder abholen.“).
+Abgelehnt am selben Tag: Straßenkleber (zu brav, zu viel Gerede).
+
 # NEU AUS DEM LAUF VOM 24.12.2026, 13:17 UHR
 - E009 mamas-dose (25.12. 16:00) und E010 kabelschublade (25.12. 22:30) sind fertig und hochgeladen, status "bei_dustin" in youtube_nacht.json (mit tiktok_titel und tiktok_text). Erst nach Dustins Ja in Buffer und Zernio einplanen. Bis dahin beide Plätze freihalten, keine zweiten Clips dafür bauen.
 - `figuren.js` neu: `dose({farbe,rand,deckel,fleck})` mit `deckel(true|false)`, `mama()`, `kabel({farbe,schnur,typ:'usb|druck|gisela|alt|neu',staub})`. Beispiele: `neu_e009` (zwei Küchen am Telefon, Schrank innen, Haustür), `neu_e010` (Kommode, Schublade innen, Mülleimer).

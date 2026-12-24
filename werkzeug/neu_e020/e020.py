@@ -1,0 +1,20 @@
+from dialog import baue
+Z=[('m','','Ich wollte nur spazieren gehen. Ganz normal. Allein.',None,.75),
+('m','','Was ist denn hier los?',None,.35),
+('f','frau','Hi! Wie willst du angesprochen werden?',None,.15),
+('m','','Am liebsten gar nicht.',None,.3),
+('f','frau','Es gibt 84 Geschlechter!','Es gibt vierundachtzig Geschlechter!',.65),
+('m','','Und welches davon weiß, wo der Park ist?',None,.25),
+('f','frau','Boah! Du hast grad meine Gefühle unterbrochen!',None,.45),
+('j','§','WUFF!','Wuff!',.35),
+('m','','Alter!',None,.2),
+('j','§','WUFF! WUFF!','Wuff! Wuff!',.3),
+('m','','Hat der mich grad angebellt?',None,.15),
+('f','frau','Der will nur spielen.',None,.3),
+('m','','Der ist fünfzig!',None,.2),
+('j','§','Wuff.','Wuff!',.5),
+('m','','Na gut. Hol das Stöckchen!',None,1.0),
+('m','','Er ist wirklich hinterher.',None,.5),
+('m','','Lasst gerne ein Like und ein Follow da. Sonst bellt der euch auch noch an.',None,.35),
+('j','§','Wuff.','Wuff!',0)]
+baue(Z,'e020',1.4,tm=.95)
