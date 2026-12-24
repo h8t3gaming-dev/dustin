@@ -1,0 +1,20 @@
+from dialog import baue
+Z=[('k','%','Steh auf! Ich bin am Verhungern!',None,.25),
+('m','','Es ist vier Uhr nachts!',None,.2),
+('k','%','Dann bin ich schon seit drei Stunden tot.',None,.35),
+('f','frau','Entschuldigung? Ich bin noch halb voll.',None,.2),
+('k','%','Halt die Klappe, Schüssel. Ich sehe den Boden.',None,.35),
+('m','','Da liegt doch überall noch Futter!',None,.15),
+('k','%','Das ist der Rand. Den Rand isst man nicht.',None,.5),
+('m','','Bitte schön. Ich habe alles neu gemacht.',None,.25),
+('f','frau','Der hat mich nur geschüttelt.',None,.25),
+('k','%','Na endlich! Etwas Neues.',None,1.0),
+('k','%','So. Ich bin satt.',None,.2),
+('m','','Das war ein einziger Krümel!',None,.15),
+('k','%','Ich muss Platz lassen. Um fünf esse ich bei den Nachbarn.',None,.4),
+('m','','Du hast noch eine andere Familie?',None,.25),
+('k','%','Ich habe drei. Du bist die mit dem schlechten Service.',None,.6),
+('m','','Lasst gerne ein Like da und ein Follow. Sonst weckt sie euch auch.','Lasst gerne ein Leik da, und ein Follo. Sonst weckt sie euch auch.',.4),
+('k','%','So. Mach die Tür auf.',None,1.4),
+('k','%','Ach nee. Das war nur ein Test.',None,0)]
+baue(Z,'z006',1.3,tm=.97)

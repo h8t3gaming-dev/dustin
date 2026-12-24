@@ -1,0 +1,20 @@
+from dialog import baue
+Z=[('k','§','Er hasst mich. Guck, wie er lächelt.',None,.2),
+('f','frau','Und? Gefällt er dir?',None,.35),
+('m','','Ja, Oma. Der ist schön … warm.','Ja, Oma. Der ist schön warm.',.25),
+('k','§','Schön warm. Das sagt man über Suppe.',None,.2),
+('f','frau','Zieh ihn doch mal an!',None,.4),
+('m','','Der kratzt ja!',None,.12),
+('k','§','Das ist Notwehr.',None,.35),
+('m','','Den hebe ich mir auf. Für besondere Anlässe.',None,.5),
+('k','%','Willkommen. Ich bin der besondere Anlass von 2019.','Willkommen. Ich bin der besondere Anlass von zweitausendneunzehn.',.25),
+('k','§','Und wann dürfen wir hier raus?',None,.15),
+('k','%','Wenn Oma klingelt. Für zwanzig Minuten.',None,.25),
+('k','§','Und was kommt danach?',None,.3),
+('k','%','Danach streicht er die Garage. Und zwar in dir! Da hinten sitzt der von 2021.','Danach streicht er die Garage. Und zwar in dir! Da hinten sitzt der von zweitausendeinundzwanzig.',.9),
+('m','','Frohe Weihnachten, Oma! Ganz persönlich ausgesucht.',None,.35),
+('f','frau','Oh. Ein Pullover. Wer kauft denn so was?',None,.4),
+('k','§','Na, du, Oma.',None,.7),
+('m','','Lasst gerne ein Like da und ein Follow. Umtausch ist ausgeschlossen.','Lasst gerne ein Leik da, und ein Follo. Umtausch ist ausgeschlossen.',.3),
+('f','frau','Ja. Der ist schön … warm.','Ja, der ist schön warm.',0)]
+baue(Z,'e008',1.4,tm=.97)

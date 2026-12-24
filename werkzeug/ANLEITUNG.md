@@ -1,3 +1,8 @@
+# NEU AUS DEM LAUF VOM 24.12.2026, 5:17 UHR
+- `figuren.js` neu: `pullover({grund,a,b,lid,bund,flecken,loecher})` (Strickpullover mit Gesicht), `angezogen(n,{…})` (derselbe Pullover samt Gesicht auf dem Bauch von nulli/oma), `oma()`, `napf({farbe})` mit `voll(0|1)`. Beispiele: `neu_e008` (Wohnzimmer, Schrank innen, Garage), `neu_z006` (Bett, Küche, gedeckter Tisch, Haustür die aufgeht).
+- Aussprache: „Napf“ allein wird als „ab“ gehört, besser „Schüssel“. „warm“ nach einer Pause klingt wie „wann“, besser „schön warm“. „Lasst gerne ein Leik da, und ein Follo.“ bleibt die sichere Fassung.
+- Figur hinter Schachtel oder Tisch: hintere Figur etwa 1.5 höher stellen, sonst ist der Mund verdeckt.
+
 # BUFFER VOLL (höchstens 10 geplante TikTok-Posts, gemessen 24.12. 1:15: genau 10)
 Vor dem Einplanen list_posts zählen (status scheduled). Sind es schon 10, den fertigen Clip trotzdem bauen und hochladen und in `tiktok_warteliste.json` eintragen (Liste mit zeit, kurzname, video, titel, text, status "offen"), außerdem wie immer in youtube_nacht.json. Nichts Geplantes löschen, um Platz zu schaffen. Der nächste Bau-Lauf plant die Warteliste zuerst ein, sonst wird sie im Chat nachgeholt.
 

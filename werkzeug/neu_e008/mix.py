@@ -1,0 +1,20 @@
+import sys;sys.path.insert(0,'.')
+from ton import *
+D,A,E=laden('e008');S,z=schnitte('e008')
+k=lambda f:ding(f)[:int(.5*sr)]
+for t,_ in S[1:]:add(t-.1,wusch(.2),.06)
+add(.02,bumm(60),.4);add(z['laechel']+.05,k(1568),.1);add(z['oma']+.05,k(1318),.09);add(z['suppe']+.03,falsch(),.1);add(z['zieh']+.1,plopp(),.4)
+for j in range(7):add(z['kratzt']+.05+j*.13,rausch(.09,1800,6000)*huelle(.09),.22)
+add(z['notwehr']+.03,bumm(50),.7);add(z['anlass']+.05,falsch(),.09)
+add(z['fall']+.02,wusch(.3),.25);add(z['fall']+.27,bumm(48),.9)
+add(z['jahr']+.05,bumm(44),.5)
+for j,f in enumerate((784,988)):add(z['zwanzig']+.02+j*.12,k(f),.12)
+add(z['danach']+.05,bumm(55),.3)
+for j in range(4):add(z['garage']+.05+j*.42,rausch(.35,500,2500)*huelle(.35),.16)
+add(z['indir']+.03,bumm(42),.8);add(z['frag']+.03,falsch(),.1)
+for q in(.25,.42):add(z['stille']+q,grille(),.1)
+for j,f in enumerate((784,988,1175)):add(z['jahr2']+.02+j*.08,k(f),.1)
+add(z['oh']+.05,plopp(),.5);add(z['wer']+.03,bumm(60),.3);add(z['du']+.02,bumm(48),.6);add(z['blick']+.02,bumm(38),.9);add(z['folge']+.1,plopp(),.6);add(z['umtausch']+.05,falsch(),.08);add(z['omaan']+.03,k(1568),.1);add(z['ende']+.15,bumm(42),.7)
+M=musik(100,[[48,55,60,64],[45,52,57,60],[41,48,53,57],[43,50,55,59]],[0,2,1,None,3,None,2,None],bass=(0,4),klang=marimba)
+for a,b in((z['fall'],z['will']),(z['stille'],z['jahr2']),(z['blick'],z['folge'])):M[int(a*sr):int(b*sr)]=0
+fertig(M*.75)
