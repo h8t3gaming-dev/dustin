@@ -17,7 +17,7 @@ for d in('youtube_nacht.json','tiktok_warteliste.json','tiktok_lang.json'):
         q=json.load(open(p))
         for x in(q if isinstance(q,list) else [q]):
             if not(isinstance(x,dict) and x.get('status')=='fertig'):b|=set(re.findall(r'[\w.-]+\.mp4',json.dumps(x,ensure_ascii=False)))
-f=sorted(glob.glob('*.mp4'));w=[x for x in f if x not in b]
+f=sorted(glob.glob('*.mp4'));w=[x for x in f if x not in b and x[:10]!=n[:10]]
 for x in w[:max(0,len(f)-24)]:os.remove(x);print('entfernt',x)
 PY
 git add -A; git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Aktuelle Clips"; git push -q -f origin clips

@@ -2,7 +2,7 @@ import {T,cl,io,mix,cv,co,D,A,E,at,s,kb,zy,flach,schild,boden,start,ROT,GRUEN,GE
 s.background=new T.Color(0x9fdcf5);
 /* Straße mit Wagen */
 const V=grp();boden(V,0xaab2c2,50,30,3);[[-5.6,5.4,0xf2b84a],[-2.9,6.2,0xe8876a],[2.9,5.6,0x7fb8a8],[5.6,6.4,0x5b8fd8]].forEach(([x,h,c])=>haus(V,x,-8,2.5,h,c));const WG=wagen(V);WG.position.set(.7,0,-.6);wolke(V,-2.4,9,-11);
-const p=arbeiter({pulli:0x7a4fb0,hose:0x3b2f5a,haut:0xf2b48c});kappe(p,0x7a4fb0,0x3b2f5a);
+const GE=0xffcc1a,p=arbeiter({pulli:GE,hose:GE,haut:0xf2b48c});zy(.51,.55,.42,GE,p.K,0,1.26,0,.022);{const m=co(new T.CylinderGeometry(.44,.44,.05,26),0xe0a800,p.K,0,1.07,.34,.014);m.scale.z=.8;const c=cv(512,256,g=>{g.fillStyle='#ffcc1a';g.fillRect(0,0,512,256);g.fillStyle='#d8141c';g.font='900 215px Inter';g.textAlign='center';g.fillText('D4L',256,206)}),q=new T.Mesh(new T.CylinderGeometry(.525,.555,.34,24,1,true,-.68,1.36),new T.MeshBasicMaterial({map:c}));q.position.set(0,1.27,.004);p.K.add(q)}
 const P=paket(s),P2=[...Array(5)].map((_,i)=>{const g=grp(0,0,0,s);kb(.9,.65,.7,[0xc98f55,0xb87f48][i%2],g,0,0,0,.03,.022);return g});
 const SC=[...Array(9)].map((_,i)=>{const m=co(new T.ConeGeometry(.13+.03*(i%3),.34,3),[0x5bb8ff,0xffffff][i%2],s,0,0,0,.014);return m});
 /* Hausaufgang */
