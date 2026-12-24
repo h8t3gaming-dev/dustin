@@ -27,7 +27,7 @@ Vor dem Einplanen list_posts zählen (status scheduled). Sind es schon 10, den f
 Freie Plätze zuerst mit solchen Clips füllen: eine Situation, die jeder kennt und über die sich jeder ärgert, Gegenstände reden frech zurück, am Ende sitzt die Pointe. Vorbild neu_e007 (Paket, „Leider waren Sie nicht zuhause“) und neu_e006 (Batterien). 30 bis 45 Sekunden, keine lange Nacherzählung.
 
 # NIE POSTEN (von Dustin gelöscht oder abgelehnt, Stand 24.12. 0:14)
-Kekse/Keksdose, Strohbock Gävle, Hamster, Katze mit Geschenk, Rauchmelder, Gans, IP68, Kühlschranklicht, Gießkannen. Was Dustin in Buffer löscht, bleibt gelöscht: nicht neu einplanen, auch nicht auf YouTube.
+Stuttgart Sonnenschirm, Hamburg Bank, Kekse/Keksdose, Strohbock Gävle, Hamster, Katze mit Geschenk, Rauchmelder, Gans, IP68, Kühlschranklicht, Gießkannen. Was Dustin in Buffer löscht, bleibt gelöscht: nicht neu einplanen, auch nicht auf YouTube.
 Er will lieber lustige, dumme Comedy als erzählte Nacherzählungen.
 
 # HAMSTER-CLIP NIE POSTEN (Dustin, 23.12. 23:55)

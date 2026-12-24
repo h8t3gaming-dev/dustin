@@ -396,7 +396,7 @@
   "hinweis": "Zernio 6b2c556f870cb0342b7af3d5, 26.12. 22:30. NICHT nochmal hochladen."
  },
  {
-  "zeit": "2026-12-24T22:30",
+  "zeit": "2026-12-26T20:00",
   "kurzname": "handy-reis",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-24_handy-reis.mp4",
   "titel": "Handy ins Klo gefallen? Bitte nicht in den Reis 🍚📱",
@@ -404,7 +404,7 @@
   "tags": [],
   "kategorie": "28",
   "status": "geplant",
-  "hinweis": "Zernio 6b2c56f511aa63f90c060f6a, NICHT nochmal hochladen"
+  "hinweis": "Zernio 6b2c56f511aa63f90c060f6a, 26.12. 20:00 (von Dustin getauscht). NICHT nochmal hochladen."
  },
  {
   "zeit": "2026-12-25T08:00",
@@ -500,5 +500,60 @@
   "tiktok_titel": "Die Schublade, aus der kein Kabel zurückkommt 🔌",
   "tiktok_text": "„Das Kabel brauche ich bestimmt noch.“ Das hat er 2009 auch gesagt. 🔌 Ruhe in Frieden, Gisela. Welches Kabel hebst du auf, ohne zu wissen, wofür? 👇\n\nFolge mir für mehr! 💛\n\n#kabel #ausmisten #aufräumen #comedy #schwarzerhumor #alltagshumor #relatable #lustig #funny #animation #daily #instadaily #fyp #f4f",
   "hinweis": "Wartet auf das Ja von Dustin (24.12. 13:04). Weder in Buffer noch bei Zernio eingeplant."
+ },
+ {
+  "zeit": "2026-12-24T22:30",
+  "kurzname": "bielefeld-muellwagen",
+  "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-24_bielefeld-muellwagen.mp4",
+  "titel": "Bielefeld: 7,5 Millionen für Müllwagen, die nicht tanken können 🚛⛽",
+  "beschreibung": "siehe Zernio",
+  "tags": [],
+  "kategorie": "23",
+  "status": "geplant",
+  "hinweis": "Zernio 6b2d18beb38f84659708b40d. NICHT nochmal hochladen."
+ },
+ {
+  "zeit": "2026-12-25T16:00",
+  "kurzname": "kassel-schaukel",
+  "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-24_kassel-schaukel.mp4",
+  "titel": "Kassel: Eine Schaukel mit Blick auf die Bundesstraße 🛝🚛",
+  "beschreibung": "siehe Zernio",
+  "tags": [],
+  "kategorie": "23",
+  "status": "geplant",
+  "hinweis": "Zernio 6b2d18bf171e1715dc4b069e. NICHT nochmal hochladen."
+ },
+ {
+  "zeit": "2026-12-25T22:30",
+  "kurzname": "hadamar-klo",
+  "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-24_hadamar-klo.mp4",
+  "titel": "Hadamar: Ein Klo für 355.700 Euro 🚽👑",
+  "beschreibung": "siehe Zernio",
+  "tags": [],
+  "kategorie": "23",
+  "status": "geplant",
+  "hinweis": "Zernio 6b2d18c0b38f84659708b41b. NICHT nochmal hochladen."
+ },
+ {
+  "zeit": "2026-12-26T08:00",
+  "kurzname": "neu-anspach-baeume",
+  "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-24_neu-anspach-baeume.mp4",
+  "titel": "Neu-Anspach: 5 Bäume für 100.000 Euro 🌳💸",
+  "beschreibung": "siehe Zernio",
+  "tags": [],
+  "kategorie": "23",
+  "status": "geplant",
+  "hinweis": "Zernio 6b2d18c1171e1715dc4b06ad. NICHT nochmal hochladen."
+ },
+ {
+  "zeit": "2026-12-26T16:00",
+  "kurzname": "radeburg-bruecke",
+  "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-24_radeburg-bruecke.mp4",
+  "titel": "Radeburg: Eine Brücke für 900.000 Euro, aber ohne Straße 🌉🐄",
+  "beschreibung": "siehe Zernio",
+  "tags": [],
+  "kategorie": "23",
+  "status": "geplant",
+  "hinweis": "Zernio 6b2d18c2b38f84659708b426. NICHT nochmal hochladen."
  }
 ]
