@@ -1,3 +1,6 @@
+# NUR FÜR DEN LAUF AM 24.12. UM 13:17: ERST ZEIGEN, NICHT EINPLANEN (Dustin, 24.12. 13:04: „schick mir erst die clips vorher“)
+Die zwei Clips für 25.12. 16:00 und 22:30 bauen und mit hochladen.sh hochladen, aber NICHT in Buffer einplanen und nichts in tiktok_warteliste.json als „offen“ eintragen. In youtube_nacht.json mit vollständigen Angaben (zeit, kurzname, video, titel, beschreibung, tags, kategorie, dazu tiktok_titel und tiktok_text) und status "bei_dustin" eintragen, dann pushen. Dustin sieht sie im Chat, eingeplant wird erst nach seinem Ja.
+
 # NEUE UHRZEITEN, DAUERHAFT (Dustin, 24.12. 12:55) – ersetzt überall die alten Zeiten
 Statt 0:00 nachts jetzt 22:30 Uhr, auf TikTok und YouTube. Die fünf Plätze am Tag sind: 8:00, 12:00 (langes Video), 16:00, 20:00, 22:30. Um 0:00 kommt nichts mehr. Steht irgendwo noch „0 Uhr“, ist 22:30 am Abend davor gemeint.
 24.12. 22:30 Handy im Reis ist belegt. 24.12. 16:00 Oma-Pullover, 26.12. 22:30 Batterien (von Dustin getauscht). Der 25.12. ist um 8, 12 und 20 Uhr belegt. Nächste freie Plätze der Reihe nach: 25.12. 16:00, 25.12. 22:30, 26.12. 8:00, 16:00, 20:00, dann 27.12. 8:00 und so weiter.
