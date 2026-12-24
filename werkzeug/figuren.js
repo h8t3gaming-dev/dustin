@@ -154,7 +154,7 @@ export function dose({farbe=0xcfe8f7,rand=0x9fc4dd,deckel=0x2f6fd8,fleck=false,a
  const d=new T.Group();K.add(d);co(kasten(1.76,.2,1.1,.08),deckel,d,0,1.17,0,.026);co(kasten(1.4,.06,.78,.03),deckel,d,0,1.29,0,.018);[-1,1].forEach(s=>co(kasten(.1,.34,.5,.04),deckel,d,s*.89,1.03,0,.018));
  f.deckel=k=>{d.visible=k;iv.visible=!k};f.deckel(false);f.gesicht=gesichtsteile(K,(x,y,o=0)=>.43+o,farbe);f.gesicht({});return f}
 // Mama: braune Haare, Schürze, Ohrringe
-export function mama({pulli=0xe2483d,hose=0x34476b}={}){const n=nu2({haut:0xf6c6a0,pulli,hose,schuh:0x8a3a4a}),K=n.K,H=0x7a4526;[[0,1.12,.42],[0,1.5,.27],[-.36,.98,.3],[.36,.98,.3],[-.55,.68,.25],[.55,.68,.25],[-.57,.36,.22],[.57,.36,.22]].forEach(([x,y,r])=>co(new T.SphereGeometry(r,20,16),H,K,x,y,-.16,.02));
+export function mama({pulli=0xe2483d,hose=0x34476b,haut=0xf6c6a0}={}){const n=nu2({haut,pulli,hose,schuh:0x8a3a4a}),K=n.K,H=0x7a4526;[[0,1.12,.42],[0,1.5,.27],[-.36,.98,.3],[.36,.98,.3],[-.55,.68,.25],[.55,.68,.25],[-.57,.36,.22],[.57,.36,.22]].forEach(([x,y,r])=>co(new T.SphereGeometry(r,20,16),H,K,x,y,-.16,.02));
  [-1,1].forEach(q=>{co(new T.SphereGeometry(.07,14,10),0xffd23f,K,q*.52,.16,.12,.012);const c=new T.Mesh(new T.CircleGeometry(.075,20),new T.MeshBasicMaterial({color:0xf09a8a}));c.position.set(q*.34,.34,.42);c.rotation.y=q*.6;K.add(c)});
  co(new T.LatheGeometry([[.445,0],[.495,.1],[.475,.5],[.41,.72]].map(p=>new T.Vector2(...p)),30,-.95,1.9),TM(0xffffff,{side:2}),n.G,0,.6,.02,.012);return n}
 // Kabel: Stecker als Kopf, aufgerolltes Kabel als Bauch. typ usb|druck|gisela|alt|neu, staub:true = Spinnweben
