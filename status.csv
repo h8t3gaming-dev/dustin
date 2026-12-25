@@ -34,8 +34,8 @@ T104,handy-reis,geplant 2026-12-24 22:30 (TikTok Buffer + YouTube Zernio); Haupt
 E007,nicht-zuhause,geplant 2026-12-25 08:00 (TikTok Buffer + YouTube Zernio); Hauptfiguren Nulli, Klingel, Zettel, Nachbar
 E008,oma-pullover,geplant 2026-12-24 16:00 (TikTok Buffer + YouTube Zernio); Hauptfiguren Pullover und Oma (mit Nulli)
 Z006,katze-napf,fertig; TikTok 2026-12-25 20:00 in tiktok_warteliste.json (Buffer voll: 10 von 10); YouTube: Warteschlange offen; Hauptfiguren Katze und Napf (mit Nulli)
-E009,mamas-dose,fertig 2026-12-24; vorgesehen 2026-12-25 16:00 (TikTok + YouTube); NICHT eingeplant, wartet auf Ja von Dustin; Hauptfiguren Frischhaltedose und Mama (mit Nulli)
-E010,kabelschublade,fertig 2026-12-24; vorgesehen 2026-12-25 22:30 (TikTok + YouTube); NICHT eingeplant, wartet auf Ja von Dustin; Hauptfiguren Kabel, Gisela und Nulli
+E009,mamas-dose,geplant 2026-12-27 08:00 (TikTok Buffer + YouTube Zernio); Hauptfiguren Frischhaltedose und Mama (mit Nulli)
+E010,kabelschublade,geplant 2026-12-27 16:00 (YouTube Zernio; TikTok Warteliste); Hauptfiguren Kabel, Gisela und Nulli
 
 W005,hadamar-klo,geplant 2026-12-25 22:30
 W007,neu-anspach-baeume,geplant 2026-12-26 08:00
@@ -51,4 +51,4 @@ E028 E029 E030,doener-raten nur-eine-kerze nachbar-bohrt,"geplant 28.12. 12:00, 
 E021 E023 E024 E026,autoverkaeufer einbrecher-nichts einbrecher-handy zaun-bellevue,GESTRICHEN von Dustin 24.12. (nie posten)
 E025,kackhaufenraten,geplant 28.12. 20:00 (YouTube Zernio; TikTok Warteliste)
 E022,mama-oma,geplant 25.12. 12:00 beide
-E027,arzt-termin,geplant 27.12. 12:00 (YouTube Zernio; TikTok Warteliste)
+E027,arzt-termin,geplant 2026-12-27 12:00 (YouTube Zernio; TikTok Buffer)
