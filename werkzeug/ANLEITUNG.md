@@ -1,3 +1,8 @@
+# ELEVENLABS (Dustin, 26.12.2026)
+- Nur im Chat mit Dustin benutzen, nicht in automatischen Läufen. Gratis-Tarif: 10.000 Credits im Monat, ein Clip kostet rund 900.
+- Ruhige, normale Stimmen, KEIN Rapper-Ton. Besetzung Batterien: Erzählerin Leonie uvysWDLbKpA4XvpD3GI6, junge Frau Ava AnvlJBAqSLDzEevYr9Ap, tiefe Uhr Helmut JiW03c2Gt43XNUQAumRP, Roboter Andy hiRIE2rUsBxDiYaYgOk2. Modell eleven_v4, pro Stimme ein Aufruf, Sätze mit [long pause] trennen, Tempo 1.13.
+- Gratis-Tarif verlangt „11.ai“ oder „elevenlabs.io“ im Titel, nicht kommerziell.
+
 # 12:00 UHR: NEUE REGEL (Dustin, 24.12.2026 20:14, gilt dauerhaft und geht allem anderen in dieser Datei vor)
 - TikTok: NIE mehr lange Videos. Um 12:00 läuft dort ein normaler kurzer Clip.
 - YouTube: Um 12:00 läuft das lange Video (Buffer) UND zusätzlich derselbe kurze Clip wie auf TikTok (Zernio).
