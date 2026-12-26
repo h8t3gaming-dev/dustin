@@ -1,0 +1,3 @@
+import sys;sys.path.insert(0,'.')
+from filmton import *
+ton('e034',{'oel':'ding','monat':'plopp','jahr':'bumm','psst':'wusch','bremse':'leicht','neu':'ding','bord':'metall','still':'grille@.12 grille@.3','klapper':'metall@.4','musik':'plopp@.1 plopp@.3 plopp@.5','auspuff':'leicht','koffer':'metall@0 metall@.35 metall@.7','lampe':'falsch','stimm':'hell','denkt':'tief grille@.2','also':'klick klick@.35 klick@.8','lassen':'ding','echt':'plopp','duft':'tief','durch':'knall@0 falsch@.05','baum':'bumm','tuer':'leicht','zerfall':'knall@.02 metall@.05 metall@.3 knall@.45 klopf@.6','schluss':'metall@.6'},['still','denkt','zerfall'],114,[[45,48,52,57],[41,45,48,53],[43,47,50,55],[40,44,47,52]])
