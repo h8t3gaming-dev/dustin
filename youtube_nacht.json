@@ -398,7 +398,7 @@
   "hinweis": "Zernio 6b2c556f870cb0342b7af3d5, 26.12. 22:30. NICHT nochmal hochladen."
  },
  {
-  "zeit": "2026-12-26T20:00",
+  "zeit": "2026-12-29T12:00",
   "kurzname": "handy-reis",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-24_handy-reis.mp4",
   "titel": "Handy ins Klo gefallen? Bitte nicht in den Reis 🍚📱",
@@ -406,7 +406,7 @@
   "tags": [],
   "kategorie": "28",
   "status": "geplant",
-  "hinweis": "Zernio 6b2c56f511aa63f90c060f6a, 26.12. 20:00 (von Dustin getauscht). NICHT nochmal hochladen."
+  "hinweis": "Zernio 6b2c56f511aa63f90c060f6a, 29.12. 12:00 (von Dustin getauscht). NICHT nochmal hochladen."
  },
  {
   "zeit": "2026-12-25T08:00",
@@ -728,5 +728,25 @@
   "kategorie": "23",
   "status": "geplant",
   "hinweis": "Bei Zernio eingeplant (Dustin 24.12. 20:52). NICHT nochmal hochladen."
+ },
+ {
+  "zeit": "2026-12-26T20:00",
+  "kurzname": "familiengruppe",
+  "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-26_familiengruppe.mp4",
+  "titel": "Ich bin aus der Familiengruppe ausgetreten 📱👵 | 11.ai",
+  "beschreibung": "47 neue Sprachnachrichten. Alle von Oma. Jede 12 Minuten lang. 📱👵 Und Onkel Jürgen schickt noch Kettenbriefe von 2009. Wer schreibt in eurer Familiengruppe am meisten? 👇\n\nSatire.\n\nFolge mir für mehr! 💛\nFollow me on TikTok 👉 @nullplantv.1\nhttps://www.tiktok.com/@nullplantv.1\n\n#familie #familiengruppe #oma #sprachnachricht #comedy #satire #schwarzerhumor #alltagshumor #relatable #lustig #funny #daily #instadaily #f4f #shorts",
+  "tags": [
+   "familie",
+   "familiengruppe",
+   "oma",
+   "sprachnachricht",
+   "comedy",
+   "satire",
+   "lustig",
+   "animation"
+  ],
+  "kategorie": "23",
+  "status": "geplant",
+  "hinweis": "Zernio 6b2fa982cde8a2681c0f430f, 26.12. 20:00. NICHT nochmal hochladen."
  }
 ]
