@@ -1,0 +1,22 @@
+import {T,cl,io,mix,cv,co,D,A,E,at,s,kb,zy,flach,schild,boden,nulli,oma,ku,ei,gs,grp,wand,film} from '../film.js';
+const KEV=()=>{const n=nulli({haut:0x3fc6bd,pulli:0xffc52e,hose:0x8a5a3a});const p=grp(.3,1.02,.42,n.K);p.rotation.set(-.55,.3,.5);kb(.36,.13,.05,0xf2c79a,p,0,0,0,.05,.012);kb(.12,.12,.06,0xffe6c8,p,0,0,.01,.02,0);return n};
+s.background=new T.Color(0x3b4470);wand(s,26,14,'#4a5590','#434d86',0,6,-3.4);boden(s,0x6b4a34,30,20,3);kb(26,.35,.1,0xffffff,s,0,.17,-3.3,.02,.02);
+{const g=grp(-2.3,4.8,-3.3);kb(1.9,1.2,.1,0x8a5a3a,g,0,0,0,.04,.022);schild(1.7,1.0,'#fff3d0',[['NICHTS',130,.42,'#e2483d'],['ANFASSEN',110,.8]],g,0,0,.07)}
+/* Schreibtisch + Bildschirm */
+const TI=grp(0,0,-1.6);kb(6.4,.2,1.8,0xd9a066,TI,0,1.45,0,.04,.028);[-2.9,2.9].forEach(x=>kb(.22,1.4,1.5,0xb87f48,TI,x,.7,0,.03,.02));
+const BS=grp(-1.55,2.85,-.35,TI);kb(2.5,1.75,.16,0x14161f,BS,0,.1,0,.08,.028);kb(.3,.5,.2,0x5b6684,BS,0,-1.0,-.05,.03,.014);kb(1.1,.1,.6,0x5b6684,BS,0,-1.24,.05,.03,.014);schild(2.3,1.55,'#e8f1ff',[['Festplatte',100,.27,'#34476b'],['931 GB',210,.68,'#e2483d']],BS,0,.1,.095);
+/* Festplatte mit Gesicht */
+const FP=grp(1.35,1.55,-1.3);const FK=grp(0,.95,0,FP);kb(2.0,1.8,.42,0xc8d0de,FK,0,0,0,.14,.032);kb(1.75,1.55,.05,0xe3e8f1,FK,0,0,.21,.12,.0);const fg=gs(FK,0,.22,.25,1.15,0xe3e8f1);{const g=grp(0,-.62,.26,FK);kb(1.1,.32,.03,0x2f5fb0,g,0,0,0,.04,.012);schild(1.0,.26,'#2f5fb0',[['1 TB',110,.72,'#ffffff']],g,0,0,.02)}[-.86,.86].forEach(x=>[-.76,.76].forEach(y=>zy(.06,.06,.06,0x8a93a8,FK,x,y,.22,.008).rotation.x=Math.PI/2));
+const m=nulli();s.add(m.G);const k=KEV();s.add(k.G);
+/* Karton, Kuchen, Taschenrechner */
+const KA=grp();kb(1.0,.72,.3,0x2f5fb0,KA,0,0,0,.05,.02);schild(.9,.62,'#2f5fb0',[['1 TB',170,.46,'#ffffff'],['1000 GB',90,.82,'#ffd23f']],KA,0,0,.16);
+const KU=grp();{zy(.55,.55,.07,0xffffff,KU,0,0,0,.018);const a=co(new T.CylinderGeometry(.46,.46,.34,24,1,false,0,Math.PI*.35),0x8a4a2a,KU,0,.2,0,.016);[[.3,.1],[-.25,.2],[-.1,-.25],[.15,-.3],[-.33,-.08]].forEach(([x,z])=>ku(.045,0x8a4a2a,KU,x,.06,z,.006))}
+const KR=[[-.3,1.12],[.24,1.05],[.02,.98],[.34,1.2]].map(([x,y])=>{const q=ku(.05,0x7a3f22,k.K,x*1.1,y-.93+.0,.6,.008);return q});
+const RT=(x,y,b,h,z1,z2,c)=>{const g=grp(x,y,.9);kb(b,h,.1,c,g,0,0,0,.1,.028);schild(b-.2,h-.2,'#'+c.toString(16).padStart(6,'0'),[[z1,120,.36,'#ffffff'],[z2,230,.84,'#ffffff']],g,0,0,.06);return g};const T1=RT(0,4.15,2.9,1.5,'Hersteller','1000',0x2f8f6a),T2=RT(0,2.5,2.9,1.5,'Windows','1024',0x2f5fb0);
+const S=[[0,'fehlt'],[at(1,0)-.05,'gekauft'],[at(1,.5),'drin'],[at(2,0)-.05,'guck'],[at(3,0)-.05,'keiner'],[at(4,0)-.05,'rest'],[at(5,0)-.05,'tausend'],[at(5,.55),'windows'],[at(6,0)-.05,'recht'],[at(7,0)-.05,'beide'],[E[7]+.04,'still'],[at(8,0)-.05,'nichts'],[at(9,0)-.05,'byte'],[at(10,0)-.05,'kuchen'],[at(11,0)-.05,'welcher'],[E[11]+.03,'still2'],[at(12,0)-.05,'folge'],[at(12,.52),'gehalt'],[at(13,0)-.05,'schluss'],[E[13]+.12,'ende']];
+const KN=['kuchen','still2','folge','schluss','ende'];
+film(S,{m:{n:m,p:[-1.1,0,1.1]},k:{n:k,p:[1.1,0,1.3],l:'schreck'},d:{g:FP,ges:fg,p:[1.35,1.55,-1.3],l:'platt',h:1.15}},{
+ fehlt:{c:'k',z:4.2,l:{k:'schreck'},g:{k:'hoch'},w:.1},gekauft:{c:'m',l:{m:'skeptisch'},z:5.6,x:()=>{KA.visible=true;m.hand(0,-.4,1.15,.75);m.hand(1,.4,1.15,.75);KA.position.set(-1.1,1.0,2.05);KA.rotation.set(-.12,0,0)}},drin:{c:[-1.55,3.2,3.0,-1.55,2.75,-1.9],weg:'mk',w:.05},guck:{c:'k',z:4.4,l:{k:'schreck'},g:{k:'achsel'}},keiner:{c:'d',weg:'mk',z:4.6,l:{d:'zu'}},rest:{c:'m',l:{m:'skeptisch'},g:{m:'kinn'},z:4.4},
+ tausend:{c:[0,2.9,8.2,0,2.75,.9],weg:'mkd',x:(u)=>{T1.visible=true;T1.scale.setScalar(io(cl(u/.2)))}},windows:{c:[0,2.9,8.0,0,2.75,.9],weg:'mkd',x:(u)=>{T1.visible=T2.visible=true;T2.scale.setScalar(io(cl(u/.2)))}},recht:{c:'k',z:4.4,l:{k:'skeptisch'},g:{k:'kinn'}},beide:{c:'d',weg:'mk',z:4.0,l:{d:'platt'}},still:{c:[0,3.1,8.6,0,2.35,0],l:{m:'platt',k:'platt'},punkt:1},nichts:{c:'m',l:{m:'schreck'},z:4.3},byte:{c:'d',weg:'mk',z:4.4,l:{d:'froh'},g:{}},
+ kuchen:{c:'k',z:4.3,l:{k:'froh'},x:()=>{KU.visible=true;k.hand(1,.4,1.1,.75);KU.position.set(1.45,1.2,2.2);KU.rotation.x=.5}},welcher:{c:'m',l:{m:'schreck'},z:3.9},still2:{c:'k',z:3.9,l:{k:'platt'},punkt:1},folge:{c:[0,3.1,9.2,0,2.35,0],l:{m:'platt',k:'froh',d:'froh'},g:{k:'wink'}},gehalt:{c:'m',l:{m:'platt'},z:4.6,g:{m:'zeigr'}},schluss:{c:'k',z:4.4,l:{k:'froh'},g:{k:'oben'}},ende:{c:'k',z:4.2,l:{k:'froh'},g:{k:'oben'}}
+},{weg:'',jedes:(N)=>{[KA,KU,T1,T2].forEach(g=>g.visible=false);KR.forEach(q=>q.visible=KN.includes(N))}});

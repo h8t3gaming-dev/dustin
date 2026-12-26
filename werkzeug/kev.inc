@@ -1,0 +1,1 @@
+const KEV=()=>{const n=nulli({haut:0x3fc6bd,pulli:0xffc52e,hose:0x8a5a3a});const p=grp(.3,1.02,.42,n.K);p.rotation.set(-.55,.3,.5);kb(.36,.13,.05,0xf2c79a,p,0,0,0,.05,.012);kb(.12,.12,.06,0xffe6c8,p,0,0,.01,.02,0);return n};
