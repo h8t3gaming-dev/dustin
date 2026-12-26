@@ -1,6 +1,8 @@
 # ELEVENLABS (Dustin, 26.12.2026)
 - Dustin 26.12. 12:16: diese Stimmen in Zukunft in JEDEN neuen Clip, solange Credits da sind. Fehlt der ElevenLabs-Connector oder sind keine Credits mehr da: die alten Stimmen nehmen, nichts kaufen. Gratis-Tarif: 10.000 Credits im Monat, ein Clip kostet rund 900.
 - Ruhige, normale Stimmen, KEIN Rapper-Ton. Besetzung Batterien: Erzählerin Leonie uvysWDLbKpA4XvpD3GI6, junge Frau Ava AnvlJBAqSLDzEevYr9Ap, tiefe Uhr Helmut JiW03c2Gt43XNUQAumRP, Roboter Andy hiRIE2rUsBxDiYaYgOk2. Modell eleven_v4, pro Stimme ein Aufruf, Sätze mit [long pause] trennen, Tempo 1.13.
+- FESTE STIMMEN (Dustin 26.12. 13:21): Schnulli = alte Männerstimme (stimmen.py, mann(), kostet nichts). Mama = Ava AnvlJBAqSLDzEevYr9Ap (ElevenLabs). Oma, Opa und Kevin: Auswahl läuft im Chat. Kevin ist vom Wesen her sehr tollpatschig.
+- Zahlen 26.12.: YouTube 21.877 Views in 4 Tagen, 23 Abonnenten, alle Clips 1000 bis 1500 Views. TikTok im Schnitt 12 s Wiedergabe, 742 min gesamt, Engagement der besten Clips 5 bis 20 %.
 - Gratis-Tarif verlangt „11.ai“ oder „elevenlabs.io“ im Titel, nicht kommerziell.
 
 # 12:00 UHR: NEUE REGEL (Dustin, 24.12.2026 20:14, gilt dauerhaft und geht allem anderen in dieser Datei vor)
