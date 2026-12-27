@@ -380,7 +380,7 @@
   "hinweis": "Dustin 24.12. 0:12: Müll. NIE posten."
  },
  {
-  "zeit": "2026-12-27T20:00",
+  "zeit": "2026-12-29T16:00",
   "kurzname": "batterien",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-26_batterien-neu.mp4",
   "titel": "Deine Fernbedienung ist Organspenderin 🔋🤖 | 11.ai",
@@ -395,7 +395,7 @@
   ],
   "kategorie": "23",
   "status": "geplant",
-  "hinweis": "Zernio 6b2c556f870cb0342b7af3d5, 26.12. 22:30. NICHT nochmal hochladen."
+  "hinweis": "Zernio 6b2c556f870cb0342b7af3d5, 29.12. 16:00. NICHT nochmal hochladen."
  },
  {
   "zeit": "2026-12-29T12:00",
@@ -672,7 +672,7 @@
   "hochgeladen": "2026-12-26T12:00"
  },
  {
-  "zeit": "2026-12-27T16:00",
+  "zeit": "2026-12-27T20:00",
   "kurzname": "kackhaufenraten",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-24_kackhaufenraten.mp4",
   "titel": "Berlin: 1 Million Euro fürs Kackhaufenraten 💩🌳",
@@ -762,5 +762,27 @@
   "hinweis": "Zernio 6b2fa982cde8a2681c0f430f, veröffentlicht. NICHT nochmal hochladen.",
   "link": "https://www.youtube.com/watch?v=CGR-0pzoGAQ",
   "hochgeladen": "2026-12-26T20:00"
+ },
+ {
+  "zeit": "2026-12-27T16:00",
+  "kurzname": "wecker-kevin",
+  "video": "https://d8j0ntlcm91z4.cloudfront.net/user_3NvdQcnOXzumoU99ZXiQXG0F5MT/hf_20261227_140850_5f16ac8d-34e5-48e5-a3c0-a896f36b70e7.mp4",
+  "titel": "Mein Wecker hat nur EINE Aufgabe ⏰🍕",
+  "beschreibung": "siehe Zernio",
+  "tags": [],
+  "kategorie": "23",
+  "status": "geplant",
+  "hinweis": "Bei Zernio eingeplant 6b3125e92fe0655c936448bb (Dustin 27.12. 15:50). NICHT nochmal hochladen."
+ },
+ {
+  "zeit": "2026-12-29T20:00",
+  "kurzname": "gluehbirne-kevin",
+  "video": "https://d8j0ntlcm91z4.cloudfront.net/user_3NvdQcnOXzumoU99ZXiQXG0F5MT/hf_20261227_124019_0488c257-d937-44d1-89e2-a698e25b26f1.mp4",
+  "titel": "„Ich wechsel nur kurz die Glühbirne!“ 💡🏚️",
+  "beschreibung": "siehe Zernio",
+  "tags": [],
+  "kategorie": "23",
+  "status": "geplant",
+  "hinweis": "Bei Zernio eingeplant siehe Zernio-Liste (Dustin 27.12. 15:50). NICHT nochmal hochladen."
  }
 ]
