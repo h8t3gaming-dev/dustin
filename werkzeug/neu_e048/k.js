@@ -1,0 +1,29 @@
+import {T,cl,io,mix,cv,co,D,A,E,at,s,kb,zy,flach,schild,boden,nulli,mama,oma,ku,ei,gs,grp,wand,film,kappe} from '../film.js';
+import {opa} from "../figuren.js";
+const KEV=()=>{const n=nulli({haut:0xb48be6,pulli:0x5fb84a,hose:0x34476b,schuh:0xffd23f});[1,2,3].forEach(i=>n.K.children[i].visible=false);const b=co(new T.SphereGeometry(.58,32,20,0,Math.PI*2,0,Math.PI*.42),0xe2483d,n.K,0,.62,-.02,.022);b.scale.set(1.03,1.12,.95);co(new T.TorusGeometry(.53,.07,10,32),0xffffff,n.K,0,.84,-.02,.014).rotation.x=Math.PI/2+.12;ku(.13,0xffffff,n.K,0,1.31,0,.016);const p=grp(.3,.28,.42,n.K);p.rotation.set(-.55,.3,.5);kb(.36,.13,.05,0xf2c79a,p,0,0,0,.05,.012);kb(.12,.12,.06,0xffe6c8,p,0,0,.01,.02,0);return n};
+const KS=[1.28,.8,1.2],KH=1.72;
+const raum=(a,b,f,z=-3.4)=>{s.background=new T.Color(a);wand(s,26,14,a,b,0,6,z);boden(s,f,30,20,3);kb(26,.35,.1,0xffffff,s,0,.17,z+.1,.02,.02)};
+const quad=(w,h,W,H,f)=>new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:cv(W,H,f),transparent:true}));
+const wolke=(x,y,z=-12)=>[0,1,2].forEach(i=>ei(.9-.15*i,.5,.4,0xffffff,s,x+i*.9-.9,y+(i==1?.3:0),z,0));
+const staub=(n=6)=>[...Array(n)].map(()=>{const q=new T.Mesh(new T.SphereGeometry(.3,10,8),new T.MeshBasicMaterial({color:0xe9edf5,transparent:true,opacity:.8}));s.add(q);return q});
+raum('#f2b8c6','#ecacbc',0xe9e3dc);
+{const g=grp(-1.55,3.6,-3.3);kb(2.3,3.0,.12,0xd9a62e,g,0,0,0,.1,.026);flach(2.0,2.7,0xcfeaf5,g,0,0,.07);const q=flach(.2,2.3,0xffffff,g,-.4,0,.075);q.rotation.z=-.3}{const g=grp(1.05,5.5,-3.3);kb(3.0,1.05,.12,0x23283a,g,0,0,0,.05,.024);schild(2.8,.86,'#23283a',[['HAARGENAU',130,.68,'#ffd23f']],g,0,0,.08)}
+kb(3.4,.16,.8,0xffffff,s,-1.55,1.7,-2.9,.04,.02);[-2.4,-1.9,-1.4].forEach((x,i)=>{zy(.12,.13,.5,[0xe85a9b,0x3f86d8,0x5fb84a][i],s,x,2.03,-2.8,.014);ku(.07,0x23283a,s,x,2.33,-2.8,.01)});
+/* Stuhl + Umhang */
+const ST=grp(-1.0,0,.7);kb(1.4,.3,1.2,0xe2483d,ST,0,.75,0,.12,.026);kb(1.4,1.5,.3,0xe2483d,ST,0,1.5,-.6,.12,.026);zy(.14,.14,.6,0xc8ccd6,ST,0,.35,0,.014);zy(.6,.65,.12,0xc8ccd6,ST,0,.06,0,.016);
+const m=nulli();s.add(m.G);{const u=co(new T.CylinderGeometry(.34,1.02,1.35,32),0xffffff,m.G,0,.98,.12,.026);u.scale.z=.85;co(new T.TorusGeometry(.33,.07,10,28),0x3f86d8,m.G,0,1.63,.05,.014).rotation.x=1.45}const HR=[1,2,3].map(i=>m.K.children[i]);
+const f=mama({pulli:0x23283a,hose:0x23283a});s.add(f.G);
+/* Schere */
+const SC=grp();const kl=[-1,1].map(q=>{const g=grp(0,0,0,SC);kb(.1,.95,.05,0xd5dbe8,g,q*.03,.5,0,.03,.014);co(new T.TorusGeometry(.17,.045,8,20),0xe2483d,g,q*.17,-.24,0,.012);return g});
+/* Trockenhaube + Kevin glatt */
+const TH=grp(3.15,0,-.6);const k=KEV();s.add(k.G);const HAU=grp(1.35,0,.2);zy(.07,.07,4.0,0xc8ccd6,HAU,.95,2,-.5,.014);const hb=co(new T.SphereGeometry(.82,28,18,0,Math.PI*2,0,Math.PI*.5),0x9fdcd3,HAU,0,2.12,0,.028);kb(.7,.14,.14,0xc8ccd6,HAU,.55,2.55,-.4,.03,.012);
+const GL=grp(0,0,0,k.K);const GP=k.K.children.filter((c,i)=>i>3);
+const FL=[0,1].map(i=>{const q=co(new T.CapsuleGeometry(.032,.3,4,10),0x3fc6bd,s,0,0,0,.018);return q});
+const S=[[0,'was'],[at(1,0)-.05,'nur'],[at(2,0)-.05,'klar'],[E[2]+.03,'schnipp'],[at(3,0)-.05,'hey'],[at(3,.45),'drei'],[at(4,0)-.05,'ungl'],[E[4]+.03,'schnipp2'],[at(5,0)-.05,'eins'],[at(6,0)-.05,'traegt'],[at(7,0)-.05,'steht'],[at(8,0)-.05,'garkein'],[at(9,0)-.05,'auch'],[E[9]+.03,'still'],[at(10,0)-.05,'kost'],[at(11,0)-.05,'zwei'],[at(12,0)-.05,'ohne'],[E[12]+.03,'still2'],[at(13,0)-.05,'folge'],[at(13,.55),'letzte'],[E[13]+.05,'schnipp3'],[at(14,0)-.05,'schluss'],[E[14]+.1,'ende']];
+const NN=S.map(q=>q[1]),nach=(N,x)=>NN.indexOf(N)>=NN.indexOf(x);
+film(S,{m:{n:m,p:[-1.0,.35,.8],l:'platt',h:2.4},f:{n:f,p:[1.05,0,.1],l:'froh'},k:{n:k,p:[1.35,0,.2],l:'froh',sc:KS,h:KH}},{
+ was:{c:[0,3.3,9.8,0,2.5,0],weg:'k',l:{m:'froh',f:'froh'},x:()=>sch(1.75,1.55,1.0)},nur:{c:'m',weg:'k',z:4.9,l:{m:'froh'}},klar:{c:'f',weg:'k',z:4.4,l:{f:'froh'},x:()=>sch(1.6,2.0,1.0)},schnipp:{c:[-1.0,4.1,3.6,-1.0,3.3,.8],weg:'fk',l:{m:'schreck'},t:['SCHNIPP','y',110],tv:.08,x:(u,t)=>{sch(-.75,2.95,1.1,t);flieg(0,u)}},hey:{c:'m',weg:'fk',z:4.2,l:{m:'schreck'},w:.1},drei:{c:'m',weg:'fk',z:4.6,l:{m:'wut'}},ungl:{c:'f',weg:'k',z:4.4,l:{f:'skeptisch'},g:{f:'kinn'}},schnipp2:{c:[-1.0,4.1,3.6,-1.0,3.3,.8],weg:'fk',l:{m:'zu'},t:['SCHNIPP','y',110],tv:.08,x:(u,t)=>{sch(-1.15,2.95,1.1,t);flieg(1,u)}},eins:{c:'m',weg:'fk',z:4.0,l:{m:'schreck'},w:.12},traegt:{c:'f',weg:'k',z:4.3,l:{f:'zu'}},
+ steht:{c:'k',weg:'mf',z:4.8,l:{k:'froh'},g:{k:'hoch'}},garkein:{c:'m',weg:'fk',z:4.4,l:{m:'skeptisch'}},auch:{c:'k',weg:'mf',z:4.2,l:{k:'platt'}},still:{c:[.15,3.2,10.2,.15,2.6,0],l:{m:'schreck',f:'froh',k:'platt'},punkt:1,x:()=>{f.G.position.set(.1,0,-.9)}},kost:{c:'f',weg:'k',z:4.5,l:{f:'froh'},t:['49 €','r',130],tv:.1},zwei:{c:'m',weg:'fk',z:3.9,l:{m:'wut'},w:.08},ohne:{c:'f',weg:'k',z:4.2,l:{f:'platt'}},still2:{c:'m',weg:'fk',z:4.4,l:{m:'platt'},punkt:1},folge:{c:[0,3.3,9.8,0,2.5,0],weg:'k',l:{m:'platt',f:'froh'}},letzte:{c:[-.9,3.4,6.2,-.9,2.7,.5],weg:'k',l:{m:'platt',f:'froh'},x:(u,t)=>{f.G.position.set(.3,0,-.3);sch(-.3,3.1,.9,t*.4)}},schnipp3:{c:[-1.0,4.1,3.6,-1.0,3.2,.8],weg:'fk',l:{m:'zu'},t:['SCHNIPP','y',110],tv:.05,x:(u,t)=>{sch(-.85,2.95,1.1,t);flieg(1,u)}},schluss:{c:'f',weg:'k',z:4.2,l:{f:'schreck'}},ende:{c:'m',weg:'fk',z:4.0,l:{m:'platt'}}
+},{jedes:(N)=>{SC.visible=false;FL.forEach(q=>q.visible=false);HR[2].visible=!nach(N,'schnipp');HR[0].visible=!nach(N,'schnipp2');HR[1].visible=!nach(N,'schnipp3');const kv=['steht','auch','still'].includes(N);HAU.visible=kv;HAU.position.y=(N=='auch'||N=='still')?1.05:0;GP.forEach(c=>{if(c.position.y>.6&&c.position.z<.05)c.visible=false})}});
+function sch(x,y,z,t=0){SC.visible=true;SC.position.set(x,y,z);SC.rotation.set(0,0,x<0?.7:-.4);const a=.25+.22*Math.sin(t*26);kl[0].rotation.z=a;kl[1].rotation.z=-a}
+function flieg(i,u){const q=FL[i];const e=Math.max(0,u-.12);q.visible=u>.12;q.position.set(-1.0+(i?-.12:.12)+(i?-1.4:1.4)*e,3.3+2.6*e-5*e*e,1.0);q.rotation.z=e*14}

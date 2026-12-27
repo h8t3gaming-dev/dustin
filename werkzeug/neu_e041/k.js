@@ -1,0 +1,26 @@
+import {T,cl,io,mix,cv,co,D,A,E,at,s,kb,zy,flach,schild,boden,nulli,mama,oma,ku,ei,gs,grp,wand,film,kappe} from '../film.js';
+import {opa} from "../figuren.js";
+const KEV=()=>{const n=nulli({haut:0xb48be6,pulli:0x5fb84a,hose:0x34476b,schuh:0xffd23f});[1,2,3].forEach(i=>n.K.children[i].visible=false);const b=co(new T.SphereGeometry(.58,32,20,0,Math.PI*2,0,Math.PI*.42),0xe2483d,n.K,0,.62,-.02,.022);b.scale.set(1.03,1.12,.95);co(new T.TorusGeometry(.53,.07,10,32),0xffffff,n.K,0,.84,-.02,.014).rotation.x=Math.PI/2+.12;ku(.13,0xffffff,n.K,0,1.31,0,.016);const p=grp(.3,.28,.42,n.K);p.rotation.set(-.55,.3,.5);kb(.36,.13,.05,0xf2c79a,p,0,0,0,.05,.012);kb(.12,.12,.06,0xffe6c8,p,0,0,.01,.02,0);return n};
+const KS=[1.28,.8,1.2],KH=1.72;
+const raum=(a,b,f,z=-3.4)=>{s.background=new T.Color(a);wand(s,26,14,a,b,0,6,z);boden(s,f,30,20,3);kb(26,.35,.1,0xffffff,s,0,.17,z+.1,.02,.02)};
+const quad=(w,h,W,H,f)=>new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:cv(W,H,f),transparent:true}));
+const wolke=(x,y,z=-12)=>[0,1,2].forEach(i=>ei(.9-.15*i,.5,.4,0xffffff,s,x+i*.9-.9,y+(i==1?.3:0),z,0));
+const staub=(n=6)=>[...Array(n)].map(()=>{const q=new T.Mesh(new T.SphereGeometry(.3,10,8),new T.MeshBasicMaterial({color:0xe9edf5,transparent:true,opacity:.8}));s.add(q);return q});
+raum('#8a4a6a','#7f4362',0x7a4f38);
+{const g=grp(0,5.55,-3.3);kb(4.6,.9,.1,0x2a2030,g,0,0,0,.05,.024);schild(4.4,.76,'#2a2030',[['TAPETENMUSEUM',150,.5,'#ffd23f'],['Kassel',90,.86,'#ffffff']],g,0,0,.07)}
+/* Tapete im Goldrahmen */
+const TP=grp(0,2.75,-3.25);kb(3.7,3.7,.12,0xd9a62e,TP,0,0,0,.05,.03);const tap=(w,h)=>quad(w,h,512,512,g=>{g.fillStyle='#e9d9b0';g.fillRect(0,0,512,512);for(let i=0;i<5;i++)for(let j=0;j<5;j++){const x=i*108+(j%2?54:0),y=j*108+40;g.fillStyle='#9a6a3a';g.beginPath();g.ellipse(x,y,20,36,0,0,7);g.fill();g.fillStyle='#c98a4a';[[-26,10],[26,10],[0,-40]].forEach(([a,b])=>{g.beginPath();g.ellipse(x+a,y+b,14,18,0,0,7);g.fill()})}});const TA=tap(3.3,3.3);TA.position.z=.08;TP.add(TA);const LO=flach(3.3,3.3,0xb9b3a6,TP,0,0,.075);
+const FZ=grp();const fz=tap(1.9,2.6);FZ.add(fz);const fz2=flach(1.9,2.6,0xf4efe2,FZ,0,0,-.02);fz2.rotation.y=Math.PI;
+[-1.9,1.9].forEach(x=>{zy(.09,.09,1.1,0xd9a62e,s,x,.55,-1.9,.016);ku(.14,0xd9a62e,s,x,1.15,-1.9,.014)});{const c=co(new T.TubeGeometry(new T.CatmullRomCurve3([[-1.9,1.1,-1.9],[-1,.75,-1.8],[0,.66,-1.75],[1,.75,-1.8],[1.9,1.1,-1.9]].map(p=>new T.Vector3(...p))),24,.06,8),0xe2483d,s,0,0,0,.014)}
+const KN=[...Array(26)].map((_,i)=>{const q=flach(.13,.18,[0xe9d9b0,0xc98a4a,0x9a6a3a][i%3],s,0,0,0);return q});
+const m=nulli();s.add(m.G);const f=mama({pulli:0x34476b,hose:0x23283a});s.add(f.G);const k=KEV();s.add(k.G);
+const S=[[0,'will'],[at(1,0)-.05,'bilder'],[at(2,0)-.05,'ab'],[at(2,.5),'sieht'],[at(3,0)-.05,'kost'],[at(4,0)-.05,'mio'],[at(5,0)-.05,'fuer'],[at(6,0)-.05,'wand'],[E[6]+.04,'still'],[at(7,0)-.05,'leute'],[at(8,0)-.05,'keiner'],[at(9,0)-.05,'ecke'],[E[9]+.03,'ratsch'],[at(10,0)-.05,'jhd'],[at(11,0)-.05,'konf'],[E[11]+.04,'still2'],[at(12,0)-.05,'folge'],[at(13,0)-.05,'schluss'],[E[13]+.12,'ende']];
+const AB=['ratsch','jhd','konf','still2','folge','schluss','ende'];
+film(S,{m:{n:m,p:[-1.05,0,.6]},f:{n:f,p:[1.05,0,.6],l:'froh'},k:{n:k,p:[1.0,0,-1.0],l:'froh',sc:KS,h:KH}},{
+ will:{c:[0,3.4,10.4,0,3.0,0],weg:'k',g:{f:'wink'},l:{m:'froh'}},bilder:{c:'m',weg:'k',z:4.6,l:{m:'skeptisch'}},ab:{c:'f',weg:'k',z:4.6,l:{f:'platt'}},sieht:{c:[0,3.2,3.6,0,2.8,-3],weg:'mfk'},kost:{c:'m',weg:'k',z:4.3,l:{m:'skeptisch'},g:{m:'kinn'}},mio:{c:'f',weg:'k',z:4.3,l:{f:'froh'},t:['35.000.000 €','r',92],tv:.1},fuer:{c:'m',weg:'k',z:3.8,l:{m:'schreck'},w:.08},wand:{c:'f',weg:'k',z:4.5,l:{f:'froh'},g:{f:'zeigr'}},still:{c:'m',weg:'k',z:4.2,punkt:1},leute:{c:'m',weg:'k',z:4.6,l:{m:'skeptisch'}},keiner:{c:'f',weg:'k',z:4.6,l:{f:'platt'},g:{f:'achsel'}},
+ ecke:{c:[.4,3.1,5.4,.4,2.4,-2.4],weg:'mf',l:{k:'froh'},x:(u,t)=>{k.G.position.set(1.0,0,-1.6);k.hand(0,-.75,2.2+.05*Math.sin(t*20),-.2)}},ratsch:{c:[0,3.0,6.6,0,2.3,-2.4],weg:'mf',l:{k:'schreck'},w:.16,wd:3,t:['RATSCH!','y',110],tv:0,x:(u,t)=>{k.G.position.set(1.0,0,-1.3);FZ.visible=true;FZ.position.set(-.2,2.5-.6*cl(u/.5),-1.4);FZ.rotation.set(-.5*cl(u/.5),-.35,.5*cl(u/.5));k.hand(0,-.7,1.9,.4)}},
+ jhd:{c:'f',weg:'mk',z:3.8,l:{f:'schreck'},g:{f:'hoch'},w:.1},konf:{c:'k',weg:'mf',z:4.6,l:{k:'froh'},x:(u,t)=>{k.hand(0,-.7,2.1,.3);k.hand(1,.7,2.1,.3);konf(t)}},still2:{c:'f',weg:'mk',z:4.0,l:{f:'zu'},punkt:1},folge:{c:[0,3.0,10.2,0,2.35,0],l:{m:'platt',f:'zu',k:'froh'},x:()=>{k.G.position.set(0,0,1.6);m.G.position.set(-1.25,0,0);f.G.position.set(1.25,0,0)}},schluss:{c:'k',z:4.5,weg:'mf',l:{k:'froh'},x:()=>EI()},ende:{c:'k',z:4.3,weg:'mf',l:{k:'froh'},x:()=>EI()}
+},{jedes:(N)=>{FZ.visible=false;EM.visible=false;TA.visible=!AB.includes(N);KN.forEach(q=>q.visible=false)}});
+function konf(t){KN.forEach((q,i)=>{q.visible=true;const h=(t*1.3+i*.37)%3;q.position.set(1.0+1.7*Math.sin(i*2.4),4.2-h,-.2+.4*Math.cos(i*1.7));q.rotation.set(t*4+i,i,t*3)})}
+var EM=grp();{zy(.34,.28,.55,0xe9edf5,EM,0,0,0,.02);zy(.29,.29,.04,0xffffff,EM,0,.27,0,0);const st=zy(.04,.04,.9,0xb87f48,EM,.12,.55,0,.012);st.rotation.z=-.25;kb(.34,.22,.1,0xd9a062,EM,.25,1.0,0,.03,.014)}
+function EI(){EM.visible=true;const p=k.G.position;k.hand(1,.35,1.3,.75);EM.position.set(p.x+.45,p.y+1.15,p.z+1.1)}
