@@ -599,7 +599,7 @@
   "hochgeladen": "2026-12-26T16:00"
  },
  {
-  "zeit": "2026-12-27T22:30",
+  "zeit": "2026-12-30T20:00",
   "kurzname": "hotline-sabine",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-24_hotline-sabine.mp4",
   "titel": "„Ihr Anruf ist uns wichtig.“ Seit 40 Minuten 📞",
@@ -616,7 +616,7 @@
   ],
   "kategorie": "23",
   "status": "geplant",
-  "hinweis": "Bei Zernio eingeplant (Dustin 24.12. 15:06: ja). NICHT nochmal hochladen."
+  "hinweis": "Bei Zernio auf 30.12. 20:00 verschoben, 6b2d28ccad765c9e9cdb3c84 (am 27.12. 22:30 lief stattdessen Oma Hunger). NICHT nochmal hochladen."
  },
  {
   "zeit": "2026-12-28T08:00",
@@ -679,8 +679,10 @@
   "beschreibung": "siehe Zernio",
   "tags": [],
   "kategorie": "23",
-  "status": "geplant",
-  "hinweis": "Bei Zernio eingeplant 6b2d6d5fc3c1e852bb4269e1 (Dustin 24.12. 20:05: ja). NICHT nochmal hochladen."
+  "status": "fertig",
+  "hinweis": "Zernio 6b2d6d5fc3c1e852bb4269e1, veröffentlicht. NICHT nochmal hochladen.",
+  "link": "https://www.youtube.com/watch?v=2shg8ID30TU",
+  "hochgeladen": "2026-12-27T20:00"
  },
  {
   "zeit": "2026-12-25T12:00",
@@ -771,8 +773,10 @@
   "beschreibung": "siehe Zernio",
   "tags": [],
   "kategorie": "23",
-  "status": "geplant",
-  "hinweis": "Bei Zernio eingeplant 6b3125e92fe0655c936448bb (Dustin 27.12. 15:50). NICHT nochmal hochladen."
+  "status": "fertig",
+  "hinweis": "Zernio 6b3125e92fe0655c936448bb, veröffentlicht. NICHT nochmal hochladen.",
+  "link": "https://www.youtube.com/watch?v=yTJMS9mh7yA",
+  "hochgeladen": "2026-12-27T16:00"
  },
  {
   "zeit": "2026-12-29T20:00",
