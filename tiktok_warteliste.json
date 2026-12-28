@@ -102,8 +102,8 @@
   "titel": "„Ihr Anruf ist uns wichtig.“ Seit 40 Minuten 📞",
   "text": "„Sie sind auf Platz eins.“ Von hinten. 📞 Und Sabine feilt sich die Nägel. Wie lange hingst du schon in der Warteschleife? 👇\n\nFolge mir für mehr! 💛\n\n#hotline #warteschleife #kundenservice #kündigung #comedy #schwarzerhumor #alltagshumor #relatable #lustig #funny #daily #instadaily #fyp #f4f",
   "status": "offen",
-    "hinweis": "28.12. 5:20: Der Buffer-Post vom 27.12. wurde zu Oma Hunger umgebaut, Hotline lief nie auf TikTok. YouTube liegt bei Zernio am 30.12. 20:00 (6b2d28ccad765c9e9cdb3c84). TikTok einplanen, sobald in Buffer Platz ist."
-  },
+  "hinweis": "28.12. 5:20: Der Buffer-Post vom 27.12. wurde zu Oma Hunger umgebaut, Hotline lief nie auf TikTok. YouTube liegt bei Zernio am 30.12. 20:00 (6b2d28ccad765c9e9cdb3c84). TikTok einplanen, sobald in Buffer Platz ist."
+ },
  {
   "zeit": "2026-12-28T08:00",
   "kurzname": "busfahrer",
@@ -137,7 +137,7 @@
   "status": "geplant"
  },
  {
-  "zeit": "2026-12-28T22:30",
+  "zeit": "2026-12-28T21:30",
   "kurzname": "nur-eine-kerze",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-24_nur-eine-kerze.mp4",
   "titel": "„Wir brauchen nur eine Kerze.“ 412 Euro später 🕯️🛒",
@@ -172,12 +172,21 @@
   "buffer": "6b315fda7b4f623d928fbf83"
  },
  {
-  "zeit": "2026-12-29T22:30",
+  "zeit": "2026-12-29T21:30",
   "kurzname": "offiziell-tot",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-27_offiziell-tot.mp4",
   "titel": "Er lebt. Das Gericht sagt: Nein. ⚰️👴",
   "text": "Er steht lebend vor Gericht und verliert. ⚰️ Einspruch zu spät, er bleibt tot. Was würdest du als Erstes machen, wenn du offiziell tot wärst? 👇\n\nWahre Geschichte aus Rumänien, 2018. Quellen: NPR, Irish Times. Die Dialoge sind Satire.\n\nFolge mir für mehr! 💛\n\n#wahregeschichte #gericht #behörde #rumänien #kurios #fakten #schwarzerhumor #satire #comedy #lustig #animation #daily #instadaily #fyp #f4f",
   "status": "geplant",
   "buffer": "6b3160b97b4f623d9290384c"
+ },
+ {
+  "zeit": "2026-12-27T21:30",
+  "kurzname": "oma-hunger",
+  "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-27_oma-hunger.mp4",
+  "titel": "Sag deiner Oma NIEMALS, dass du Hunger hast 👵🔥",
+  "text": "gepostet",
+  "status": "geplant",
+  "buffer": "6b2f411cb240e18b87c8da29"
  }
 ]

@@ -722,7 +722,7 @@
   "hinweis": "Bei Zernio eingeplant (Dustin 24.12. 20:52). NICHT nochmal hochladen."
  },
  {
-  "zeit": "2026-12-28T22:30",
+  "zeit": "2026-12-28T21:30",
   "kurzname": "nur-eine-kerze",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-24_nur-eine-kerze.mp4",
   "titel": "„Wir brauchen nur eine Kerze.“ 412 Euro später 🕯️🛒",
@@ -790,7 +790,7 @@
   "hinweis": "Bei Zernio eingeplant 6b315fd7f582f8cac7fba8cf. NICHT nochmal hochladen."
  },
  {
-  "zeit": "2026-12-29T22:30",
+  "zeit": "2026-12-29T21:30",
   "kurzname": "offiziell-tot",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-27_offiziell-tot.mp4",
   "titel": "Er lebt. Das Gericht sagt: Nein. ⚰️👴",
@@ -799,5 +799,16 @@
   "kategorie": "23",
   "status": "geplant",
   "hinweis": "Bei Zernio eingeplant 6b315fd9f582f8cac7fba8dc. NICHT nochmal hochladen."
+ },
+ {
+  "zeit": "2026-12-27T21:30",
+  "kurzname": "oma-hunger",
+  "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-27_oma-hunger.mp4",
+  "titel": "Sag deiner Oma NIEMALS, dass du Hunger hast 👵🔥",
+  "beschreibung": "siehe Zernio",
+  "tags": [],
+  "kategorie": "23",
+  "status": "fertig",
+  "hinweis": "Zernio 6b31635920bc7bef9e036ab0, veröffentlicht. NICHT nochmal hochladen."
  }
 ]
