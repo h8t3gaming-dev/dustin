@@ -1,0 +1,3 @@
+import sys;sys.path.insert(0,'.')
+from filmton import *
+ton('e057',{'fund': 'bumm hell@.2', 'grab': 'tief kasse@.4', 'hild': 'plopp', 'kanal': 'bohr@.1 klopf@.9', 'licht': 'hell', 'gesp': 'falsch', 'unters': 'leicht', 'schoen': 'ding', 'danke': 'plopp', 'eroff': 'hell', 'garnicht': 'tief', 'was': 'bumm', 'beton': 'wusch@1.2 knall@1.65', 'strasse': 'metall@.05', 'rumms': 'knall tief@.2', 'kosten': 'kasse@.6 hup@1', 'nichts': 'plopp', 'still': 'grille@.05', 'hallo': 'klopf@.1', 'viel': 'tief', 'still2': 'grille@.05'},['rumms', 'still', 'still2'],104,[[45,48,52,57],[41,45,48,53],[43,47,50,55],[40,44,47,52]])
