@@ -1,0 +1,15 @@
+from fam import baue
+baue([('m','Kevin, gieß bitte meine Blume. Mehr nicht!',None,.2),
+('k','Eine Blume gießen? Was soll da schon passieren?',None,.2),
+('k','Montag. Ich gieße die Blume.',None,.3),
+('k','Dienstag. Sie wächst nicht. Ich gieße mehr.',None,.5),
+('k','Mittwoch. Sie braucht mehr Licht.',None,1.1),
+('k','Donnerstag. Es regnet rein. Sehr praktisch!',None,.4),
+('k','Freitag. Im Wohnzimmer wohnt jetzt ein Hai. Er heißt Uwe.',None,.5),
+('k','Samstag. Ich habe ein Floß gebaut.',None,.3),
+('m','Sonntag. Endlich wieder zu Hause.',None,1.2),
+('m','WO IST MEINE WOHNUNG?!','Wo ist meine Wohnung?!',.25),
+('k','Aber der Blume geht es super!',None,.35),
+('m','Die ist aus PLASTIK!','Die ist aus Plastik!',.8),
+('k','Ach. Deshalb wächst die nicht.',None,.45),
+('m','Lasst gerne ein Like und ein Follow da.',None,0)],'e060',.8)

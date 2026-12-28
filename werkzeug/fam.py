@@ -10,7 +10,7 @@ def hoch(y,h):return resample_poly(y,1000,int(1000*h))
 def sag(s,x,tm=.93):
     C.length_scale=tm;x=x.replace('Kevin','Kewwin') if s not in 'fo' else x
     if s=='m':return mann(x)
-    if s=='k':return kevin(x,.95)
+    if s=='k':return frau.say(x,5,1.08)  # neue Kevin-Stimme 28.12.
     if s=='f':return frau.say(x,0,1.08)
     if s=='o':return frau.say(x,4,1.0)
     if s=='j':return frau.say(x,8,.95)
