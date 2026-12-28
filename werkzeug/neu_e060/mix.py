@@ -1,3 +1,0 @@
-import sys;sys.path.insert(0,'.')
-from filmton import *
-ton('e060',{'bitte':'plopp','mehr0':'bumm','woche':'ding','was':'leicht','mo':'ding platsch@.6','di':'ding','mehr':'platsch@.95','mi':'ding','saege':'bohr@0 bohr@.35','licht':'knall@0 hell@.15','do':'ding tief@.4','prakt':'hell','fr':'ding platsch@.5','hai':'tief bumm@.3','sa':'ding klopf@.4 klopf@.6 klopf@.8','so':'ding','tuer':'klick@0 knall@.15 platsch@.2 platsch@.5 platsch@.8','wo':'bumm','super':'hell','plastik':'bumm','still':'grille@.1 grille@.4','erkl':'leicht'},['saege','licht','tuer','still'],114,[[48,52,55,59],[45,48,52,57],[50,53,57,60],[43,47,50,55]])
