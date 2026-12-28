@@ -638,8 +638,9 @@
    "animation"
   ],
   "kategorie": "23",
-  "status": "geplant",
-  "hinweis": "Bei Zernio eingeplant (Dustin 24.12. 15:06: ja). NICHT nochmal hochladen."
+  "status": "fertig",
+  "hinweis": "Zernio 6b2d28cd82583e810a390091, veröffentlicht: https://www.youtube.com/watch?v=0YQnV70sG2E NICHT nochmal hochladen.",
+  "link": "https://www.youtube.com/watch?v=0YQnV70sG2E"
  },
  {
   "zeit": "2026-12-31T08:00",
@@ -800,8 +801,9 @@
   "beschreibung": "siehe Zernio",
   "tags": [],
   "kategorie": "23",
-  "status": "geplant",
-  "hinweis": "Bei Zernio eingeplant 6b315fd9f582f8cac7fba8dc. NICHT nochmal hochladen."
+  "status": "fertig",
+  "hinweis": "Zernio 6b315fd9f582f8cac7fba8dc, veröffentlicht: https://www.youtube.com/watch?v=0o6mbPNGnIU NICHT nochmal hochladen.",
+  "link": "https://www.youtube.com/watch?v=0o6mbPNGnIU"
  },
  {
   "zeit": "2026-12-27T21:30",
