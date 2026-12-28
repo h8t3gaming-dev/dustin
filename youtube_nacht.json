@@ -639,7 +639,7 @@
   "hinweis": "Bei Zernio eingeplant (Dustin 24.12. 15:06: ja). NICHT nochmal hochladen."
  },
  {
-  "zeit": "2026-12-28T16:00",
+  "zeit": "2026-12-31T08:00",
   "kurzname": "handwerker",
   "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-24_handwerker.mp4",
   "titel": "„Das muss so.“ Wenn der Handwerker Donnerstag sagt 🔧💧",
@@ -854,5 +854,16 @@
   "kategorie": "23",
   "status": "geplant",
   "hinweis": "Bei Zernio eingeplant 6b326965b7acaf1f06a09aa1. NICHT nochmal hochladen."
+ },
+ {
+  "zeit": "2026-12-28T16:00",
+  "kurzname": "oma-tuning",
+  "video": "https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/2026-12-28_oma-tuning.mp4",
+  "titel": "Oma tunt ihr Seniorenmobil 👵🔥💨",
+  "status": "geplant",
+  "beschreibung": "siehe Zernio",
+  "tags": [],
+  "kategorie": "23",
+  "hinweis": "Bei Zernio eingeplant 6b32701fe49c0f02438e2a06. NICHT nochmal hochladen."
  }
 ]
