@@ -169,3 +169,15 @@ export function kabel({farbe=0x35b5ad,schnur=0x1f7f86,typ='usb',staub=false}={})
  {const c=new T.CatmullRomCurve3([[.42,.3,-.1],[.85,.12,.05],[1.0,.45,-.05],[.78,.62,-.1],[.72,.3,.05],[1.15,.1,.1]].map(p=>new T.Vector3(...p)));co(new T.TubeGeometry(c,40,.07,10),schnur,G,0,0,-.15,.016)}
  if(staub){[[-.45,1.02],[.5,.95],[.42,-.05],[-.5,.0]].forEach(([x,y])=>{const m=new T.Mesh(new T.CircleGeometry(.09,14),new T.MeshBasicMaterial({color:0xe8e4da}));m.position.set(x,y,.405);m.scale.set(1.3,.6,1);K.add(m)})}
  const rund=typ=='gisela'||typ=='alt';f.gesicht=gesichtsteile(K,(x,y,o=0)=>(rund?.72*Math.sqrt(Math.max(.01,(typ=='alt'?.585:.63)**2-x*x)):.4)+o+.006,farbe);f.gesicht({});return f}
+// Königspinguin (30.12.2026). hand(i,x,y,z) richtet den Flügel auf den Punkt, haltung('steh'|'geh',t) watschelt, n.K = Kopf
+export function pinguin({fell=0x3a4562,bauch=0xffffff,gold=0xffa62e}={}){const G=new T.Group(),R=new T.Group(),K=new T.Group();G.add(R);K.position.y=1.12;R.add(K);const a=.55,b=.52,c=.48,cy=.52,
+ kopf=(x,y)=>c*Math.sqrt(Math.max(.02,1-(x/a)**2-((y-cy)/b)**2)),sn=(x,y)=>{const q=1-(x/.3)**2-((y-.27)/.15)**2;return q>0?.34+.3*Math.sqrt(q):0},z=(x,y,o=0)=>Math.max(kopf(x,y),sn(x,y))+o;
+ co(new T.LatheGeometry([[.001,0],[.42,.02],[.66,.28],[.68,.6],[.56,1.05],[.42,1.32],[.001,1.45]].map(p=>new T.Vector2(...p)),40),fell,R,0,.1,0,.026);
+ ell(R,bauch,0,.68,.24,.5,.6,.47,0);ell(R,0xffd98a,0,1.12,.25,.33,.2,.3,0);
+ ell(K,fell,0,cy,0,a,b,c,.026);[-1,1].forEach(q=>ell(K,gold,q*.46,.42,.06,.12,.24,.22,0));ell(K,0xf59a23,0,.27,.34,.3,.15,.3,.02);
+ [[-.07,.3],[.05,-.1],[.14,-.45]].forEach(([x,r])=>{const q=co(new T.CapsuleGeometry(.03,.14,4,8),fell,K,x,1.04,0,.016);q.rotation.z=r});
+ const fu=[-1,1].map(q=>{const g=new T.Group();G.add(g);g.position.x=q*.28;ell(g,0x5a4a3a,0,.08,.22,.2,.08,.3,.016);return g});
+ const fl=[-1,1].map(q=>{const g=new T.Group();g.position.set(q*.52,1.2,.05);R.add(g);ell(g,fell,0,-.42,0,.15,.5,.09,.02);return g});
+ const hand=(i,x,y,zz)=>{const g=fl[i],dx=x-g.position.x,dy=y-1.2;g.rotation.set(-Math.min(1.1,Math.max(0,zz-.15)*1.6),0,Math.atan2(dx,-dy))};
+ const haltung=(w='steh',t=0)=>{const q=w=='geh'?Math.sin(t*10):0;R.rotation.z=.16*q;fu.forEach((f,i)=>{f.position.y=.12*Math.max(0,i?q:-q);f.position.z=.0})};
+ const gesicht=gesichtsteile(K,z,fell);haltung();hand(0,-.85,.5,.15);hand(1,.85,.5,.15);gesicht({});return{G,R,K,gesicht,hand,haltung}}

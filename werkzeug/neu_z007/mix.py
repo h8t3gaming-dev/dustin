@@ -1,0 +1,3 @@
+import sys;sys.path.insert(0,'.')
+from filmton import *
+ton('z007',{'general':'bumm','gnah':'hell','achtung':'knall','zoo':'plopp','adopt':'plopp@.2','bef':'ding@.02 ding@.5 hell@1.0','serg':'plopp','oberst':'plopp','ritter':'metall@.15 metall@.75','kann':'leicht','fisch':'platsch','major':'bumm','gard':'tief klopf@.3 klopf@1.0','wackelt':'plopp','sie':'leicht','watschel':'klick@.1 klick@.35','gefr':'bumm','tauchen':'platsch@.9','nein':'falsch','schade':'leicht','dritte':'tief','geerbt':'kasse@.35','hart':'hell@.1'},['fisch','watschel','nein'],112,[[45,49,52,57],[50,54,57,62],[40,44,47,52],[45,49,52,57]])
