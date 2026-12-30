@@ -1,0 +1,15 @@
+from fam import baue
+baue([('m','Kevin und ich zelten vor dem Supermarkt. Wegen Böllern.',None,.15),
+('k','Nur noch fünf Stunden!',None,.2),
+('m','Um sieben geht die Tür auf. Eine Minute später gibt es keine Tür mehr.',None,.7),
+('o','Aus dem Weg! Ich hab nur noch eine Hüfte!',None,.35),
+('m','Nach acht Sekunden ist alles ausverkauft.',None,.5),
+('m','Kevin? Hast du was bekommen?',None,.2),
+('k','Ja! Ein Schweißgerät!',None,.25),
+('m','Wir wollten RAKETEN!','Wir wollten Raketen!',.2),
+('k','Im Mittelgang war auch noch ein Schlauchboot.',None,.3),
+('m','429 Euro. Und kein einziger Böller.','Vierhundertneunundzwanzig Euro. Und kein einziger Böller.',.3),
+('k','Vertrau mir.',None,1.7),
+('k','Frohes Neues!',None,.4),
+('m','Okay. Das ist besser.',None,.4),
+('m','Lasst gerne ein Like und ein Follow da.',None,0)],'e067',.8)

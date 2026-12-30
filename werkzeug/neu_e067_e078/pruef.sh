@@ -1,0 +1,1 @@
+for x in "$@"; do D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $x/clip.mp4); echo "$x $D"; ffmpeg -y -loglevel error -i $x/clip.mp4 -vf "fps=15/$D,scale=170:-1,tile=8x2" -frames:v 1 /tmp/k_$x.jpg; python3 asr_clip.py $x 2>/dev/null | tail -4; done
