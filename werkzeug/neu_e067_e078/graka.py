@@ -1,9 +1,9 @@
 from fam import baue
-baue([('m','Diese Grafikkarte kostet 7.000 Euro. Kein Witz.','Diese Grafikkarte kostet siebentausend Euro. Kein Witz.',.2),
+baue([('m','Diese Grafikkarte kostet fast 8.000 Euro. Kein Witz.','Diese Grafikkarte kostet fast achttausend Euro. Kein Witz.',.2),
 ('m','Das ist die RTX 5090. Der offizielle Preis war mal 2.099 Euro.','Das ist die R T X fünfzig neunzig. Der offizielle Preis war mal zweitausendneunundneunzig Euro.',.2),
-('m','Im April waren es 3.500. Im September 5.200. Und jetzt eben 7.000.','Im April waren es dreitausendfünfhundert. Im September fünftausendzweihundert. Und jetzt eben siebentausend.',.25),
+('m','Im April waren es 3.500. Im September 5.200. Und jetzt eben fast 8.000.','Im April waren es dreitausendfünfhundert. Im September fünftausendzweihundert. Und jetzt eben fast achttausend.',.25),
 ('m','Dafür bekommst du auch ein gebrauchtes Auto.',None,.35),
-('m','Und auch die 5070 Ti kostet über 1.400 statt 879 Euro.','Und auch die fünfzig siebzig Te Ih kostet über vierzehnhundert statt achthundertneunundsiebzig Euro.',.25),
+('m','Und auch die 5070 Ti kostet rund 1.500 statt 879 Euro.','Und auch die fünfzig siebzig Te Ih kostet rund fünfzehnhundert statt achthundertneunundsiebzig Euro.',.25),
 ('m','Ein Grund: Speicherchips sind knapp. Die KI frisst sie weg.','Ein Grund: Speicherchips sind knapp. Die Ka Ih frisst sie weg.',.5),
 ('m','Und was ist mit der RTX 6090? Achtung, das sind alles nur Gerüchte.','Und was ist mit der R T X sechzig neunzig? Achtung, das sind alles nur Gerüchte.',.2),
 ('m','Angeblich wird sie schon im Januar gezeigt und im Februar verkauft. Andere sagen: erst 2028.','Angeblich wird sie schon im Januar gezeigt und im Februar verkauft. Andere sagen: erst zweitausendachtundzwanzig.',.25),
