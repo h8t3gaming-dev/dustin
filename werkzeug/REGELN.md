@@ -38,3 +38,4 @@ Kevin gießt die Blume, Joggen, Katze am Weihnachtsbaum, Socke in der Waschmasch
 
 ## Offen
 - Ein Clip nach dem Short z7oRRlylsxI (Aufbau und Tempo), nur mit Schnulli, eigener Text und eigene Musik.
+- 31.12.2026: „Mama, wo ist meine Dose“ lief stark (Dustin: 1700 Klicks, 6 Follower an einem Tag). Mehr davon: Mama gegen Schnulli, 25 bis 45 Sekunden, kleine Geschichte mit Wendung am Schluss, keine sinnlosen Einzelgags.

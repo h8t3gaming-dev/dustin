@@ -1,0 +1,3 @@
+import sys;sys.path.insert(0,'.')
+from filmton import *
+ton('e090',{'tatort': 'bumm klick@.4', 'gleich': 'leicht', 'jahr': 'falsch@.5', 'sack': 'tief', 'nicht': 'bumm', 'stopf': 'wusch plopp@.1 plopp@.25 plopp@.4 plopp@.55 plopp@.7 plopp@.85 plopp@1.0 bumm@1.4', 'genie': 'hell', 'ordent': 'leicht', 'klam': 'klopf', 'luegt': 'metall bumm@.2', 'mach': 'leicht', 'lieb': 'hell', 'lawine': 'knall bumm@.2 plopp@.3 glas@.45 plopp@.55 metall@.7 plopp@.8 bumm@.95', 'dosi': 'ding hell@.2', 'opi': 'plopp@.2', 'sofort': 'bumm', 'drin': 'wusch plopp@.15'},['klam','lieb'],124,[[45,52,57,60],[41,48,53,57],[43,50,55,59],[40,47,52,56]])

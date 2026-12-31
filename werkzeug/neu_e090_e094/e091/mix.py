@@ -1,0 +1,3 @@
+import sys;sys.path.insert(0,'.')
+from filmton import *
+ton('e091',{'nachr': 'handy', 'lies': 'leicht', 'punkt': 'bumm', 'teiln': 'falsch', 'zehn': 'handy@.2 handy@.6', 'komm': 'lauf wusch@.3', 'fahrt': 'hup@.1 knall@.5 wusch@.8 knall@1.25', 'was': 'knall bumm@.1', 'blick': 'grille@.1', 'ach': 'leicht', 'platt': 'tief', 'dafuer': 'leicht', 'warum': 'leicht', 'laut': 'leicht', 'platt2': 'grille@.1', 'druck': 'leicht', 'will': 'metall', 'haus': 'leicht', 'essen': 'bumm', 'voll': 'plopp@.1 plopp@.22 plopp@.34 plopp@.46 plopp@.58 plopp@.7 plopp@.82'},['blick','platt','platt2'],126,[[48,55,60,64],[45,52,57,60],[41,48,53,57],[43,50,55,59]])
