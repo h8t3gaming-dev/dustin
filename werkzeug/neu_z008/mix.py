@@ -1,0 +1,3 @@
+import sys;sys.path.insert(0,'.')
+from filmton import *
+ton('z008',{'flug':'wusch@.1 wusch@.9','blitz':'knall klick@.05','koeniz':'plopp wusch@.8','tacho':'falsch','papiere':'leicht','quak':'plopp','trink':'leicht','teich':'platsch@.75','still':'klick@.3','scherz':'plopp','echt':'bumm@.12','beste':'hell','damals':'plopp wusch@.4','paar':'plopp plopp@.15','wieder':'knall','schon':'bumm','steh':'leicht','still2':'klick@.15','gleich':'hell@.2','anwalt':'plopp','anw2':'tief','zahl':'wusch@.2','sieben':'plopp','weg':'wusch wusch@.35'},['still','still2'],116,[[48,52,55,60],[45,48,52,57],[41,45,48,53],[43,47,50,55]])

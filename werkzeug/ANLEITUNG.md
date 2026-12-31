@@ -1,4 +1,10 @@
 # ZUERST werkzeug/REGELN.md LESEN. Das sind Dustins aktuelle Regeln (30.12.2026), sie gehen allem hier unten vor.
+# NEU AUS DEM LAUF VOM 31.12.2026, 5:21 UHR
+- Fertig, aber NICHT eingeplant (REGELN.md: erst nach Dustins Ja): 31.12. 20:00 ente-geblitzt, 21:30 zug-zu-frueh. Status "bei_dustin" in youtube_nacht.json, mit tiktok_titel und tiktok_text. Beide Plätze freihalten. Dazu warten noch die zwölf Clips E067-E078.
+- `figuren.js` neu: `ente({…,grau:true})` (Stockente; grau = Blitzerfoto) mit hand, haltung('geh',t) und `flieg(t)`. Beispiele: `neu_z008` (Dorfstraße mit Blitzer, Blitzerfotos an der Wand, Weißblitz), `neu_e079` (Bahnsteig Japan und bei uns im Schnee, `zug()` mit Türen `auf(k)`, Lautsprecher mit Gesicht, Verbeugung).
+- `text.py` in `neu_z008`: `quak()` macht echtes Quaken. „Quak“ mit den Sprecherstimmen klingt wie „Kot“ oder „Quark“, nie so nehmen.
+- Schlusssatz in fam.py immer mit Aussprache „Lasst gerne ein Leik da, und ein Follo.“, sonst hört man „Vollotter“.
+- `err.py ORDNER` (Fehler und Schnittzeiten) lag bisher nicht im Repository, jetzt schon. Stimmen erst starten, wenn setup.sh ganz fertig ist.
 # NEU AUS DEM LAUF VOM 30.12.2026, 13:17 UHR
 - Fertig, aber noch NICHT eingeplant (REGELN.md: erst nach Dustins Ja): 31.12. 12:00 pinguin-general, 16:00 suchtrupp, 20:00 oma-silvester. Status "bei_dustin" in youtube_nacht.json, mit tiktok_titel und tiktok_text. Diese drei Plätze freihalten, keine zweiten Clips dafür bauen. Frei ist noch 31.12. 21:30.
 - `fam.py` spricht jeden Satz jetzt bis zu 5-mal und nimmt die Fassung, die die Spracherkennung am besten versteht (braucht den Ordner sherpa-onnx-whisper-small). kevin.py wird dort nicht mehr geladen.

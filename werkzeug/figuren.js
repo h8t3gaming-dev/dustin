@@ -181,3 +181,17 @@ export function pinguin({fell=0x3a4562,bauch=0xffffff,gold=0xffa62e}={}){const G
  const hand=(i,x,y,zz)=>{const g=fl[i],dx=x-g.position.x,dy=y-1.2;g.rotation.set(-Math.min(1.1,Math.max(0,zz-.15)*1.6),0,Math.atan2(dx,-dy))};
  const haltung=(w='steh',t=0)=>{const q=w=='geh'?Math.sin(t*10):0;R.rotation.z=.16*q;fu.forEach((f,i)=>{f.position.y=.12*Math.max(0,i?q:-q);f.position.z=.0})};
  const gesicht=gesichtsteile(K,z,fell);haltung();hand(0,-.85,.5,.15);hand(1,.85,.5,.15);gesicht({});return{G,R,K,gesicht,hand,haltung}}
+// Stockente, Erpel (31.12.2026). hand(i,x,y,z) richtet den Flügel, flieg(t) = Flugpose nach vorn, haltung('steh'|'geh',t), n.K = Kopf. grau:true für Blitzerfotos
+export function ente({kopf=0x1f8a57,brust=0x8a5638,bauch=0xd9d5cc,fluegel=0x9a938a,schn=0xf7c531,fuss=0xff8a2a,ring=0xffffff,grau=false}={}){if(grau){kopf=0x5a5a5a;brust=0x6e6e6e;bauch=0xc4c4c4;fluegel=0x909090;schn=0xb8b8b8;fuss=0x9a9a9a;ring=0xf2f2f2}
+ const G=new T.Group(),R=new T.Group(),K=new T.Group();G.add(R);K.position.y=1.2;R.add(K);const a=.53,b=.52,c=.48,cy=.52,
+ kf=(x,y)=>c*Math.sqrt(Math.max(.02,1-(x/a)**2-((y-cy)/b)**2)),sn=(x,y)=>{const q=1-(x/.36)**2-((y-.26)/.13)**2;return q>0?.32+.42*Math.sqrt(q):0},z=(x,y,o=0)=>Math.max(kf(x,y),sn(x,y))+o;
+ co(new T.LatheGeometry(new T.SplineCurve([[.001,0],[.4,.02],[.68,.26],[.72,.55],[.56,.95],[.36,1.2],[.3,1.4],[.001,1.45]].map(p=>new T.Vector2(...p))).getPoints(48).map(p=>new T.Vector2(Math.max(.001,p.x),p.y)),64),bauch,R,0,.12,0,.026);
+ ell(R,brust,0,1.0,.13,.55,.4,.48,.0);const ri=co(new T.TorusGeometry(.35,.065,10,30),ring,R,0,1.32,0,.016);ri.rotation.x=Math.PI/2;
+ ell(K,kopf,0,cy,0,a,b,c,.026);ell(K,schn,0,.26,.32,.36,.13,.42,.02);
+ const sw=ell(R,fluegel,0,.45,-.62,.24,.16,.45,.02);sw.rotation.x=.5;
+ const fu=[-1,1].map(q=>{const g=new T.Group();G.add(g);g.position.x=q*.27;ell(g,fuss,0,.07,.2,.21,.06,.27,.016);return g});
+ const fl=[-1,1].map(q=>{const g=new T.Group();g.position.set(q*.5,1.12,.0);R.add(g);ell(g,fluegel,0,-.42,0,.17,.52,.1,.02);ell(g,grau?0x6a6a6a:0x3f6fd0,0,-.66,.07,.11,.12,.06,0);return g});
+ const hand=(i,x,y,zz)=>{const g=fl[i],dx=x-g.position.x,dy=y-1.12;g.scale.setScalar(1);g.rotation.set(-Math.min(1.1,Math.max(0,zz-.15)*1.6),0,Math.atan2(dx,-dy))};
+ const haltung=(w='steh',t=0)=>{const q=w=='geh'?Math.sin(t*10):0;R.rotation.set(0,0,.16*q);K.position.set(0,1.2,0);fu.forEach((f,i)=>{f.visible=true;f.position.y=.12*Math.max(0,i?q:-q);f.position.z=0})};
+ const flieg=t=>{const q=Math.sin(t*22);R.rotation.set(1.0,0,0);K.position.set(0,1.32,.0);K.rotation.x=-.95;fu.forEach(f=>f.visible=false);fl.forEach((g,i)=>{const e=i?1:-1;g.rotation.set(0,0,e*(1.6+.0*q));g.rotation.y=-e*.75*q;g.scale.set(1.3,1.5,1)})};
+ const gesicht=gesichtsteile(K,z,kopf);haltung();hand(0,-.85,.4,.15);hand(1,.85,.4,.15);gesicht({});return{G,R,K,gesicht,hand,haltung,flieg}}
