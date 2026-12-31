@@ -1,7 +1,7 @@
 from fam import baue
-baue([('m','Diese Grafikkarte kostet fast 8.000 Euro. Kein Witz.','Diese Grafikkarte kostet fast achttausend Euro. Kein Witz.',.2),
+baue([('m','Diese Grafikkarte kostet teilweise über 10.000 Euro. Kein Witz.','Diese Grafikkarte kostet teilweise über zehntausend Euro. Kein Witz.',.2),
 ('m','Das ist die RTX 5090. Der offizielle Preis war mal 2.099 Euro.','Das ist die R T X fünfzig neunzig. Der offizielle Preis war mal zweitausendneunundneunzig Euro.',.2),
-('m','Im April waren es 3.500. Im September 5.200. Und jetzt eben fast 8.000.','Im April waren es dreitausendfünfhundert. Im September fünftausendzweihundert. Und jetzt eben fast achttausend.',.25),
+('m','Im April waren es 3.500. Im September 5.200. Jetzt fast 8.000. Und manche Modelle über 10.000.','Im April waren es dreitausendfünfhundert. Im September fünftausendzweihundert. Jetzt fast achttausend. Und manche Modelle über zehntausend.',.25),
 ('m','Dafür bekommst du auch ein gebrauchtes Auto.',None,.35),
 ('m','Und auch die 5070 Ti kostet rund 1.500 statt 879 Euro.','Und auch die fünfzig siebzig Te Ih kostet rund fünfzehnhundert statt achthundertneunundsiebzig Euro.',.25),
 ('m','Ein Grund: Speicherchips sind knapp. Die KI frisst sie weg.','Ein Grund: Speicherchips sind knapp. Die Ka Ih frisst sie weg.',.5),
