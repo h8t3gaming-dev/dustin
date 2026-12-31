@@ -9,6 +9,7 @@
 ## Plan
 - 5 Clips am Tag: 8:00, 12:00, 16:00, 20:00, 21:30. TikTok (nullplantv.1) und YouTube (NullPlanTV) derselbe Clip zur selben Zeit, öffentlich. Pro Platz genau einer, nie doppelt.
 - Lange Videos nie auf TikTok. Auf YouTube um 12:00 zusätzlich zum kurzen Clip.
+- Jeden Tag um 12:00 ein langes Erklärvideo im Querformat (16:9, ca. 1,5 bis 3 Min.) auf YouTube. Das ist NIE ein Short. Sagt Dustin „auf YouTube planen“ bei einem Erklärthema, meint er dieses Format und HEUTE (31.12.2026).
 - Neue Clips erst einzeln im Chat zeigen, einplanen erst nach seinem Ja.
 - TikTok über Buffer (höchstens 10 geplante), YouTube über Zernio.
 
