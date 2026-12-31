@@ -1,0 +1,3 @@
+import sys;sys.path.insert(0,'.')
+from filmton import *
+ton('e082',{'hallo': 'handy@.0', 'rate': 'leicht', 'schnulli': 'plopp', 'aeh': 'leicht', 'zehn': 'kasse', 'brille': 'klick@.3 klick@.5', 'kopf': 'ding', 'zeit': 'klick@.1 klick@.3 klick@.5 klick@.7 klick@.9', 'arzt': 'plopp', 'huefte': 'knall', 'auf': 'tief', 'gem': 'leicht', 'nein': 'leicht', 'zeit2': 'klick@.1 klick@.3 klick@.5 klick@.7 klick@.9', 'behalt': 'bumm', 'ueber': 'kasse plopp@.3', 'wer': 'leicht', 'du': 'leicht', 'ich': 'plopp', 'morgen': 'leicht', 'schipp': 'wusch@.1 wusch@.55', 'fertig': 'klick@.1', 'fein': 'hell', 'weit': 'tief'},['du'],116,[[48,55,60,64],[45,52,57,60],[41,48,53,57],[43,50,55,59]])

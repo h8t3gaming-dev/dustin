@@ -1,4 +1,9 @@
 # ZUERST werkzeug/REGELN.md LESEN. Das sind Dustins aktuelle Regeln (30.12.2026), sie gehen allem hier unten vor.
+# NEU AUS DEM LAUF VOM 31.12.2026, 13:17 UHR
+- Fertig, aber NICHT eingeplant (REGELN.md: erst nach Dustins Ja): 1.1. 16:00 waschbaer-kater (spielt auf Neujahr an, passt nur am 1.1.), 1.1. 20:00 oma-enkeltrick. Status "bei_dustin" in youtube_nacht.json, mit tiktok_titel und tiktok_text. Beide Plätze freihalten. Frei ist noch 1.1. 21:30. Auch ente-geblitzt und zug-zu-frueh warten noch, ihre alten Plätze am 31.12. sind anders belegt.
+- Schnellster Bauweg: `neu_z009` und `neu_e082` (b_….py mit `baus.bau`, `al.py` und `baus.py` aus neu_e067_e078 ins Arbeitsverzeichnis kopieren, `kit.inc` lädt jetzt auch waschbaer.js). `nur:'x'` blendet alle Figuren aus, `nur:''` blendet KEINE aus. `PF` ist im Baukasten schon vergeben.
+- Liegende Figur: rotation.z=PI/2, Kopf liegt links, Kamera etwa .4 links von der Mitte, Blickpunkt y 1.2.
+- Trendseite ignix.social wieder nicht abrufbar (Freigabe fehlte).
 # NEU AUS DEM LAUF VOM 31.12.2026, 5:21 UHR
 - Fertig, aber NICHT eingeplant (REGELN.md: erst nach Dustins Ja): 31.12. 20:00 ente-geblitzt, 21:30 zug-zu-frueh. Status "bei_dustin" in youtube_nacht.json, mit tiktok_titel und tiktok_text. Beide Plätze freihalten. Dazu warten noch die zwölf Clips E067-E078.
 - `figuren.js` neu: `ente({…,grau:true})` (Stockente; grau = Blitzerfoto) mit hand, haltung('geh',t) und `flieg(t)`. Beispiele: `neu_z008` (Dorfstraße mit Blitzer, Blitzerfotos an der Wand, Weißblitz), `neu_e079` (Bahnsteig Japan und bei uns im Schnee, `zug()` mit Türen `auf(k)`, Lautsprecher mit Gesicht, Verbeugung).
