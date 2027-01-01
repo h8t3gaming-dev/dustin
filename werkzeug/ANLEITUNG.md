@@ -1,4 +1,11 @@
 # ZUERST werkzeug/REGELN.md LESEN. Das sind Dustins aktuelle Regeln (30.12.2026), sie gehen allem hier unten vor.
+# NEU AUS DEM LAUF VOM 1.1.2027, 13:17 UHR
+- Fertig, aber NICHT eingeplant (REGELN.md: erst nach Dustins Ja): 2.1. 12:00 mama-findet-alles, 16:00 affen-pfand, 20:00 beamter-sechs-jahre-weg. Status "bei_dustin" in youtube_nacht.json, mit tiktok_titel und tiktok_text. Plätze freihalten. Nächster freier Platz: 2.1. 21:30. Um 13:22 war in Buffer nichts geplant, heute 16:00, 20:00 und 21:30 hängen an seinem Ja.
+- `affe.js` neu: `affe({fell,haut,hell})` mit den Methoden von nulli, `brille(elternteil,farbe,dunkel)`, auf der Nase bei (0,.63,.58).
+- Beispiele: `neu_e096` (Schere mit Gesicht, Schublade außen und innen, Umhang), `neu_z011` (Tempel, Dschungelthron, Forscherlager, Affenmenge), `neu_w012` (leeres Büro, Bürostuhl mit Gesicht, Flur, Festsaal, Gericht, Cádiz). `text.py` enthält alle drei Texte, Sprecher h = höhere Männerstimme.
+- Untertitel verdecken den Mund, wenn der Blickpunkt der Kamera zu hoch liegt: in der Totale y 2.0 bis 2.3, nah h 1.85 bis 1.95.
+- hochladen.sh dauert hier 3 bis 5 Minuten, immer mit nohup starten. Meldungen „expected acknowledgments“ und „push negotiation failed“ waren harmlos, trotzdem content-length prüfen.
+- Stoff für später (noch nicht geprüft): Ziegenbock an einer Tankstelle in Dinslaken (t-online.de).
 # NEU AUS DEM LAUF VOM 1.1.2027, 5:21 UHR
 - Fertig, aber NICHT eingeplant (REGELN.md: erst nach Dustins Ja): 1.1. 21:30 essen-zu-hause (Mama gegen Schnulli), 2.1. 8:00 papageien-fluchen (wahre Geschichte). Status "bei_dustin" in youtube_nacht.json, mit tiktok_titel und tiktok_text. Beide Plätze freihalten. Nächster freier Platz: 2.1. 12:00.
 - `figuren.js` neu: `papagei({fell})` mit hand, haltung, `zensur(an)` (schwarzer Balken vor dem Schnabel). Sitzt auf einer Stange mit G.position.y 1.24 und scale .8.
