@@ -34,6 +34,7 @@
 - Nichts kaufen, keine Abos, keine Credits, nichts Kostenpflichtiges vorschlagen. Higgsfield nur mit seinem Ja zu genau diesem Video.
 
 ## Nie posten, nicht mehr vorschlagen
+Figur Hassan (Dustin 1.1.2027): Dönermann, gleiche Form wie Schnulli, sonnengelb, rote Kappe mit H, Goldkette, schwarzer Pulli, rote Schürze; schlau und schlagfertig, Frankfurter Slang (isch, Bruder, Babo), freie Stimme Supertonic Nr. 7 Tempo 1,14. Nie als Witz über Herkunft, er ist immer der Schlauere.
 Kevin gießt die Blume, Joggen, Katze am Weihnachtsbaum, Socke in der Waschmaschine, Fähre Schlei, Toter Wal, Opas letzte Worte, Glühbirne, Tapetenmuseum, Fahrradgarage, Meeres-Spa, Reithalle, Löwin, altes Navi, Auto nach 20 Jahren, Friseur, Raclette, Wohnungsbesichtigung, Parkhaus Travemünde, Terabyte, Oma sucht Handy, Einbrecher, Autoverkäufer, Zaun Bellevue, Selbstbedienungskasse, TÜV, Straßenkleber, Hundemaske, Kekse, Strohbock Gävle, Hamster, Katze mit Geschenk, Rauchmelder, Gans, IP68, Kühlschranklicht, Gießkannen, Schatzi und das WLAN, Stuttgart Sonnenschirm, Hamburg Bank, Kasse/Banane, Pfand wegbringen, Spannbettlaken, Zusammen oder getrennt, weitere Wecker-Clips.
 
 ## Offen
