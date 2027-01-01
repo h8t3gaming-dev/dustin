@@ -195,3 +195,19 @@ export function ente({kopf=0x1f8a57,brust=0x8a5638,bauch=0xd9d5cc,fluegel=0x9a93
  const haltung=(w='steh',t=0)=>{const q=w=='geh'?Math.sin(t*10):0;R.rotation.set(0,0,.16*q);K.position.set(0,1.2,0);fu.forEach((f,i)=>{f.visible=true;f.position.y=.12*Math.max(0,i?q:-q);f.position.z=0})};
  const flieg=t=>{const q=Math.sin(t*22);R.rotation.set(1.0,0,0);K.position.set(0,1.32,.0);K.rotation.x=-.95;fu.forEach(f=>f.visible=false);fl.forEach((g,i)=>{const e=i?1:-1;g.rotation.set(0,0,e*(1.6+.0*q));g.rotation.y=-e*.75*q;g.scale.set(1.3,1.5,1)})};
  const gesicht=gesichtsteile(K,z,kopf);haltung();hand(0,-.85,.4,.15);hand(1,.85,.4,.15);gesicht({});return{G,R,K,gesicht,hand,haltung,flieg}}
+// Graupapagei (1.1.2027). Methoden wie ente/pinguin: hand(i,x,y,z) Flügel, haltung('steh'|'geh',t), n.K = Kopf, zensur(an) = schwarzer Balken vor dem Schnabel
+export function papagei({fell=0x8f98ab,hell=0xe9edf4,dunkel=0x6a7388,schwanz=0xe2382f,schn=0x39415a}={}){
+ const G=new T.Group(),R=new T.Group(),K=new T.Group();G.add(R);K.position.y=1.12;R.add(K);const a=.56,b=.54,c=.48,cy=.52,
+ kf=(x,y)=>c*Math.sqrt(Math.max(.02,1-(x/a)**2-((y-cy)/b)**2)),sn=(x,y)=>{const q=1-(x/.25)**2-((y-.29)/.24)**2;return q>0?.33+.3*Math.sqrt(q):0},z=(x,y,o=0)=>Math.max(kf(x,y),sn(x,y))+o;
+ co(new T.LatheGeometry(new T.SplineCurve([[.001,0],[.36,.03],[.58,.3],[.62,.62],[.52,1.0],[.42,1.28],[.001,1.42]].map(p=>new T.Vector2(...p))).getPoints(40).map(p=>new T.Vector2(Math.max(.001,p.x),p.y)),48),fell,R,0,.1,0,.026);
+ for(let r=0;r<3;r++)for(let i=0;i<4-r%2;i++){const x=(i-(3-r%2)/2)*.2,y=.5+r*.2;ell(R,hell,x,y,.56*Math.sqrt(1-(x/.66)**2)-.02,.07,.05,.05,0)}
+ const sw=ell(R,schwanz,0,-.12,-.42,.24,.5,.1,.022);sw.rotation.x=.35;
+ ell(K,fell,0,cy,0,a,b,c,.026);[-1,1].forEach(q=>{const e=ell(K,hell,q*.25,.62,kf(.25,.62)-.07,.27,.26,.08,0);e.rotation.set(-.08,q*.45,0)});
+ ell(K,schn,0,.29,.33,.25,.24,.3,.02);const sp=co(new T.ConeGeometry(.1,.24,14),schn,K,0,.02,.5,.016);sp.rotation.x=Math.PI-.25;
+ [[-.1,.35],[.02,0],[.14,-.4]].forEach(([x,r])=>{const q=co(new T.CapsuleGeometry(.04,.16,4,8),fell,K,x,1.07,-.02,.016);q.rotation.z=r});
+ const fu=[-1,1].map(q=>{const g=new T.Group();G.add(g);g.position.x=q*.22;[-.08,0,.08].forEach(x=>ell(g,0x4a5166,x,.05,.2,.045,.06,.17,.012));return g});
+ const fl=[-1,1].map(q=>{const g=new T.Group();g.position.set(q*.48,1.1,.0);R.add(g);ell(g,fell,0,-.36,0,.16,.48,.1,.02);ell(g,dunkel,0,-.62,.05,.12,.24,.08,0);return g});
+ const ba=new T.Mesh(new T.BoxGeometry(.78,.34,.04),new T.MeshBasicMaterial({color:0x0d1017}));ba.position.set(0,.25,.74);ba.visible=false;K.add(ba);
+ const hand=(i,x,y,zz)=>{const g=fl[i],dx=x-g.position.x,dy=y-1.1;g.rotation.set(-Math.min(1.1,Math.max(0,zz-.15)*1.6),0,Math.atan2(dx,-dy))};
+ const haltung=(w='steh',t=0)=>{const q=w=='geh'?Math.sin(t*10):0;R.rotation.set(0,0,.16*q);fu.forEach((f,i)=>f.position.y=.12*Math.max(0,i?q:-q))};
+ const gesicht=gesichtsteile(K,z,hell);haltung();hand(0,-.8,.4,.15);hand(1,.8,.4,.15);gesicht({});return{G,R,K,gesicht,hand,haltung,zensur:v=>{ba.visible=!!v}}}

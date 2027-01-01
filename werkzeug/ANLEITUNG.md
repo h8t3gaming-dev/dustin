@@ -1,4 +1,11 @@
 # ZUERST werkzeug/REGELN.md LESEN. Das sind Dustins aktuelle Regeln (30.12.2026), sie gehen allem hier unten vor.
+# NEU AUS DEM LAUF VOM 1.1.2027, 5:21 UHR
+- Fertig, aber NICHT eingeplant (REGELN.md: erst nach Dustins Ja): 1.1. 21:30 essen-zu-hause (Mama gegen Schnulli), 2.1. 8:00 papageien-fluchen (wahre Geschichte). Status "bei_dustin" in youtube_nacht.json, mit tiktok_titel und tiktok_text. Beide Plätze freihalten. Nächster freier Platz: 2.1. 12:00.
+- `figuren.js` neu: `papagei({fell})` mit hand, haltung, `zensur(an)` (schwarzer Balken vor dem Schnabel). Sitzt auf einer Stange mit G.position.y 1.24 und scale .8.
+- Zensur-Piepton: in `neu_z010/text.py` einen eigenen Satz '*PIEP*' mit Aussprache 'PIEP' setzen, der Balken kommt im k.js automatisch. Sprecher 'h' = höhere Männerstimme.
+- Beispiele: `neu_e095` (Auto mit Fahrer und Beifahrer, offener Kühlschrank, Flur nachts, Burgerbude, `burger()`), `neu_z010` (Voliere, Quarantäne, Abteile, Schwarm, Fluch-Sprechblasen `bub`).
+- Sichtbare Breite: bei Kameraabstand d passen links und rechts nur je .21*d ins Bild (Abstand 10 = 2.1). `KS` ist im Baukasten schon vergeben. Fünf Figuren nebeneinander: scale .62, Abstand .86, Kamera 9.8.
+- Aussprache: „Erbsensuppe“ als „Erpsen-Suppe“, „Burger“ als „Börger“.
 # NEU AUS DEM LAUF VOM 31.12.2026, 13:17 UHR
 - Fertig, aber NICHT eingeplant (REGELN.md: erst nach Dustins Ja): 1.1. 16:00 waschbaer-kater (spielt auf Neujahr an, passt nur am 1.1.), 1.1. 20:00 oma-enkeltrick. Status "bei_dustin" in youtube_nacht.json, mit tiktok_titel und tiktok_text. Beide Plätze freihalten. Frei ist noch 1.1. 21:30. Auch ente-geblitzt und zug-zu-frueh warten noch, ihre alten Plätze am 31.12. sind anders belegt.
 - Schnellster Bauweg: `neu_z009` und `neu_e082` (b_….py mit `baus.bau`, `al.py` und `baus.py` aus neu_e067_e078 ins Arbeitsverzeichnis kopieren, `kit.inc` lädt jetzt auch waschbaer.js). `nur:'x'` blendet alle Figuren aus, `nur:''` blendet KEINE aus. `PF` ist im Baukasten schon vergeben.
