@@ -42,3 +42,4 @@ Kevin gießt die Blume, Joggen, Katze am Weihnachtsbaum, Socke in der Waschmasch
 - 31.12.2026: „Mama, wo ist meine Dose“ lief stark (Dustin: 1700 Klicks, 6 Follower an einem Tag). Mehr davon: Mama gegen Schnulli, 25 bis 45 Sekunden, kleine Geschichte mit Wendung am Schluss, keine sinnlosen Einzelgags.
 - Dustin 2.1.2027: Ab jetzt darf ich die fertigen Clips selbst einplanen. Jeden Tag mindestens eine wahre Geschichte. Tiere dürfen auch mal leicht fluchen, ohne Piepton.
 - Mamas Stimme (Dustin 2.1.2027: der russische Akzent muss weg): werkzeug/mama.py, deutsche Muttersprachlerin (vits-coqui-de-css10, steckt in fam.py unter f). Sehr kurze Sätze (ein Wort) verschluckt sie, dann länger formulieren. Clip, zu dem er „raus“ oder „einplanen“ sagt, NICHT mehr ändern, sofort so posten wie er ist.
+- Hassan (Dönermann) nur, wenn es zum Thema passt (Essen, Preise), nicht als Kommentator bei Technik (Dustin 2.1.2027).
