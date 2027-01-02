@@ -10,7 +10,8 @@ def sag(s,x,tm=.93):
     C.length_scale=tm;x=x.replace('Kevin','Kewwin') if s not in 'fo' else x
     if s=='m':return mann(x)
     if s=='k':return frau.say(x,5,1.08)  # neue Kevin-Stimme 28.12.
-    if s=='f':return frau.say(x,0,1.08)
+    if s=='f':
+        import mama;return mama.say(x,1.0)  # deutsche Muttersprachlerin seit 2.1.2027, kein Akzent
     if s=='o':return frau.say(x,4,1.0)
     if s=='j':return frau.say(x,8,.95)
     if s=='d':C.length_scale=tm*.93;return resample_poly(mann(x),110,100)

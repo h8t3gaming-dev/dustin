@@ -14,14 +14,14 @@ fam.beste=beste
 L=('m','Lasst gerne ein Like und ein Follow da.','Lasst gerne ein Leik da, und ein Follo.',.3)
 P=lambda s,g=.35:(s,'*PIEP*','PIEP',g)
 C={'e095':[('m','Mama! Halt an! Da gibt es Burger!','Mama! Halt an! Da gibt es Börger!',.15),
-('f','Wir haben Essen zu Hause.',None,.25),('m','Was denn für Essen?',None,.25),('f','Essen.',None,.55),
+('f','Wir haben Essen zu Hause.',None,.25),('m','Was denn für Essen?',None,.25),('f','Na, Essen eben.',None,.55),
 ('m','Mama. Hier ist nur eine Gurke. Und Senf.',None,.2),('d','Ich bin von 2011. Trau dich.','Ich bin von zweitausendelf. Trau dich.',.35),
 ('f','Im Gefrierfach ist noch Eis!',None,.2),('m','Oh ja! Eis!',None,.7),('m','Moment. Das ist ja Erbsensuppe!','Moment. Das ist ja Erpsen-Suppe!',.3),
 ('f','Die ist noch gut.',None,.2),('m','Die ist gefroren!',None,.2),('f','Dann musst du sie eben lutschen.',None,1.1),
 ('m','Elf Uhr nachts. Ich schleiche mich raus. Das merkt die nie.',None,.5),
 ('m','Einen Burger, bitte!','Einen Börger, bitte!',.2),('j','Ausverkauft. Die letzten zwölf hat die Dame da hinten.',None,.6),
 ('m','Mama?!',None,.55),('f','Ich kenne Sie nicht.',None,.35),('m','Du hast gesagt, wir haben Essen zu Hause!',None,.3),
-('f','Ja. Für dich.',None,.6),('f','Hier. Ich hab es dir mitgebracht.',None,1.0),L],
+('f','Ja, aber nur für dich.',None,.6),('f','Hier, ich hab es dir mitgebracht.',None,1.0),L],
 'z010':[('m','Das ist wirklich passiert: Fünf Papageien dürfen keine Besucher mehr sehen. Weil sie alle beschimpfen.',None,.2),
 ('d','Was guckst du so blöd, du',None,.03),P('d',.4),
 ('m','England, 2020. Fünf Graupapageien kommen neu in einen Tierpark. Und sitzen zusammen in Quarantäne.','England, zweitausendzwanzig. Fünf Graupapageien kommen neu in einen Tierpark. Und sitzen zusammen in Quarantäne.',.2),

@@ -17,6 +17,6 @@ Z=[('f','Schnulli! Bring das Pfand weg! Das Geld darfst du behalten.',None,.25),
 ('j','Das macht 96 Euro 20.','Das macht sechsundneunzig Euro zwanzig.',.25),
 ('m','Aber ich hab doch einen Pfandbon! Moment. Wo ist der denn?',None,.5),
 ('o','Danke für den Bon, junger Mann!','Danke für den Bong, junger Mann!',.7),
-('f','Und? Was hast du für das Pfand gekriegt?',None,.35),
+('f','Na, was hast du für das Pfand gekriegt?',None,.35),
 ('m','Schulden.',None,.8),L]
 baue(Z,'pf',.8)
