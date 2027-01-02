@@ -43,3 +43,7 @@ Kevin gießt die Blume, Joggen, Katze am Weihnachtsbaum, Socke in der Waschmasch
 - Dustin 2.1.2027: Ab jetzt darf ich die fertigen Clips selbst einplanen. Jeden Tag mindestens eine wahre Geschichte. Tiere dürfen auch mal leicht fluchen, ohne Piepton.
 - Mamas Stimme (Dustin 2.1.2027: der russische Akzent muss weg): werkzeug/mama.py, deutsche Muttersprachlerin (vits-coqui-de-css10, steckt in fam.py unter f). Sehr kurze Sätze (ein Wort) verschluckt sie, dann länger formulieren. Clip, zu dem er „raus“ oder „einplanen“ sagt, NICHT mehr ändern, sofort so posten wie er ist.
 - Hassan (Dönermann) nur, wenn es zum Thema passt (Essen, Preise), nicht als Kommentator bei Technik (Dustin 2.1.2027).
+
+- Nie wieder posten: Zug 20 Sekunden zu früh
+
+- Hassan nur bei passenden Themen (Essen, Preise), nie als Kommentator in Technik-Clips.
