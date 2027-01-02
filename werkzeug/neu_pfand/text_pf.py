@@ -1,5 +1,7 @@
 import sys,fam
-from fam import baue
+from fam import baue,hoch,frau
+os_=fam.sag
+fam.sag=lambda s,x,tm=.93:hoch(frau.say(x,2,1.08),.92) if s=='o' else os_(s,x,tm)
 L=('m','Lasst gerne ein Like und ein Follow da.','Lasst gerne ein Leik da, und ein Follo.',.3)
 Z=[('f','Schnulli! Bring das Pfand weg! Das Geld darfst du behalten.',None,.25),
 ('m','Behalten? Ich werde reich!',None,.3),
