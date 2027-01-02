@@ -1,4 +1,11 @@
 # ZUERST werkzeug/REGELN.md LESEN. Das sind Dustins aktuelle Regeln (30.12.2026), sie gehen allem hier unten vor.
+# NEU AUS DEM LAUF VOM 2.1.2027, 5:21 UHR
+- Fertig, aber NICHT eingeplant (REGELN.md: erst nach Dustins Ja): 2.1. 21:30 essen-ist-fertig (Mama gegen Schnulli), 3.1. 8:00 kuh-yvonne (wahre Geschichte). Status "bei_dustin" in youtube_nacht.json, mit tiktok_titel und tiktok_text. Beide Plätze freihalten. Nächster freier Platz: 3.1. 12:00.
+- `satz.py ORDNER NUMMER` (neu) spricht nur EINEN Satz neu und verschiebt den Rest, statt alles neu zu sprechen. Danach b_….py neu ausführen.
+- `kuh({fell,fleck,horn})` in figuren.js jetzt in jeder Farbe (horn 1.5 = Ochse). Als Rolle {g:y.G,ges:y.gesicht}.
+- Beispiele: `neu_e097` (Topf mit Gesicht auf dem Herd, Esstisch mit Uhr und Spinnwebe, weißer Bart aus Kugeln, Kochmütze), `neu_z012` (Weide mit Alpen und Elektrozaun, Wald, Polizeiauto, Gnadenhof, Hubschrauber mit Lichtkegel, Zeitung).
+- `KH`, `KS`, `HF`, `PF`, `LL` sind im Baukasten schon vergeben. Vor den Standbildern `node --check` auf eine Kopie von k.js (.mjs) laufen lassen, das findet doppelte Namen sofort.
+- schild(): 400 Punkte pro Einheit. Großbuchstaben brauchen etwa .68 mal Schriftgröße pro Zeichen, sonst werden sie am Rand abgeschnitten.
 # NEU AUS DEM LAUF VOM 1.1.2027, 13:17 UHR
 - Fertig, aber NICHT eingeplant (REGELN.md: erst nach Dustins Ja): 2.1. 12:00 mama-findet-alles, 16:00 affen-pfand, 20:00 beamter-sechs-jahre-weg. Status "bei_dustin" in youtube_nacht.json, mit tiktok_titel und tiktok_text. Plätze freihalten. Nächster freier Platz: 2.1. 21:30. Um 13:22 war in Buffer nichts geplant, heute 16:00, 20:00 und 21:30 hängen an seinem Ja.
 - `affe.js` neu: `affe({fell,haut,hell})` mit den Methoden von nulli, `brille(elternteil,farbe,dunkel)`, auf der Nase bei (0,.63,.58).
