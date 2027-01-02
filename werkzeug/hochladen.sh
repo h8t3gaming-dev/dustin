@@ -22,3 +22,4 @@ for x in w[:max(0,len(f)-24)]:os.remove(x);print('entfernt',x)
 PY
 git add -A; git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Aktuelle Clips"; git push -q -f origin clips
 ls -lh $N | awk '{print $5}'; U=https://raw.githubusercontent.com/h8t3gaming-dev/dustin/clips/$N; curl -sSIL $U | grep -i content-length; echo $U
+cd /; rm -rf "$W"
